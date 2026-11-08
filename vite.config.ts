@@ -1,21 +1,56 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import { execFile } from 'child_process';
+import fs from 'fs';
 import path from 'path';
-import {defineConfig} from 'vite';
+import { defineConfig, Plugin } from 'vite';
+
+function novuxCentralConsciousnessPlugin(): Plugin {
+  const scriptPath = 'D:\\Worck\\01_PROYECTOS\\00_NOVUX_CONSCIOUSNESS_CORP\\01_AGENTS_CORE\\agt_core_founder\\novux_central_consciousness.py';
+  const stateJsonPath = 'D:\\Worck\\01_PROYECTOS\\00_NOVUX_CONSCIOUSNESS_CORP\\00_RESEARCH_LAB\\AUDIT_APPS_PAUSADAS\\central_consciousness_state.json';
+
+  return {
+    name: 'novux-central-consciousness-local',
+    configureServer(server) {
+      server.middlewares.use('/api/local-consciousness', (_req, res) => {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('Cache-Control', 'no-store');
+
+        const sendJsonFile = () => {
+          try {
+            if (fs.existsSync(stateJsonPath)) {
+              const raw = fs.readFileSync(stateJsonPath, 'utf-8');
+              res.statusCode = 200;
+              res.end(raw);
+              return;
+            }
+          } catch (_) {}
+          res.statusCode = 404;
+          res.end(JSON.stringify({ status: 'error', message: 'No se encontró el estado local.' }));
+        };
+
+        if (fs.existsSync(scriptPath)) {
+          execFile('python', [scriptPath], { timeout: 8000 }, () => {
+            sendJsonFile();
+          });
+        } else {
+          sendJsonFile();
+        }
+      });
+    },
+  };
+}
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [react(), tailwindcss(), novuxCentralConsciousnessPlugin()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
       },
     },
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
-      // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
   };

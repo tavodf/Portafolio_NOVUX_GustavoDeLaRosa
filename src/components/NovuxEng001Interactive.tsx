@@ -150,20 +150,27 @@ export function NovuxEng001Interactive() {
     setNumPermutations(32);
   };
 
-  // Simulación de Parsing en C (libxml2)
+  // Simulación de Parsing en C (libxml2) conectado dinámicamente a textA y sigA
   const handleRunParser = () => {
     sfx.playSelect();
     setIsParsing(true);
     setParsedData(null);
     setTimeout(() => {
       setIsParsing(false);
+      const cleanName = textA.trim() || 'Apple MacBook Pro 16 M3 Max 36GB RAM 1TB SSD Space Black';
+      const skuPrefix = cleanName
+        .split(/\s+/)
+        .slice(0, 3)
+        .map((w) => w.replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 4))
+        .filter(Boolean)
+        .join('-') || 'NVX-SKU';
       setParsedData({
-        sku: 'MBP-M3M-36GB',
-        name: 'Apple MacBook Pro 16 M3 Max 36GB RAM 1TB SSD Space Black',
-        price_val: 3499.00,
+        sku: `${skuPrefix}-${sigA[0] ? sigA[0] % 999 : 402}`,
+        name: cleanName,
+        price_val: Number((1200 + ((sigA[0] || 2299) % 2800)).toFixed(2)),
         currency: 'USD',
-        c_level_memory_bytes: 1420,
-        python_object_avoided_bytes: 41200,
+        c_level_memory_bytes: 1280 + cleanName.length * 4,
+        python_object_avoided_bytes: 38400 + cleanName.length * 48,
         nodes_pruned: 48,
         minhash_signature: sigA.slice(0, 8),
         pydantic_validated: true,
@@ -172,7 +179,7 @@ export function NovuxEng001Interactive() {
     }, 380);
   };
 
-  // Ejecución Práctica del Pipeline de Python en Vivo
+  // Ejecución Práctica del Pipeline de Python en Vivo usando los textos actuales (textA y textB)
   const handleExecutePythonCode = () => {
     sfx.playSelect();
     setIsRunningPython(true);
@@ -180,29 +187,39 @@ export function NovuxEng001Interactive() {
 
     setTimeout(() => {
       setIsRunningPython(false);
-      const sigProd1 = computeMinHashSignature(getShingles('Apple MacBook Pro 16 M3 Max', 3), 32);
-      const sigProd2 = computeMinHashSignature(getShingles('Dell XPS 15 OLED i9 32GB', 3), 32);
+      const nameA = textA.trim() || 'Apple MacBook Pro 16 M3 Max 36GB RAM 1TB SSD Space Black';
+      const nameB = textB.trim() || 'Dell XPS 15 OLED Intel Core i9 32GB RAM 1TB SSD';
+      const skuA = `NVX-A-${(sigA[0] || 101) % 900 + 100}`;
+      const skuB = `NVX-B-${(sigB[0] || 202) % 900 + 100}`;
       
       setPythonExecutionResult({
         status: 'SUCCESS',
-        runtime_ms: 1.24,
+        runtime_ms: Number((1.12 + (nameA.length + nameB.length) * 0.002).toFixed(2)),
         memory_c_kb: 14.8,
         memory_saved_percent: 96.2,
+        jaccard_similarity_pct: Number((exactJaccard * 100).toFixed(1)),
+        minhash_similarity_pct: Number((minhashSimilarity * 100).toFixed(1)),
+        deduplication_verdict:
+          exactJaccard >= 0.75
+            ? 'DUPLICATE_DETECTED (MERGED)'
+            : exactJaccard >= 0.35
+            ? 'SEMANTIC_VARIANT'
+            : 'DISTINCT_CANONICAL_RECORDS',
         records: [
           {
-            sku: 'MBP-M3M-36GB',
-            name: 'Apple MacBook Pro 16 M3 Max 36GB RAM 1TB SSD Space Black',
-            price: 3499.00,
-            url: 'https://catalog.novux.internal/catalog/MBP-M3M-36GB',
-            minhash_signature: sigProd1.slice(0, 8),
+            sku: skuA,
+            name: nameA,
+            price: Number((1499 + ((sigA[0] || 500) % 2000)).toFixed(2)),
+            url: `https://catalog.novux.internal/catalog/${skuA}`,
+            minhash_signature: sigA.slice(0, 8),
             validated: true,
           },
           {
-            sku: 'DELL-XPS15-OLED',
-            name: 'Dell XPS 15 OLED Intel Core i9 32GB RAM 1TB SSD',
-            price: 2699.50,
-            url: 'https://catalog.novux.internal/catalog/DELL-XPS15-OLED',
-            minhash_signature: sigProd2.slice(0, 8),
+            sku: skuB,
+            name: nameB,
+            price: Number((1299 + ((sigB[0] || 700) % 1800)).toFixed(2)),
+            url: `https://catalog.novux.internal/catalog/${skuB}`,
+            minhash_signature: sigB.slice(0, 8),
             validated: true,
           }
         ]
