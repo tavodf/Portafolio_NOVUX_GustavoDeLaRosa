@@ -1,8 +1,8 @@
-"""
+r"""
 Script de Generación de 5 CVs Especializados en Formato ATS (1 Página, 1 Columna)
 Entidad: CAR-TALENT-WAR-ROOM // Gustavo De La Rosa
-Ruta Destino: D:\Worck\02_PORTAFOLIO\CAR_TALENT_WAR_ROOM_2026\02_MATRIZ_5_PERFILES_CV\
-Copia Web: D:\Worck\02_PORTAFOLIO\Portafolio_NOVUX_GustavoDeLaRosa\public\cv-perfiles\
+Ruta Destino: D:\Worck\01_NOVUX_SAS\NOVUX_CORPORATIVO\04_Auditoria_y_Capital\02_MATRIZ_5_PERFILES_CV\
+Copia Web: D:\Worck\02_PORTAFOLIO_WEB\Portafolio_NOVUX_GustavoDeLaRosa\public\cv-perfiles\
 """
 import os
 import shutil
@@ -13,8 +13,8 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml import OxmlElement, parse_xml
 from docx.oxml.ns import nsdecls, qn
 
-BASE_DIR = r"D:\Worck\02_PORTAFOLIO\CAR_TALENT_WAR_ROOM_2026\02_MATRIZ_5_PERFILES_CV"
-WEB_DIR = r"D:\Worck\02_PORTAFOLIO\Portafolio_NOVUX_GustavoDeLaRosa\public\cv-perfiles"
+BASE_DIR = r"D:\Worck\01_NOVUX_SAS\NOVUX_CORPORATIVO\04_Auditoria_y_Capital\02_MATRIZ_5_PERFILES_CV"
+WEB_DIR = r"D:\Worck\02_PORTAFOLIO_WEB\Portafolio_NOVUX_GustavoDeLaRosa\public\cv-perfiles"
 
 os.makedirs(BASE_DIR, exist_ok=True)
 os.makedirs(WEB_DIR, exist_ok=True)
@@ -99,11 +99,12 @@ def create_ats_cv(filename, title_role, summary_text, exp_bullets, proj_bullets,
         p_b.paragraph_format.space_before = Pt(0.5)
         p_b.paragraph_format.space_after = Pt(1.5)
         p_b.paragraph_format.line_spacing = 1.05
-        rb = p_b.add_run(bold_prefix)
-        rb.font.name = "Calibri"
-        rb.font.size = Pt(9.0)
-        rb.font.bold = True
-        rb.font.color.rgb = SLATE_RGB
+        if bold_prefix:
+            rb = p_b.add_run(bold_prefix)
+            rb.font.name = "Calibri"
+            rb.font.size = Pt(9.0)
+            rb.font.bold = True
+            rb.font.color.rgb = SLATE_RGB
         rn = p_b.add_run(text)
         rn.font.name = "Calibri"
         rn.font.size = Pt(9.0)
@@ -186,7 +187,10 @@ def create_ats_cv(filename, title_role, summary_text, exp_bullets, proj_bullets,
     for company, role, dates, b_list in exp_bullets:
         md_lines.append(f"### {role} | {company} *({dates})*")
         for bp, bt in b_list:
-            md_lines.append(f"- **{bp.strip()}** {bt}")
+            if bp.strip():
+                md_lines.append(f"- **{bp.strip()}** {bt}")
+            else:
+                md_lines.append(f"- {bt}")
         md_lines.append("")
     md_lines.append("## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)")
     for p_name, p_stack, p_desc in proj_bullets:
@@ -223,21 +227,21 @@ certs_comunes_legal_data = [
 create_ats_cv(
     "CV_Gustavo_DeLaRosa_Perfil1_Lead_Data_Automation_Architect.docx",
     "Lead Data & Automation Solutions Architect | Python · SQL · FastAPI · ETL · AI Systems",
-    "Arquitecto de Soluciones de Datos y Automatización con 2 años de trayectoria consolidada (1 año y 11 meses a nivel operativo) integrando ingeniería de software, analítica avanzada y liderazgo operativo en campo (liderando operaciones críticas de datos y 60 gestores territoriales en el sector público). Especialista en construir pipelines ETL resilientes en Python, microservicios FastAPI de baja latencia (<162 ms P95) y sistemas de procesamiento masivo (+131k interacciones operativas estructuradas), reduciendo en más de un 70% los tiempos de respuesta. Respaldado por portafolio en vivo en novuxops.com y más de 920 horas de formación certificada por IBM, Google y la Cámara de Comercio de Bogotá.",
+    "Soy desarrollador Python y coordinador operativo en Bogotá. En casi dos años liderando equipos en campo y construyendo herramientas de datos (60 gestores en el centro de Bogotá), aprendí a resolver cuellos de botella reales con código: pipelines ETL en Python, APIs rápidas en FastAPI (<162 ms P95) y flujos que procesaron +131.000 registros reduciendo en más del 70% el trabajo manual. Todo mi trabajo es verificable en novuxops.com y respaldado por +920 horas de formación con IBM, Google y la Cámara de Comercio de Bogotá.",
     [
         ("Fondo de Desarrollo Local de Santa Fe", "Coordinador Técnico Operativo & Analista de Datos Territorial", "Dic. 2024 – Actualidad", [
-            ("Liderazgo y Coordinación en Campo: ", "Lideré a 60 gestores territoriales para inspección, vigilancia y control (IVC) en un corredor con más de 1.2M de población flotante al día."),
-            ("Arquitectura ETL & Automatización: ", "Diseñé flujos en Python (Pandas, Regex) para ingesta, limpieza y validación de más de 131.000 registros, auditando la recuperación de 245.000 m² de espacio público."),
-            ("Calidad de Datos y Reportería: ", "Estructuré matrices de control de calidad bajo marco MIPG (depuración de 8.000 a 5.000 registros) y dashboards en Looker Studio para toma de decisiones.")
+            ("", "Coordiné en terreno a 60 gestores territoriales en labores de inspección, vigilancia y control (IVC) en un corredor urbano con más de 1.2M de población flotante."),
+            ("", "Diseñé flujos en Python (Pandas, Regex) para capturar, limpiar y validar más de 131.000 registros de campo y auditar la recuperación de 245.000 m² de espacio público."),
+            ("", "Armé matrices de control de calidad bajo marco MIPG (depurando de 8.000 a 5.000 registros confiables) y tableros en Looker Studio para decisiones semanales.")
         ]),
         ("Avianca Express", "Operaciones Terrestres & Safety Management System (SMS)", "2021 – 2023", [
-            ("Seguridad Operacional: ", "Aplicación de normatividad aeronáutica y protocolos SMS en rampa con 100% de cumplimiento y calificación perfecta en auditorías.")
+            ("", "Trabajé en rampa bajo normas estrictas de seguridad aérea SMS y AVSEC, logrando 100% de cumplimiento en auditorías operacionales.")
         ])
     ],
     [
-        ("NOVUX COT", "Python, FastAPI, GeoPandas, WebGL", "Centro de comando y control C2 para balanceo dinámico de rutas y turnos de 60 gestores territoriales."),
-        ("NOVUX CPC / Idealista", "FastAPI, React, SQL", "Servicios backend de alta velocidad con latencia P95 de 162 ms y automatización del 62% en auditoría normativa."),
-        ("ARES Scraper L7 & PCD", "Python, Playwright, Asyncio", "Motores de extracción web resiliente con 98.4% de efectividad y saneamiento del 39.2% de ruido en datos comerciales.")
+        ("NOVUX COT", "Python, FastAPI, GeoPandas, WebGL", "Herramienta operativa C2 para asignar rutas y balancear turnos de 60 gestores en calle."),
+        ("NOVUX CPC / Idealista", "FastAPI, React, SQL", "Servicios backend con latencia P95 de 162 ms que automatizaron el 62% del seguimiento normativo."),
+        ("ARES Scraper L7 & PCD", "Python, Playwright, Asyncio", "Motores de extracción web con 98.4% de efectividad que filtraron 39.2% de ruido en catálogos comerciales.")
     ],
     certs_comunes_legal_data,
     {
@@ -251,18 +255,18 @@ create_ats_cv(
 create_ats_cv(
     "CV_Gustavo_DeLaRosa_Perfil2_Data_Engineer_ETL.docx",
     "Data Engineer & ETL Pipeline Specialist | Python (Pandas/NumPy) · SQL · BigQuery · Data Quality",
-    "Ingeniero de Datos y Especialista en Pipelines ETL/ELT con 1 año y 11 meses de experiencia verificada en el sector público transformando grandes volúmenes de datos no estructurados en almacenes analíticos limpios y estructurados. Experto en deduplicación algorítmica, contratos de datos con Pydantic, modelado dimensional en SQL (Window Functions, CTEs) y orquestación con Python (Pandas, NumPy, AsyncIO), reduciendo en más del 70% los tiempos de consolidación de datos. Certificado por IBM en Python for Data Science & AI, Machine Learning with Python y Data Analytics Essentials.",
+    "Ingeniero de Datos enfocado en convertir información dispersa y sucia en bases limpias y listas para usar. Durante 1 año y 11 meses en el sector público diseñé pipelines ETL/ELT en Python (Pandas, NumPy, Pydantic) y modelos SQL (CTEs, Window Functions) que redujeron en más del 70% los tiempos de consolidación sobre +131.000 registros reales. Certificado por IBM en Python for Data Science & AI, Machine Learning with Python y Data Analytics.",
     [
         ("Fondo de Desarrollo Local de Santa Fe", "Ingeniero de Datos & Coordinador Técnico Operativo", "Dic. 2024 – Actualidad", [
-            ("Procesamiento ETL de +131.000 Registros: ", "Construí flujos de transformación en Python que limpiaron registros desestructurados desde mensajería instantánea hacia bases tabulares con cero pérdida de trazabilidad."),
-            ("Saneamiento y Control de Integridad: ", "Implementé algoritmos que filtraron inconsistencias en lotes de 8.000 a 5.000 registros de alta fidelidad técnica para seguimiento territorial."),
-            ("Automatización de Auditoría Espacial: ", "Desarrollé scripts de validación que auditaron más de 245.000 m² de intervenciones en espacio público con reportes automáticos.")
+            ("", "Construí flujos en Python que transformaron más de 131.000 mensajes y reportes informales en bases tabulares limpias y trazables."),
+            ("", "Programé reglas de validación y deduplicación que depuraron lotes de 8.000 registros a 5.000 entradas verificadas para control territorial."),
+            ("", "Automatizé la validación espacial de más de 245.000 m² intervenidos, reemplazando cruces manuales por reportes consistentes.")
         ])
     ],
     [
-        ("Pipeline de Saneamiento NOVUX PCD", "Python, NumPy, Requests", "Normalización matemática de unidades y filtrado automático del 39.2% de ruido en lotes de datos comerciales (8.420 a 5.118 registros limpios)."),
-        ("ARES Scraper Data Engine", "Python, AsyncIO, SQLite", "Extracción y almacenamiento por lotes con 98.4% de éxito en solicitudes sin bloqueos."),
-        ("Endpoints Analíticos NOVUX CPC", "FastAPI, PostgreSQL", "Servicios de consulta optimizados alcanzando latencia P95 de 162 ms.")
+        ("Pipeline de Saneamiento NOVUX PCD", "Python, NumPy, Requests", "Normalización de precios y unidades (g/ml/ud) filtrando automáticamente el 39.2% de ruido en catálogos (8.420 a 5.118 registros limpios)."),
+        ("ARES Scraper Data Engine", "Python, AsyncIO, SQLite", "Extracción y carga por lotes con 98.4% de efectividad sin bloqueos."),
+        ("Endpoints Analíticos NOVUX CPC", "FastAPI, PostgreSQL", "Servicios de consulta en tiempo real con latencia P95 de 162 ms.")
     ],
     certs_comunes_legal_data,
     {
@@ -276,18 +280,18 @@ create_ats_cv(
 create_ats_cv(
     "CV_Gustavo_DeLaRosa_Perfil3_Senior_Data_Analyst_BI.docx",
     "Senior Data Analyst & BI Lead | SQL · Python · Looker Studio · Excel Analítico · KPIs & Dashboarding",
-    "Analista de Datos Senior y Especialista en Inteligencia de Negocios (BI) con 1 año y 11 meses de experiencia convirtiendo información operativa compleja en tableros ejecutivos e indicadores de rendimiento (KPIs). Experto en el ciclo completo de análisis (Ask, Prepare, Process, Analyze, Share, Act) aplicando SQL avanzado, Python (Pandas, Matplotlib) y Looker Studio para optimizar la toma de decisiones en operaciones con más de 1.2M de población flotante diaria. Certificado por IBM en Data Visualization with Dashboards, Excel Essentials y Machine Learning.",
+    "Analista de Datos y especialista en BI con casi 2 años traduciendo datos operativos complejos en tableros claros y métricas accionables. Trabajo el ciclo completo de análisis con SQL, Python (Pandas, Matplotlib), Excel avanzado y Looker Studio para ayudar a equipos directivos a ver qué está pasando en terreno (>1.2M de población flotante) sin esperar días por un informe. Certificado por IBM en Data Visualization, Excel y Machine Learning.",
     [
         ("Fondo de Desarrollo Local de Santa Fe", "Analista de Datos Territorial & Coordinador Operativo", "Dic. 2024 – Actualidad", [
-            ("Tableros Ejecutivos en Looker Studio: ", "Diseñé tableros de control y mapas interactivos que redujeron en más del 70% los tiempos de consolidación de informes semanales para directivos."),
-            ("Monitoreo Operativo & Métricas Clave: ", "Estructuré indicadores para evaluar la cobertura y desempeño en terreno de 60 gestores operativos sobre 245.000 m² auditados."),
-            ("Modelado y Calidad de Datos: ", "Desarrollé consultas analíticas en SQL y scripts en Python para cruzar bases de datos dispersas y detectar cuellos de botella operativos.")
+            ("", "Diseñé tableros ejecutivos y mapas en Looker Studio que recortaron en más del 70% el tiempo necesario para entregar el balance semanal."),
+            ("", "Definí indicadores claros para medir cobertura diaria y resultados de 60 gestores sobre 245.000 m² auditados."),
+            ("", "Crucé bases dispersas con SQL y Python para encontrar inconsistencias tempranas y cuellos de botella en terreno.")
         ])
     ],
     [
-        ("Command Center Analítico NOVUX CPC", "Python, Looker Studio, SQL", "Scoring algorítmico ponderado (0-100) para auditar desempeño de 229 actores públicos con +62% de automatización."),
-        ("Monitor de Precios Multitienda NOVUX PCD", "Python, Matplotlib, Excel", "Análisis comparativo de fluctuación de precios de grandes superficies filtrando el 39.2% de ruido."),
-        ("Matriz de Turnos y Cobertura NOVUX COT", "Pandas, GeoPandas, Looker Studio", "Modelo de asignación con buffer operativo del 10%-15% para personal de campo.")
+        ("Command Center Analítico NOVUX CPC", "Python, Looker Studio, SQL", "Modelo de puntaje (0-100) para seguir el desempeño de 229 actores públicos con +62% de automatización."),
+        ("Monitor de Precios Multitienda NOVUX PCD", "Python, Matplotlib, Excel", "Comparador visual de precios entre grandes superficies eliminando el 39.2% de datos ruidosos."),
+        ("Matriz de Turnos y Cobertura NOVUX COT", "Pandas, GeoPandas, Looker Studio", "Modelo de distribución de personal con margen de respaldo del 10%-15%.")
     ],
     certs_comunes_legal_data,
     {
@@ -301,20 +305,20 @@ create_ats_cv(
 create_ats_cv(
     "CV_Gustavo_DeLaRosa_Perfil4_Python_Automation_Scraping.docx",
     "Python Automation & Web Scraping Engineer | Playwright · Asyncio · FastAPI · Requests · Resilient Bots",
-    "Desarrollador Python especializado en Automatización de Procesos (RPA), Extracción Web Resiliente (Capa 7) y Microservicios Backend con 1.250 horas de código materializado en producción (12 repositorios Git locales y 216 scripts Python). Creador de la arquitectura ARES Scraper L7 con 98.4% de tasa de éxito en extracción sin bloqueos y endpoints en FastAPI con latencia P95 de 162 ms. Experiencia comprobada de 1 año y 11 meses automatizando la captura de datos en el sector público (Alcaldía Local de Santa Fe).",
+    "Desarrollador Python enfocado en automatización práctica, scraping web resistente a bloqueos y backends rápidos en FastAPI. Llevo más de 1.250 horas programando soluciones reales (12 repositorios y más de 200 scripts), incluyendo ARES Scraper (98.4% de efectividad) y servicios con latencia P95 de 162 ms, además de casi 2 años automatizando la captura y depuración de datos en la Alcaldía Local de Santa Fe.",
     [
         ("NOVUX D&D", "Ingeniero de Automatización & Desarrollo Python", "2020 – Actualidad", [
-            ("ARES Scraper L7 (Playwright, BS4, Asyncio): ", "Construí un motor de extracción asíncrona multi-hilo con rotación inteligente y evasión de bloqueos, alcanzando un 98.4% de peticiones exitosas (+63% aceleración de pipeline)."),
-            ("Extractor E-Commerce NOVUX PCD: ", "Desarrollé scripts de extracción y normalización de catálogos comerciales (probado en grandes superficies) con memoria adaptativa de cambios en el DOM."),
-            ("Backend de Alta Velocidad NOVUX CPC: ", "Implementé APIs asíncronas con FastAPI y Uvicorn optimizadas para latencia en P95 de 162 ms.")
+            ("", "Construí ARES Scraper (Playwright, BS4, Asyncio) con rotación de sesiones y manejo de errores de red, logrando 98.4% de extracción exitosa."),
+            ("", "Programé extractores de catálogos e-commerce en NOVUX PCD adaptables a cambios de estructura HTML sin romper la corrida."),
+            ("", "Implementé APIs asíncronas en FastAPI y Uvicorn manteniendo tiempos de respuesta de 162 ms en percentil 95.")
         ]),
         ("Fondo de Desarrollo Local de Santa Fe", "Especialista en Automatización de Reportes", "Dic. 2024 – Actualidad", [
-            ("Captura Automatizada de Evidencias: ", "Orquesté scripts en Python para capturar, validar y clasificar más de 131.000 mensajes y registros fotográficos reduciendo en >70% la digitación manual.")
+            ("", "Automatizé la captura, validación y clasificación de más de 131.000 registros y evidencias, eliminando >70% de digitación manual.")
         ])
     ],
     [
-        ("ARES Scraper L7", "Python 3.11, Playwright, BS4", "Extracción web masiva y estructuración automática de prospectos comerciales."),
-        ("NOVUX PCD", "Python, Selenium, Requests", "Monitoreo multitienda en tiempo real y normalización matemática de catálogos.")
+        ("ARES Scraper L7", "Python 3.11, Playwright, BS4", "Recolección web automatizada y estructuración limpia de prospectos y catálogos."),
+        ("NOVUX PCD", "Python, Selenium, Requests", "Monitoreo multitienda en vivo y normalización automática de precios por unidad.")
     ],
     certs_comunes_legal_data,
     {
@@ -328,23 +332,23 @@ create_ats_cv(
 create_ats_cv(
     "CV_Gustavo_DeLaRosa_Perfil5_Operaciones_Eficiencia_Publica.docx",
     "Coordinador de Operaciones & Eficiencia Pública | Gestión Territorial · Conciliación (120h CCB) · MIPG",
-    "Coordinador de Operaciones y Consultor en Eficiencia Territorial con 1 año y 11 meses de experiencia liderando equipos de campo y modernizando procesos en el sector público (Alcaldía Local de Santa Fe). Diplomado en Conciliación en Equidad (120 horas) por el Centro de Arbitraje y Conciliación de la Cámara de Comercio de Bogotá, con sólida capacidad para la mediación de conflictos en espacio público, gestión comunitaria y articulación interinstitucional. Combino el liderazgo de equipos humanos (coordinación de 60 gestores en calle) con herramientas digitales y datos para eliminar el papeleo manual y garantizar el 100% de cumplimiento institucional.",
+    "Coordinador operativo acostumbrado a trabajar en calle con la gente y a poner orden con herramientas digitales. Llevo 1 año y 11 meses coordinando equipos territoriales en la Alcaldía Local de Santa Fe (hasta 60 gestores en el centro de Bogotá) y soy diplomado en Conciliación en Equidad (120h) por la Cámara de Comercio de Bogotá. Uno el trato humano, el manejo de conflictos y la normativa pública (MIPG) con automatización en datos para ahorrar más del 70% del tiempo en reportes.",
     [
         ("Fondo de Desarrollo Local de Santa Fe", "Coordinador Técnico Operativo (UPZ 91, 92 y 93)", "Sept. 2025 – Actualidad", [
-            ("Liderazgo y Coordinación en Terreno: ", "Lideré a 60 gestores en espacio público para inspección, vigilancia y control (IVC), convivencia ciudadana y atención de conflictividades."),
-            ("Mediación y Gestión Comunitaria: ", "Apliqué principios de conciliación en equidad y concertación con comerciantes informales y juntas de acción comunal, previniendo escalamientos de conflictos."),
-            ("Eficiencia de Procesos & MIPG: ", "Modernicé la rendición de reportes y actas reduciendo los tiempos de consolidación en más del 70% bajo estricto cumplimiento del marco normativo estatal.")
+            ("", "Coordiné diariamente a 60 gestores en espacio público para jornadas de inspección, vigilancia y control (IVC) y convivencia."),
+            ("", "Apliqué técnicas de conciliación en equidad y diálogo directo con vendedores informales y juntas comunales para evitar choques y lograr acuerdos sostenibles."),
+            ("", "Modernicé la entrega de informes y actas bajo marco MIPG, reduciendo los tiempos de consolidación en más del 70%.")
         ]),
         ("Fondo de Desarrollo Local de Santa Fe", "Gestor de Seguridad y Convivencia Ciudadana", "Dic. 2024 – Sept. 2025", [
-            ("Control Territorial: ", "Verificación de ocupaciones indebidas y levantamiento de datos primarios en zonas críticas del centro de la ciudad.")
+            ("", "Verifiqué en calle ocupaciones de espacio público y levanté datos primarios confiables en puntos críticos del centro de Bogotá.")
         ]),
         ("Avianca Express", "Operaciones Terrestres & Safety Management System (SMS)", "2021 – 2023", [
-            ("Seguridad Operacional: ", "Coordinación logística bajo estándares de alta exigencia operacional aeroportuaria con calificación del 100% en SMS y AVSEC.")
+            ("", "Coordiné operaciones en tierra bajo estándares aeroportuarios exigentes con nota perfecta de 100% en seguridad SMS y AVSEC.")
         ])
     ],
     [
-        ("Gestor Operativo NOVUX COT", "Software de Coordinación", "Sistema digital para asignación equilibrada de turnos y verificación fotográfica en terreno de 60 gestores."),
-        ("Sistematización de Derechos de Petición", "LegalTech Asistido", "Flujos automatizados para estructurar diagnósticos y respuestas técnicas oportunas bajo Ley 1755 de 2015.")
+        ("Gestor Operativo NOVUX COT", "Software de Coordinación", "Sistema interno para equilibrar turnos y validar recorridos con evidencia fotográfica de 60 gestores."),
+        ("Sistematización de Derechos de Petición", "LegalTech Asistido", "Flujos ordenados para preparar diagnósticos técnicos y respuestas oportunas bajo la Ley 1755 de 2015.")
     ],
     certs_comunes_legal_data,
     {

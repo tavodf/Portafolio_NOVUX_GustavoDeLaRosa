@@ -6,18 +6,18 @@ Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | 
 ---
 
 ## RESUMEN PROFESIONAL
-Analista de Datos Senior y Especialista en Inteligencia de Negocios (BI) con 1 año y 11 meses de experiencia convirtiendo información operativa compleja en tableros ejecutivos e indicadores de rendimiento (KPIs). Experto en el ciclo completo de análisis (Ask, Prepare, Process, Analyze, Share, Act) aplicando SQL avanzado, Python (Pandas, Matplotlib) y Looker Studio para optimizar la toma de decisiones en operaciones con más de 1.2M de población flotante diaria. Certificado por IBM en Data Visualization with Dashboards, Excel Essentials y Machine Learning.
+Analista de Datos y especialista en BI con casi 2 años traduciendo datos operativos complejos en tableros claros y métricas accionables. Trabajo el ciclo completo de análisis con SQL, Python (Pandas, Matplotlib), Excel avanzado y Looker Studio para ayudar a equipos directivos a ver qué está pasando en terreno (>1.2M de población flotante) sin esperar días por un informe. Certificado por IBM en Data Visualization, Excel y Machine Learning.
 
 ## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
 ### Analista de Datos Territorial & Coordinador Operativo | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Actualidad)*
-- **Tableros Ejecutivos en Looker Studio:** Diseñé tableros de control y mapas interactivos que redujeron en más del 70% los tiempos de consolidación de informes semanales para directivos.
-- **Monitoreo Operativo & Métricas Clave:** Estructuré indicadores para evaluar la cobertura y desempeño en terreno de 60 gestores operativos sobre 245.000 m² auditados.
-- **Modelado y Calidad de Datos:** Desarrollé consultas analíticas en SQL y scripts en Python para cruzar bases de datos dispersas y detectar cuellos de botella operativos.
+- Diseñé tableros ejecutivos y mapas en Looker Studio que recortaron en más del 70% el tiempo necesario para entregar el balance semanal.
+- Definí indicadores claros para medir cobertura diaria y resultados de 60 gestores sobre 245.000 m² auditados.
+- Crucé bases dispersas con SQL y Python para encontrar inconsistencias tempranas y cuellos de botella en terreno.
 
 ## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **Command Center Analítico NOVUX CPC (Python, Looker Studio, SQL):** Scoring algorítmico ponderado (0-100) para auditar desempeño de 229 actores públicos con +62% de automatización.
-- **Monitor de Precios Multitienda NOVUX PCD (Python, Matplotlib, Excel):** Análisis comparativo de fluctuación de precios de grandes superficies filtrando el 39.2% de ruido.
-- **Matriz de Turnos y Cobertura NOVUX COT (Pandas, GeoPandas, Looker Studio):** Modelo de asignación con buffer operativo del 10%-15% para personal de campo.
+- **Command Center Analítico NOVUX CPC (Python, Looker Studio, SQL):** Modelo de puntaje (0-100) para seguir el desempeño de 229 actores públicos con +62% de automatización.
+- **Monitor de Precios Multitienda NOVUX PCD (Python, Matplotlib, Excel):** Comparador visual de precios entre grandes superficies eliminando el 39.2% de datos ruidosos.
+- **Matriz de Turnos y Cobertura NOVUX COT (Pandas, GeoPandas, Looker Studio):** Modelo de distribución de personal con margen de respaldo del 10%-15%.
 
 ## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
 - **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad

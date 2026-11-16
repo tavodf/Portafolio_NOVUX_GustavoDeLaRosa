@@ -6,20 +6,20 @@ Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | 
 ---
 
 ## RESUMEN PROFESIONAL
-Desarrollador Python especializado en Automatización de Procesos (RPA), Extracción Web Resiliente (Capa 7) y Microservicios Backend con 1.250 horas de código materializado en producción (12 repositorios Git locales y 216 scripts Python). Creador de la arquitectura ARES Scraper L7 con 98.4% de tasa de éxito en extracción sin bloqueos y endpoints en FastAPI con latencia P95 de 162 ms. Experiencia comprobada de 1 año y 11 meses automatizando la captura de datos en el sector público (Alcaldía Local de Santa Fe).
+Desarrollador Python enfocado en automatización práctica, scraping web resistente a bloqueos y backends rápidos en FastAPI. Llevo más de 1.250 horas programando soluciones reales (12 repositorios y más de 200 scripts), incluyendo ARES Scraper (98.4% de efectividad) y servicios con latencia P95 de 162 ms, además de casi 2 años automatizando la captura y depuración de datos en la Alcaldía Local de Santa Fe.
 
 ## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
 ### Ingeniero de Automatización & Desarrollo Python | NOVUX D&D *(2020 – Actualidad)*
-- **ARES Scraper L7 (Playwright, BS4, Asyncio):** Construí un motor de extracción asíncrona multi-hilo con rotación inteligente y evasión de bloqueos, alcanzando un 98.4% de peticiones exitosas (+63% aceleración de pipeline).
-- **Extractor E-Commerce NOVUX PCD:** Desarrollé scripts de extracción y normalización de catálogos comerciales (probado en grandes superficies) con memoria adaptativa de cambios en el DOM.
-- **Backend de Alta Velocidad NOVUX CPC:** Implementé APIs asíncronas con FastAPI y Uvicorn optimizadas para latencia en P95 de 162 ms.
+- Construí ARES Scraper (Playwright, BS4, Asyncio) con rotación de sesiones y manejo de errores de red, logrando 98.4% de extracción exitosa.
+- Programé extractores de catálogos e-commerce en NOVUX PCD adaptables a cambios de estructura HTML sin romper la corrida.
+- Implementé APIs asíncronas en FastAPI y Uvicorn manteniendo tiempos de respuesta de 162 ms en percentil 95.
 
 ### Especialista en Automatización de Reportes | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Actualidad)*
-- **Captura Automatizada de Evidencias:** Orquesté scripts en Python para capturar, validar y clasificar más de 131.000 mensajes y registros fotográficos reduciendo en >70% la digitación manual.
+- Automatizé la captura, validación y clasificación de más de 131.000 registros y evidencias, eliminando >70% de digitación manual.
 
 ## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **ARES Scraper L7 (Python 3.11, Playwright, BS4):** Extracción web masiva y estructuración automática de prospectos comerciales.
-- **NOVUX PCD (Python, Selenium, Requests):** Monitoreo multitienda en tiempo real y normalización matemática de catálogos.
+- **ARES Scraper L7 (Python 3.11, Playwright, BS4):** Recolección web automatizada y estructuración limpia de prospectos y catálogos.
+- **NOVUX PCD (Python, Selenium, Requests):** Monitoreo multitienda en vivo y normalización automática de precios por unidad.
 
 ## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
 - **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad

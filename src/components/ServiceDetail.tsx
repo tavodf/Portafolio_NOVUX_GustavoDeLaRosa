@@ -389,7 +389,39 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
   const isSantaFe = service.id === 'CASE-SANTAFE-BI' || service.id === 'DATA_ANALYTICS';
   const isAres = service.id === 'CASE-ARES-GRID' || service.id === 'WEB_DATA_HARVESTING';
   const isCot = service.id === 'CASE-COT-OPS' || service.id === 'SOFTWARE_FACTORY';
+  const isPcd = service.id === 'CASE-PCD-PRICING';
   const isCpc = service.id === 'CASE-CPC-PULSE' || service.id === 'AI_DOCUMENT_NLP';
+
+  // Metadatos de terminal por caso de estudio para evitar caídas al fallback de CPC
+  const terminalMeta = isSantaFe
+    ? {
+        file: 'santafe_bi_pipeline.py',
+        arch: 'PostgreSQL + PostGIS + React + D3.js',
+        verify: lang === 'en' ? 'Audit of 131k territorial records in Bogotá' : 'Auditoría 131k registros territoriales en Bogotá',
+      }
+    : isAres
+    ? {
+        file: 'ares_scraper_engine.py',
+        arch: lang === 'en' ? 'Async Python + Selenium Stealth + In-RAM libxml2' : 'Python Asíncrono + Selenium Stealth + libxml2 en RAM',
+        verify: lang === 'en' ? 'Continuous high-availability pipeline & session persistence' : 'Pipeline continuo de alta disponibilidad y persistencia de sesión',
+      }
+    : isCot
+    ? {
+        file: 'novux_cot_engine.wasm',
+        arch: 'WebGL 2.0 + Three.js 3D + Gauss-Haversine WASM',
+        verify: lang === 'en' ? 'Sustained 60 FPS GPU & SHA-256 custody hash' : '60 FPS constantes GPU y Hash SHA-256 de custodia',
+      }
+    : isPcd
+    ? {
+        file: 'pcd_arbitrage_engine.ts',
+        arch: 'React 19 + TypeScript + Dimensional Normalization Engine',
+        verify: lang === 'en' ? '5-rival parallel audit & unit normalization ($/g, $/ml, $/ud)' : 'Auditoría paralela 5 competidores y normalización ($/g, $/ml, $/ud)',
+      }
+    : {
+        file: 'cpc_pulse_dag.py',
+        arch: 'React 19 + Three.js 3D + FastAPI + Kahn DAG',
+        verify: lang === 'en' ? '45 live seats & E-14 vs E-24 tally validation' : '45 curules en vivo y validación de actas E-14 vs E-24',
+      };
 
   return (
     <motion.div
@@ -636,6 +668,22 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
                       {lang === 'en' ? 'SUB-METER WGS84 PRECISION' : 'PRECISIÓN SUB-METRO WGS84'}
                     </div>
                   </div>
+                ) : isPcd && service.image ? (
+                  <div className="w-full h-full relative group bg-black">
+                    <img
+                      src={service.image}
+                      alt="Novux PCD // Dynamic Pricing & Dimensional Arbitrage Engine"
+                      className="w-full h-full object-cover rounded transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute top-2.5 left-2.5 bg-black/80 backdrop-blur-md border border-[#C5A059]/50 rounded px-2.5 py-1 text-[10.5px] font-mono text-[#FFE066] flex items-center gap-1.5 shadow">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#FFE066] animate-pulse" />
+                      <span>Novux PCD // REAL-TIME PRICING ARBITRAGE</span>
+                    </div>
+                    <div className="absolute bottom-2.5 right-2.5 bg-emerald-950/90 border border-emerald-500/50 rounded px-2 py-0.5 text-[10px] font-mono text-emerald-300 font-bold">
+                      $/g &bull; $/ml &bull; $/ud
+                    </div>
+                  </div>
                 ) : isCpc && service.image ? (
                   <div className="w-full h-full relative group bg-black">
                     <img
@@ -678,13 +726,7 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
                     <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80 shrink-0" />
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0" />
                     <span className="text-xs text-zinc-300 ml-1 font-semibold truncate">
-                      {isSantaFe
-                        ? 'santafe_bi_pipeline.py'
-                        : isAres
-                        ? 'ares_scraper_engine.py'
-                        : isCot
-                        ? 'novux_cot_engine.wasm'
-                        : 'cpc_pulse_dag.py'}
+                      {terminalMeta.file}
                     </span>
                   </div>
                   <span className="text-[10px] font-bold text-emerald-400 bg-emerald-950/70 border border-emerald-500/40 px-2 py-0.5 rounded">
@@ -696,25 +738,13 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
                   <div className="flex items-start gap-2">
                     <span className="text-zinc-500 shrink-0 w-28">{lang === 'en' ? 'Architecture:' : 'Arquitectura:'}</span>
                     <span className="text-zinc-200 font-semibold truncate">
-                      {isSantaFe
-                        ? 'PostgreSQL + PostGIS + React + D3.js'
-                        : isAres
-                        ? (lang === 'en' ? 'Async Python + Selenium Stealth + In-RAM libxml2' : 'Python Asíncrono + Selenium Stealth + libxml2 en RAM')
-                        : isCot
-                        ? 'WebGL 2.0 + Three.js 3D + Gauss-Haversine WASM'
-                        : 'React 19 + Three.js 3D + FastAPI + Kahn DAG'}
+                      {terminalMeta.arch}
                     </span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-zinc-500 shrink-0 w-28">{lang === 'en' ? 'Verification:' : 'Verificación:'}</span>
                     <span className="text-[#FFE066] font-medium truncate">
-                      {isSantaFe
-                        ? (lang === 'en' ? 'Audit of 131k territorial records in Bogotá' : 'Auditoría 131k registros territoriales en Bogotá')
-                        : isAres
-                        ? (lang === 'en' ? 'Continuous high-availability pipeline & session persistence' : 'Pipeline continuo de alta disponibilidad y persistencia de sesión')
-                        : isCot
-                        ? (lang === 'en' ? 'Sustained 60 FPS GPU & SHA-256 custody hash' : '60 FPS constantes GPU y Hash SHA-256 de custodia')
-                        : (lang === 'en' ? '45 live seats & E-14 vs E-24 tally validation' : '45 curules en vivo y validación de actas E-14 vs E-24')}
+                      {terminalMeta.verify}
                     </span>
                   </div>
                 </div>

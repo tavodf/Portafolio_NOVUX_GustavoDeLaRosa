@@ -380,7 +380,7 @@ export function ProofOfWorkSection() {
               </motion.div>
             )}
 
-            {/* CASO 4: MARKETPULSE */}
+            {/* CASO 4: NOVUX PCD */}
             {activeTab === 'RETAIL' && (
               <motion.div
                 key="RETAIL"
@@ -392,7 +392,7 @@ export function ProofOfWorkSection() {
                 <div className="space-y-4">
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-purple-950/60 border border-purple-500/40 text-purple-300 font-mono text-xs">
                     <TrendingDown size={13} />
-                    <span>{lang === 'en' ? 'CASE-MARKETPULSE // 15,000+ SKU MONITORING' : 'CASE-MARKETPULSE // VIGILANCIA DE 15,000 SKUs'}</span>
+                    <span>{lang === 'en' ? 'CASE-PCD-PRICING // 15,000+ SKU ARBITRAGE' : 'CASE-PCD-PRICING // VIGILANCIA DE 15,000 SKUs'}</span>
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold font-serif text-white">
                     Novux PCD: Market Pricing &amp; Trading Terminal

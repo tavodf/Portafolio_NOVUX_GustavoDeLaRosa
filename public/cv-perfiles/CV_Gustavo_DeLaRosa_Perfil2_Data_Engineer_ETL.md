@@ -6,18 +6,18 @@ Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | 
 ---
 
 ## RESUMEN PROFESIONAL
-Ingeniero de Datos y Especialista en Pipelines ETL/ELT con 1 año y 11 meses de experiencia verificada en el sector público transformando grandes volúmenes de datos no estructurados en almacenes analíticos limpios y estructurados. Experto en deduplicación algorítmica, contratos de datos con Pydantic, modelado dimensional en SQL (Window Functions, CTEs) y orquestación con Python (Pandas, NumPy, AsyncIO), reduciendo en más del 70% los tiempos de consolidación de datos. Certificado por IBM en Python for Data Science & AI, Machine Learning with Python y Data Analytics Essentials.
+Ingeniero de Datos enfocado en convertir información dispersa y sucia en bases limpias y listas para usar. Durante 1 año y 11 meses en el sector público diseñé pipelines ETL/ELT en Python (Pandas, NumPy, Pydantic) y modelos SQL (CTEs, Window Functions) que redujeron en más del 70% los tiempos de consolidación sobre +131.000 registros reales. Certificado por IBM en Python for Data Science & AI, Machine Learning with Python y Data Analytics.
 
 ## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
 ### Ingeniero de Datos & Coordinador Técnico Operativo | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Actualidad)*
-- **Procesamiento ETL de +131.000 Registros:** Construí flujos de transformación en Python que limpiaron registros desestructurados desde mensajería instantánea hacia bases tabulares con cero pérdida de trazabilidad.
-- **Saneamiento y Control de Integridad:** Implementé algoritmos que filtraron inconsistencias en lotes de 8.000 a 5.000 registros de alta fidelidad técnica para seguimiento territorial.
-- **Automatización de Auditoría Espacial:** Desarrollé scripts de validación que auditaron más de 245.000 m² de intervenciones en espacio público con reportes automáticos.
+- Construí flujos en Python que transformaron más de 131.000 mensajes y reportes informales en bases tabulares limpias y trazables.
+- Programé reglas de validación y deduplicación que depuraron lotes de 8.000 registros a 5.000 entradas verificadas para control territorial.
+- Automatizé la validación espacial de más de 245.000 m² intervenidos, reemplazando cruces manuales por reportes consistentes.
 
 ## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **Pipeline de Saneamiento NOVUX PCD (Python, NumPy, Requests):** Normalización matemática de unidades y filtrado automático del 39.2% de ruido en lotes de datos comerciales (8.420 a 5.118 registros limpios).
-- **ARES Scraper Data Engine (Python, AsyncIO, SQLite):** Extracción y almacenamiento por lotes con 98.4% de éxito en solicitudes sin bloqueos.
-- **Endpoints Analíticos NOVUX CPC (FastAPI, PostgreSQL):** Servicios de consulta optimizados alcanzando latencia P95 de 162 ms.
+- **Pipeline de Saneamiento NOVUX PCD (Python, NumPy, Requests):** Normalización de precios y unidades (g/ml/ud) filtrando automáticamente el 39.2% de ruido en catálogos (8.420 a 5.118 registros limpios).
+- **ARES Scraper Data Engine (Python, AsyncIO, SQLite):** Extracción y carga por lotes con 98.4% de efectividad sin bloqueos.
+- **Endpoints Analíticos NOVUX CPC (FastAPI, PostgreSQL):** Servicios de consulta en tiempo real con latencia P95 de 162 ms.
 
 ## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
 - **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad

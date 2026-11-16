@@ -6,23 +6,23 @@ Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | 
 ---
 
 ## RESUMEN PROFESIONAL
-Coordinador de Operaciones y Consultor en Eficiencia Territorial con 1 año y 11 meses de experiencia liderando equipos de campo y modernizando procesos en el sector público (Alcaldía Local de Santa Fe). Diplomado en Conciliación en Equidad (120 horas) por el Centro de Arbitraje y Conciliación de la Cámara de Comercio de Bogotá, con sólida capacidad para la mediación de conflictos en espacio público, gestión comunitaria y articulación interinstitucional. Combino el liderazgo de equipos humanos (coordinación de 60 gestores en calle) con herramientas digitales y datos para eliminar el papeleo manual y garantizar el 100% de cumplimiento institucional.
+Coordinador operativo acostumbrado a trabajar en calle con la gente y a poner orden con herramientas digitales. Llevo 1 año y 11 meses coordinando equipos territoriales en la Alcaldía Local de Santa Fe (hasta 60 gestores en el centro de Bogotá) y soy diplomado en Conciliación en Equidad (120h) por la Cámara de Comercio de Bogotá. Uno el trato humano, el manejo de conflictos y la normativa pública (MIPG) con automatización en datos para ahorrar más del 70% del tiempo en reportes.
 
 ## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
 ### Coordinador Técnico Operativo (UPZ 91, 92 y 93) | Fondo de Desarrollo Local de Santa Fe *(Sept. 2025 – Actualidad)*
-- **Liderazgo y Coordinación en Terreno:** Lideré a 60 gestores en espacio público para inspección, vigilancia y control (IVC), convivencia ciudadana y atención de conflictividades.
-- **Mediación y Gestión Comunitaria:** Apliqué principios de conciliación en equidad y concertación con comerciantes informales y juntas de acción comunal, previniendo escalamientos de conflictos.
-- **Eficiencia de Procesos & MIPG:** Modernicé la rendición de reportes y actas reduciendo los tiempos de consolidación en más del 70% bajo estricto cumplimiento del marco normativo estatal.
+- Coordiné diariamente a 60 gestores en espacio público para jornadas de inspección, vigilancia y control (IVC) y convivencia.
+- Apliqué técnicas de conciliación en equidad y diálogo directo con vendedores informales y juntas comunales para evitar choques y lograr acuerdos sostenibles.
+- Modernicé la entrega de informes y actas bajo marco MIPG, reduciendo los tiempos de consolidación en más del 70%.
 
 ### Gestor de Seguridad y Convivencia Ciudadana | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Sept. 2025)*
-- **Control Territorial:** Verificación de ocupaciones indebidas y levantamiento de datos primarios en zonas críticas del centro de la ciudad.
+- Verifiqué en calle ocupaciones de espacio público y levanté datos primarios confiables en puntos críticos del centro de Bogotá.
 
 ### Operaciones Terrestres & Safety Management System (SMS) | Avianca Express *(2021 – 2023)*
-- **Seguridad Operacional:** Coordinación logística bajo estándares de alta exigencia operacional aeroportuaria con calificación del 100% en SMS y AVSEC.
+- Coordiné operaciones en tierra bajo estándares aeroportuarios exigentes con nota perfecta de 100% en seguridad SMS y AVSEC.
 
 ## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **Gestor Operativo NOVUX COT (Software de Coordinación):** Sistema digital para asignación equilibrada de turnos y verificación fotográfica en terreno de 60 gestores.
-- **Sistematización de Derechos de Petición (LegalTech Asistido):** Flujos automatizados para estructurar diagnósticos y respuestas técnicas oportunas bajo Ley 1755 de 2015.
+- **Gestor Operativo NOVUX COT (Software de Coordinación):** Sistema interno para equilibrar turnos y validar recorridos con evidencia fotográfica de 60 gestores.
+- **Sistematización de Derechos de Petición (LegalTech Asistido):** Flujos ordenados para preparar diagnósticos técnicos y respuestas oportunas bajo la Ley 1755 de 2015.
 
 ## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
 - **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad

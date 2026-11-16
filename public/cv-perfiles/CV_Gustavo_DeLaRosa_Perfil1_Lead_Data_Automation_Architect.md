@@ -6,21 +6,21 @@ Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | 
 ---
 
 ## RESUMEN PROFESIONAL
-Arquitecto de Soluciones de Datos y Automatización con 2 años de trayectoria consolidada (1 año y 11 meses a nivel operativo) integrando ingeniería de software, analítica avanzada y liderazgo operativo en campo (liderando operaciones críticas de datos y 60 gestores territoriales en el sector público). Especialista en construir pipelines ETL resilientes en Python, microservicios FastAPI de baja latencia (<162 ms P95) y sistemas de procesamiento masivo (+131k interacciones operativas estructuradas), reduciendo en más de un 70% los tiempos de respuesta. Respaldado por portafolio en vivo en novuxops.com y más de 920 horas de formación certificada por IBM, Google y la Cámara de Comercio de Bogotá.
+Soy desarrollador Python y coordinador operativo en Bogotá. En casi dos años liderando equipos en campo y construyendo herramientas de datos (60 gestores en el centro de Bogotá), aprendí a resolver cuellos de botella reales con código: pipelines ETL en Python, APIs rápidas en FastAPI (<162 ms P95) y flujos que procesaron +131.000 registros reduciendo en más del 70% el trabajo manual. Todo mi trabajo es verificable en novuxops.com y respaldado por +920 horas de formación con IBM, Google y la Cámara de Comercio de Bogotá.
 
 ## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
 ### Coordinador Técnico Operativo & Analista de Datos Territorial | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Actualidad)*
-- **Liderazgo y Coordinación en Campo:** Lideré a 60 gestores territoriales para inspección, vigilancia y control (IVC) en un corredor con más de 1.2M de población flotante al día.
-- **Arquitectura ETL & Automatización:** Diseñé flujos en Python (Pandas, Regex) para ingesta, limpieza y validación de más de 131.000 registros, auditando la recuperación de 245.000 m² de espacio público.
-- **Calidad de Datos y Reportería:** Estructuré matrices de control de calidad bajo marco MIPG (depuración de 8.000 a 5.000 registros) y dashboards en Looker Studio para toma de decisiones.
+- Coordiné en terreno a 60 gestores territoriales en labores de inspección, vigilancia y control (IVC) en un corredor urbano con más de 1.2M de población flotante.
+- Diseñé flujos en Python (Pandas, Regex) para capturar, limpiar y validar más de 131.000 registros de campo y auditar la recuperación de 245.000 m² de espacio público.
+- Armé matrices de control de calidad bajo marco MIPG (depurando de 8.000 a 5.000 registros confiables) y tableros en Looker Studio para decisiones semanales.
 
 ### Operaciones Terrestres & Safety Management System (SMS) | Avianca Express *(2021 – 2023)*
-- **Seguridad Operacional:** Aplicación de normatividad aeronáutica y protocolos SMS en rampa con 100% de cumplimiento y calificación perfecta en auditorías.
+- Trabajé en rampa bajo normas estrictas de seguridad aérea SMS y AVSEC, logrando 100% de cumplimiento en auditorías operacionales.
 
 ## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **NOVUX COT (Python, FastAPI, GeoPandas, WebGL):** Centro de comando y control C2 para balanceo dinámico de rutas y turnos de 60 gestores territoriales.
-- **NOVUX CPC / Idealista (FastAPI, React, SQL):** Servicios backend de alta velocidad con latencia P95 de 162 ms y automatización del 62% en auditoría normativa.
-- **ARES Scraper L7 & PCD (Python, Playwright, Asyncio):** Motores de extracción web resiliente con 98.4% de efectividad y saneamiento del 39.2% de ruido en datos comerciales.
+- **NOVUX COT (Python, FastAPI, GeoPandas, WebGL):** Herramienta operativa C2 para asignar rutas y balancear turnos de 60 gestores en calle.
+- **NOVUX CPC / Idealista (FastAPI, React, SQL):** Servicios backend con latencia P95 de 162 ms que automatizaron el 62% del seguimiento normativo.
+- **ARES Scraper L7 & PCD (Python, Playwright, Asyncio):** Motores de extracción web con 98.4% de efectividad que filtraron 39.2% de ruido en catálogos comerciales.
 
 ## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
 - **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad
