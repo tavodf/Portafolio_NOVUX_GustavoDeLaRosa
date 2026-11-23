@@ -223,7 +223,7 @@ LIMIT 5;`;
 
         <div className="flex items-center gap-2.5">
           <a
-            href="https://www.linkedin.com/in/tavodelarosaf/?isSelfProfile=true"
+            href="https://www.linkedin.com/in/tavodelarosaf/"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sfx.playClick()}

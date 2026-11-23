@@ -94,9 +94,9 @@ export const servicesEs: Record<string, Service> = {
     ],
     image: '/thumbnails/thumbnail-ares.png',
     videoSrc: '/AresGrid.mp4',
-    videoDemoUrl: 'https://ares-scraper.vercel.app/',
-    externalLink: 'https://ares-scraper.vercel.app/',
-    demoUrl: 'https://ares-scraper.vercel.app/',
+    videoDemoUrl: 'https://ares.novuxops.com/',
+    externalLink: 'https://ares.novuxops.com/',
+    demoUrl: 'https://ares.novuxops.com/',
     ctaText: 'PROBAR DEMO EN VIVO ↗',
     secondaryCtaText: 'SOLICITAR DESARROLLO A MEDIDA',
     keyServices: [
@@ -221,8 +221,8 @@ export const servicesEs: Record<string, Service> = {
       'Sistemas de Monitoreo de Opinión y Análisis de Redes a Escala (+3.86M)'
     ],
     image: '/thumbnails/thumbnail-cpc.png',
-    externalLink: 'https://novux-market-pulse.vercel.app/',
-    demoUrl: 'https://novux-market-pulse.vercel.app/',
+    externalLink: 'https://cpc.novuxops.com/',
+    demoUrl: 'https://cpc.novuxops.com/',
     ctaText: 'PROBAR DEMO EN VIVO ↗',
     secondaryCtaText: 'SOLICITAR DESARROLLO A MEDIDA',
     keyServices: [
@@ -287,8 +287,8 @@ export const servicesEs: Record<string, Service> = {
       'Integración con ERPs, CRMs y Canales de Venta E-commerce'
     ],
     image: '/thumbnails/thumbnail-pcd.png',
-    externalLink: 'https://market-pricing-engine-pcd-zeta.vercel.app/',
-    demoUrl: 'https://market-pricing-engine-pcd-zeta.vercel.app/',
+    externalLink: 'https://pricing.novuxops.com/',
+    demoUrl: 'https://pricing.novuxops.com/',
     ctaText: 'PROBAR DEMO EN VIVO ↗',
     secondaryCtaText: 'SOLICITAR DESARROLLO A MEDIDA',
     keyServices: [
@@ -432,9 +432,9 @@ export const servicesEn: Record<string, Service> = {
     ],
     image: '/thumbnails/thumbnail-ares.png',
     videoSrc: '/AresGrid.mp4',
-    videoDemoUrl: 'https://ares-scraper.vercel.app/',
-    externalLink: 'https://ares-scraper.vercel.app/',
-    demoUrl: 'https://ares-scraper.vercel.app/',
+    videoDemoUrl: 'https://ares.novuxops.com/',
+    externalLink: 'https://ares.novuxops.com/',
+    demoUrl: 'https://ares.novuxops.com/',
     ctaText: 'TRY LIVE DEMO ↗',
     secondaryCtaText: 'REQUEST CUSTOM DEVELOPMENT',
     keyServices: [
@@ -559,8 +559,8 @@ export const servicesEn: Record<string, Service> = {
       'Large-Scale Digital Sentiment & Influence Tracking (+3.86M)'
     ],
     image: '/thumbnails/thumbnail-cpc.png',
-    externalLink: 'https://novux-market-pulse.vercel.app/',
-    demoUrl: 'https://novux-market-pulse.vercel.app/',
+    externalLink: 'https://cpc.novuxops.com/',
+    demoUrl: 'https://cpc.novuxops.com/',
     ctaText: 'TRY LIVE DEMO ↗',
     secondaryCtaText: 'REQUEST CUSTOM DEVELOPMENT',
     keyServices: [
@@ -625,8 +625,8 @@ export const servicesEn: Record<string, Service> = {
       'Direct ERP, CRM, and E-commerce Channel Integrations'
     ],
     image: '/thumbnails/thumbnail-pcd.png',
-    externalLink: 'https://market-pricing-engine-pcd-zeta.vercel.app/',
-    demoUrl: 'https://market-pricing-engine-pcd-zeta.vercel.app/',
+    externalLink: 'https://pricing.novuxops.com/',
+    demoUrl: 'https://pricing.novuxops.com/',
     ctaText: 'TRY LIVE DEMO ↗',
     secondaryCtaText: 'REQUEST CUSTOM DEVELOPMENT',
     keyServices: [

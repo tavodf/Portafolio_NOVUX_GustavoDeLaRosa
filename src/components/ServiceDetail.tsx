@@ -199,7 +199,7 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
             <LanguageSwitcher />
 
             <a
-              href="https://www.linkedin.com/in/tavodelarosaf/?isSelfProfile=true"
+              href="https://www.linkedin.com/in/tavodelarosaf/"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => sfx.playClick()}
@@ -450,7 +450,7 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
           <LanguageSwitcher />
 
           <a
-            href="https://www.linkedin.com/in/tavodelarosaf/?isSelfProfile=true"
+            href="https://www.linkedin.com/in/tavodelarosaf/"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sfx.playClick()}

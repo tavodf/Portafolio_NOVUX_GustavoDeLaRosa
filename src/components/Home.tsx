@@ -88,7 +88,7 @@ export function Home({
             <LanguageSwitcher />
 
             <a
-              href="https://www.linkedin.com/in/tavodelarosaf/?isSelfProfile=true"
+              href="https://www.linkedin.com/in/tavodelarosaf/"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => sfx.playClick()}
@@ -341,7 +341,7 @@ export function Home({
           </a>
 
           <a
-            href="https://www.linkedin.com/in/tavodelarosaf/?isSelfProfile=true"
+            href="https://www.linkedin.com/in/tavodelarosaf/"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sfx.playClick()}
@@ -361,7 +361,7 @@ export function Home({
 
         <div className="flex items-center gap-4 flex-wrap justify-center">
           <a
-            href="https://www.linkedin.com/in/tavodelarosaf/?isSelfProfile=true"
+            href="https://www.linkedin.com/in/tavodelarosaf/"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sfx.playClick()}

@@ -6,8 +6,8 @@ import path from 'path';
 import { defineConfig, Plugin } from 'vite';
 
 function novuxCentralConsciousnessPlugin(): Plugin {
-  const scriptPath = 'D:\\Worck\\01_PROYECTOS\\00_NOVUX_CONSCIOUSNESS_CORP\\01_AGENTS_CORE\\agt_core_founder\\novux_central_consciousness.py';
-  const stateJsonPath = 'D:\\Worck\\01_PROYECTOS\\00_NOVUX_CONSCIOUSNESS_CORP\\00_RESEARCH_LAB\\AUDIT_APPS_PAUSADAS\\central_consciousness_state.json';
+  const scriptPath = 'D:\\Worck\\01_NOVUX_SAS\\NOVUX_CORPORATIVO\\01_Consciousness_Corp\\01_AGENTS_CORE\\agt_core_founder\\novux_central_consciousness.py';
+  const stateJsonPath = 'D:\\Worck\\01_NOVUX_SAS\\NOVUX_CORPORATIVO\\01_Consciousness_Corp\\00_RESEARCH_LAB\\AUDIT_APPS_PAUSADAS\\central_consciousness_state.json';
 
   return {
     name: 'novux-central-consciousness-local',

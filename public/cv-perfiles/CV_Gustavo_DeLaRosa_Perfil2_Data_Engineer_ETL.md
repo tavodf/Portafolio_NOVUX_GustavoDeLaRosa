@@ -1,32 +1,51 @@
 # GUSTAVO ALBERTO DE LA ROSA FLÓREZ
-**Data Engineer & ETL Pipeline Specialist | Python (Pandas/NumPy) · SQL · BigQuery · Data Quality**
+**Data Engineer & ETL Pipeline Specialist | Python · Pandas · SQL · Data Cleaning · FastAPI**
 
-Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | Gustavodlr53@gmail.com | +57 319 6300410 | [LinkedIn](https://linkedin.com/in/tavodelarosaf) | [GitHub](https://github.com/tavodf)
+Bogotá D.C., Colombia | Portafolio Web en Producción: [novuxops.com](https://www.novuxops.com/) | Correo: Gustavodlr53@gmail.com | Tel: +57 319 6300410 | [LinkedIn](https://linkedin.com/in/tavodelarosaf) | [GitHub](https://github.com/tavodf)
 
 ---
 
 ## RESUMEN PROFESIONAL
-Ingeniero de Datos enfocado en convertir información dispersa y sucia en bases limpias y listas para usar. Durante 1 año y 11 meses en el sector público diseñé pipelines ETL/ELT en Python (Pandas, NumPy, Pydantic) y modelos SQL (CTEs, Window Functions) que redujeron en más del 70% los tiempos de consolidación sobre +131.000 registros reales. Certificado por IBM en Python for Data Science & AI, Machine Learning with Python y Data Analytics.
+Profesional multidisciplinario de 37 años, con bases en Ingeniería de Sistemas y Derecho enfocado en ingeniería de datos y automatización ETL en producción. Entiendo que los datos y el código no son fines en sí mismos, sino herramientas para ordenar flujos caóticos y resolver problemas reales de negocio. Diseñé la arquitectura de datos que estructuró más de 131.000 registros territoriales en la Alcaldía de Santa Fe coordinando a 60 gestores en grupos de 3, 4 y 6 integrantes (reduciendo inconsistencias de 8.000 a 5.000 registros saneados) y construí el motor de normalización comercial NOVUX PCD para arbitraje multitienda. Código en producción verificable en novuxops.com.
 
-## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
-### Ingeniero de Datos & Coordinador Técnico Operativo | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Actualidad)*
-- Construí flujos en Python que transformaron más de 131.000 mensajes y reportes informales en bases tabulares limpias y trazables.
-- Programé reglas de validación y deduplicación que depuraron lotes de 8.000 registros a 5.000 entradas verificadas para control territorial.
-- Automatizé la validación espacial de más de 245.000 m² intervenidos, reemplazando cruces manuales por reportes consistentes.
+## EXPERIENCIA LABORAL, GESTIÓN TERRITORIAL & SISTEMAS EN PRODUCCIÓN
+### Coordinador Técnico Operativo & Analista de Datos Territorial | Fondo de Desarrollo Local de Santa Fe (Alcaldía Local de Santa Fe) | Bogotá D.C. *(Septiembre 2025 – Octubre 2026)*
+- **Liderazgo Humano y Territorial:** Coordiné en terreno a 60 gestores territoriales en el centro de Bogotá organizados en grupos de 3, 4 y 6 integrantes dependiendo de la actividad operativa, para acciones de Inspección, Vigilancia y Control (IVC), convivencia ciudadana y recuperación de espacio público en las UPZ 91, 92 y 93 (área con más de 1.2M de población flotante diaria).
+- **Ingeniería de Datos y Automatización ETL:** Diseñé e implementé pipelines en Python (Pandas, Regex) que procesaron y estructuraron más de 131.000 interacciones operativas no estructuradas y auditaron la recuperación de 245.000 m² de espacio público, reduciendo los tiempos de consolidación técnica en más de un 70%.
+- **Monitoreo BI & Calidad de Datos (MIPG):** Estructuré matrices de depuración que redujeron inconsistencias operativas de 8.000 a 5.000 registros saneados y desarrollé tableros en Looker Studio y Excel Avanzado para la toma de decisiones en mesas institucionales.
 
-## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **Pipeline de Saneamiento NOVUX PCD (Python, NumPy, Requests):** Normalización de precios y unidades (g/ml/ud) filtrando automáticamente el 39.2% de ruido en catálogos (8.420 a 5.118 registros limpios).
-- **ARES Scraper Data Engine (Python, AsyncIO, SQLite):** Extracción y carga por lotes con 98.4% de efectividad sin bloqueos.
-- **Endpoints Analíticos NOVUX CPC (FastAPI, PostgreSQL):** Servicios de consulta en tiempo real con latencia P95 de 162 ms.
+### Gestor de Seguridad y Convivencia Ciudadana | Fondo de Desarrollo Local de Santa Fe (Alcaldía Local de Santa Fe) | Bogotá D.C. *(Diciembre 2024 – Septiembre 2025)*
+- **Inspección en Terreno y Mediación Comunitaria:** Ejecución directa de recorridos de verificación y mediación en calle para la preservación del orden, censo en campo y prevención de ocupaciones indebidas en zonas de alta tensión social.
+- **Levantamiento de Información Primaria:** Recolección y sistematización de datos en calle que nutrieron los diagnósticos preventivos y mapas de riesgo territorial de la localidad.
 
-## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
-- **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad
-- **IBM SkillsBuild & Coursera:** Python for Data Science, AI & Development | Machine Learning with Python | Data Visualization with Excel & Cognos | Agile Explorer (Credly)
-- **MinTIC & Univ. Distrital:** Formación Continua en Lenguaje de Programación Python (50h)
-- **Avianca Express:** Safety Management System (SMS) Nota: 100% | Seguridad de la Aviación (AVSEC) Nota: 100% | Ley FCPA Anticorrupción
-- **Google & SENA:** Google AI Essentials | Certificación Profesional en Comercio Electrónico (40h, EOI España)
+### Desarrollador de Software, Automatización y Soluciones Digitales | NOVUX D&D / Consultor Independiente *(Actualidad)*
+- **Construcción de Sistemas en Producción:** Diseño y despliegue de plataformas modulares: ARES Scraper (extracción web resiliente con 98.4% de efectividad y bypass WAF L7), NOVUX PCD (terminal de normalización de datos comerciales multitienda y arbitraje de precios) y NOVUX COT (control logístico y gemelo digital táctico de personal).
+- **Desarrollo E-Commerce y Estrategia Digital:** Estructuración de plataformas comerciales y catálogos interactivos ligeros con conexión a pasarelas conversacionales (WhatsApp Business API).
 
-## COMPETENCIAS CLAVE
-- **Pipelines & ETL:** Python 3.11 (Pandas, NumPy, Asyncio, Pydantic, SQLAlchemy 2.0), Ingesta Masiva, Data Cleaning, Regex/NLP
-- **Bases de Datos & SQL:** SQL Avanzado (Window Functions, CTEs, Particionamiento), PostgreSQL, BigQuery, SQLite
-- **Herramientas & Entorno:** Git/GitHub, Linux/Bash, Looker Studio, APIs REST, Metodología Ágil
+### Operaciones Terrestres, Seguridad Operacional (SMS) & Cumplimiento | Avianca Express | Aeropuerto Internacional El Dorado *(Octubre 2022 – Mayo 2023)*
+- **Seguridad Operacional (SMS):** Gestión de protocolos de seguridad en rampa y operaciones terrestres bajo estándares aeronáuticos internacionales, certificado con calificación de 100.00% en Safety Management System.
+- **Cumplimiento Normativo y Ética Corporativa:** Aplicación estricta de normatividad anticorrupción (FCPA), protocolos de seguridad aeroportuaria AVSEC (100% calificación) y manejo logístico de pasajeros y equipajes especiales.
+
+## ECOSISTEMA TÉCNICO NOVUX D&D (PROYECTOS EN PRODUCCIÓN — novuxops.com)
+- **NOVUX PCD Pipeline (Python, Pandas, NumPy, JSON Schema):** Procesamiento y depuración de catálogos comerciales reduciendo un 39.2% de ruido con integridad relacional 100%.
+- **ARES Scraper Ingest Engine (Playwright, Asyncio, BeautifulSoup4):** Ingesta automatizada de miles de puntos de datos de retail con validación estricta de esquemas Pydantic.
+- **Matriz de Datos Territorial Santa Fe (Python, Pandas, OpenPyXL, Looker):** Consolidación de 131.000 filas de inspección territorial reduciendo tiempos de reporte en más del 70%.
+
+## TRAYECTORIA MULTIDISCIPLINARIA & FORMACIÓN ACADÉMICA
+- **Ingeniería de Sistemas (Bases Algorítmicas):** 4 semestres aprobados (Universidad Piloto de Colombia & Universidad San Buenaventura). Fundamentos de computación, estructuras de datos, lógica algorítmica y arquitectura de sistemas.
+- **Ciencias Jurídicas y Derecho (Marco Regulatorio):** 8 semestres aprobados (Universidad La Gran Colombia). Pensamiento analítico crítico, hermenéutica jurídica, contratos, compliance, derecho administrativo y gobernanza pública.
+- **Producción de Imagen & Comunicación Visual:** Formación técnica y profesional en Zona Cinco y Universidad Jorge Tadeo Lozano (UTADEO). Composición estética, diseño de interfaz UI/UX, narrativa y comunicación visual de impacto.
+- **Educación Secundaria Oficial:** Título de Bachiller Académico debidamente acreditado para trámites de contratación formal.
+
+## CERTIFICACIONES VERIFICABLES (IBM, ORACLE, GOOGLE, CCB)
+- **Oracle Next Education / Alura Latam:** Diploma Consolidador Formación Principiante en Programación (Lógica, JavaScript, Git/GitHub, HTML5, CSS3) | Diploma Desarrollo Personal & Metodologías Ágiles
+- **IBM SkillsBuild & Coursera:** Data Analytics Essentials (Credly Oficial) | Machine Learning with Python | Data Visualization & Dashboards (Credly) | Agile Explorer (Credly) | Cybersecurity Fundamentals (Credly)
+- **Universidad Distrital FJC / MinTIC:** Certificación Universitaria: Lenguaje de Programación Python para Ciencia de Datos
+- **Cámara de Comercio de Bogotá:** Diplomado Conciliación en Equidad (120h, Centro de Arbitraje) | Certificado Marketing Digital para E-Commerce | Branding y Gestión Estratégica de Marca
+- **Google Actívate & Avianca Express:** Certificado Comercio Electrónico (40h) | Certificaciones Oficiales SMS Aeronáutico (100%) y AVSEC (100%)
+
+## COMPETENCIAS TÉCNICAS & HABILIDADES INTERDISCIPLINARIAS
+- **Ingeniería de Datos:** ETL/ELT Pipelines, Pandas, NumPy, Data Cleansing, Deduplicación, Esquemas Relacionales.
+- **Backend & APIs:** Python 3.11+, FastAPI, REST APIs, JSON/CSV/Parquet, SQLite, PostgreSQL.
+- **Calidad del Dato:** Gobernanza MIPG, Auditoría de Integridad, Validación Pydantic, Automatización Regex.
+- **Herramientas Analíticas:** Looker Studio, Excel Avanzado (Power Query), Git/GitHub, Docker.

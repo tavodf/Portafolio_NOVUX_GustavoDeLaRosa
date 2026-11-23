@@ -1,32 +1,51 @@
 # GUSTAVO ALBERTO DE LA ROSA FLÓREZ
-**Senior Data Analyst & BI Lead | SQL · Python · Looker Studio · Excel Analítico · KPIs & Dashboarding**
+**Senior Data Analyst & BI Specialist | Looker Studio · Excel Avanzado · Python · SQL · Dashboards**
 
-Bogotá, Colombia | Portafolio Web: [novuxops.com](https://www.novuxops.com/) | Gustavodlr53@gmail.com | +57 319 6300410 | [LinkedIn](https://linkedin.com/in/tavodelarosaf) | [GitHub](https://github.com/tavodf)
+Bogotá D.C., Colombia | Portafolio Web en Producción: [novuxops.com](https://www.novuxops.com/) | Correo: Gustavodlr53@gmail.com | Tel: +57 319 6300410 | [LinkedIn](https://linkedin.com/in/tavodelarosaf) | [GitHub](https://github.com/tavodf)
 
 ---
 
 ## RESUMEN PROFESIONAL
-Analista de Datos y especialista en BI con casi 2 años traduciendo datos operativos complejos en tableros claros y métricas accionables. Trabajo el ciclo completo de análisis con SQL, Python (Pandas, Matplotlib), Excel avanzado y Looker Studio para ayudar a equipos directivos a ver qué está pasando en terreno (>1.2M de población flotante) sin esperar días por un informe. Certificado por IBM en Data Visualization, Excel y Machine Learning.
+Profesional multidisciplinario de 37 años, con bases en Ingeniería de Sistemas y Derecho especializado en analítica de datos e inteligencia de negocios (BI). Entiendo que las métricas y los tableros son herramientas para tomar decisiones claras bajo alta presión operativa. En la Alcaldía Local de Santa Fe diseñé los modelos analíticos y dashboards en Looker Studio y Excel Avanzado que auditaron más de 245.000 m² de espacio público recuperado y el despliegue de 60 gestores organizados en grupos de 3, 4 y 6 según la actividad. Con insignias oficiales Credly de IBM en Data Analytics y Dashboards, mi trabajo es verificable en novuxops.com.
 
-## EXPERIENCIA LABORAL Y GESTIÓN OPERATIVA
-### Analista de Datos Territorial & Coordinador Operativo | Fondo de Desarrollo Local de Santa Fe *(Dic. 2024 – Actualidad)*
-- Diseñé tableros ejecutivos y mapas en Looker Studio que recortaron en más del 70% el tiempo necesario para entregar el balance semanal.
-- Definí indicadores claros para medir cobertura diaria y resultados de 60 gestores sobre 245.000 m² auditados.
-- Crucé bases dispersas con SQL y Python para encontrar inconsistencias tempranas y cuellos de botella en terreno.
+## EXPERIENCIA LABORAL, GESTIÓN TERRITORIAL & SISTEMAS EN PRODUCCIÓN
+### Coordinador Técnico Operativo & Analista de Datos Territorial | Fondo de Desarrollo Local de Santa Fe (Alcaldía Local de Santa Fe) | Bogotá D.C. *(Septiembre 2025 – Octubre 2026)*
+- **Liderazgo Humano y Territorial:** Coordiné en terreno a 60 gestores territoriales en el centro de Bogotá organizados en grupos de 3, 4 y 6 integrantes dependiendo de la actividad operativa, para acciones de Inspección, Vigilancia y Control (IVC), convivencia ciudadana y recuperación de espacio público en las UPZ 91, 92 y 93 (área con más de 1.2M de población flotante diaria).
+- **Ingeniería de Datos y Automatización ETL:** Diseñé e implementé pipelines en Python (Pandas, Regex) que procesaron y estructuraron más de 131.000 interacciones operativas no estructuradas y auditaron la recuperación de 245.000 m² de espacio público, reduciendo los tiempos de consolidación técnica en más de un 70%.
+- **Monitoreo BI & Calidad de Datos (MIPG):** Estructuré matrices de depuración que redujeron inconsistencias operativas de 8.000 a 5.000 registros saneados y desarrollé tableros en Looker Studio y Excel Avanzado para la toma de decisiones en mesas institucionales.
 
-## PROYECTOS TÉCNICOS & PORTAFOLIO EN PRODUCCIÓN (novuxops.com)
-- **Command Center Analítico NOVUX CPC (Python, Looker Studio, SQL):** Modelo de puntaje (0-100) para seguir el desempeño de 229 actores públicos con +62% de automatización.
-- **Monitor de Precios Multitienda NOVUX PCD (Python, Matplotlib, Excel):** Comparador visual de precios entre grandes superficies eliminando el 39.2% de datos ruidosos.
-- **Matriz de Turnos y Cobertura NOVUX COT (Pandas, GeoPandas, Looker Studio):** Modelo de distribución de personal con margen de respaldo del 10%-15%.
+### Gestor de Seguridad y Convivencia Ciudadana | Fondo de Desarrollo Local de Santa Fe (Alcaldía Local de Santa Fe) | Bogotá D.C. *(Diciembre 2024 – Septiembre 2025)*
+- **Inspección en Terreno y Mediación Comunitaria:** Ejecución directa de recorridos de verificación y mediación en calle para la preservación del orden, censo en campo y prevención de ocupaciones indebidas en zonas de alta tensión social.
+- **Levantamiento de Información Primaria:** Recolección y sistematización de datos en calle que nutrieron los diagnósticos preventivos y mapas de riesgo territorial de la localidad.
 
-## CERTIFICACIONES VERIFICABLES & FORMACIÓN CONTINUA
-- **Cámara de Comercio de Bogotá:** Diplomado de Conciliación en Equidad (120h, Centro de Arbitraje y Conciliación) | IX Congreso Nacional de Justicia en Equidad
-- **IBM SkillsBuild & Coursera:** Python for Data Science, AI & Development | Machine Learning with Python | Data Visualization with Excel & Cognos | Agile Explorer (Credly)
-- **MinTIC & Univ. Distrital:** Formación Continua en Lenguaje de Programación Python (50h)
-- **Avianca Express:** Safety Management System (SMS) Nota: 100% | Seguridad de la Aviación (AVSEC) Nota: 100% | Ley FCPA Anticorrupción
-- **Google & SENA:** Google AI Essentials | Certificación Profesional en Comercio Electrónico (40h, EOI España)
+### Desarrollador de Software, Automatización y Soluciones Digitales | NOVUX D&D / Consultor Independiente *(Actualidad)*
+- **Construcción de Sistemas en Producción:** Diseño y despliegue de plataformas modulares: ARES Scraper (extracción web resiliente con 98.4% de efectividad y bypass WAF L7), NOVUX PCD (terminal de normalización de datos comerciales multitienda y arbitraje de precios) y NOVUX COT (control logístico y gemelo digital táctico de personal).
+- **Desarrollo E-Commerce y Estrategia Digital:** Estructuración de plataformas comerciales y catálogos interactivos ligeros con conexión a pasarelas conversacionales (WhatsApp Business API).
 
-## COMPETENCIAS CLAVE
-- **Analítica & BI:** Looker Studio, Excel Analítico (Power Query, Modelos de Datos), IBM Cognos, Dashboards Ejecutivos, KPIs
-- **Análisis Técnico:** SQL (Consultas complejas, agrupaciones, Window Functions), Python (Pandas, Matplotlib, Scikit-learn)
-- **Habilidades de Negocio:** Google Data Analytics Framework, Metodología Agile, Presentación de Insights a Stakeholders
+### Operaciones Terrestres, Seguridad Operacional (SMS) & Cumplimiento | Avianca Express | Aeropuerto Internacional El Dorado *(Octubre 2022 – Mayo 2023)*
+- **Seguridad Operacional (SMS):** Gestión de protocolos de seguridad en rampa y operaciones terrestres bajo estándares aeronáuticos internacionales, certificado con calificación de 100.00% en Safety Management System.
+- **Cumplimiento Normativo y Ética Corporativa:** Aplicación estricta de normatividad anticorrupción (FCPA), protocolos de seguridad aeroportuaria AVSEC (100% calificación) y manejo logístico de pasajeros y equipajes especiales.
+
+## ECOSISTEMA TÉCNICO NOVUX D&D (PROYECTOS EN PRODUCCIÓN — novuxops.com)
+- **Dashboard Ejecutivo Santa Fe (Looker Studio, Google Sheets, Python):** Monitoreo territorial de 60 gestores con actualización diaria de indicadores de convivencia e IVC.
+- **NOVUX CPC Analytics Engine (Python, Pandas, FastAPI, React):** Motor de scoring cuantitativo y visualización ejecutiva con respuesta en menos de 180 ms.
+- **Arbitraje de Datos Comerciales (Excel Avanzado, Power Query, Pandas):** Análisis comparativo de más de 5.000 productos con curvas de dispersión y métricas de margen.
+
+## TRAYECTORIA MULTIDISCIPLINARIA & FORMACIÓN ACADÉMICA
+- **Ingeniería de Sistemas (Bases Algorítmicas):** 4 semestres aprobados (Universidad Piloto de Colombia & Universidad San Buenaventura). Fundamentos de computación, estructuras de datos, lógica algorítmica y arquitectura de sistemas.
+- **Ciencias Jurídicas y Derecho (Marco Regulatorio):** 8 semestres aprobados (Universidad La Gran Colombia). Pensamiento analítico crítico, hermenéutica jurídica, contratos, compliance, derecho administrativo y gobernanza pública.
+- **Producción de Imagen & Comunicación Visual:** Formación técnica y profesional en Zona Cinco y Universidad Jorge Tadeo Lozano (UTADEO). Composición estética, diseño de interfaz UI/UX, narrativa y comunicación visual de impacto.
+- **Educación Secundaria Oficial:** Título de Bachiller Académico debidamente acreditado para trámites de contratación formal.
+
+## CERTIFICACIONES VERIFICABLES (IBM, ORACLE, GOOGLE, CCB)
+- **Oracle Next Education / Alura Latam:** Diploma Consolidador Formación Principiante en Programación (Lógica, JavaScript, Git/GitHub, HTML5, CSS3) | Diploma Desarrollo Personal & Metodologías Ágiles
+- **IBM SkillsBuild & Coursera:** Data Analytics Essentials (Credly Oficial) | Machine Learning with Python | Data Visualization & Dashboards (Credly) | Agile Explorer (Credly) | Cybersecurity Fundamentals (Credly)
+- **Universidad Distrital FJC / MinTIC:** Certificación Universitaria: Lenguaje de Programación Python para Ciencia de Datos
+- **Cámara de Comercio de Bogotá:** Diplomado Conciliación en Equidad (120h, Centro de Arbitraje) | Certificado Marketing Digital para E-Commerce | Branding y Gestión Estratégica de Marca
+- **Google Actívate & Avianca Express:** Certificado Comercio Electrónico (40h) | Certificaciones Oficiales SMS Aeronáutico (100%) y AVSEC (100%)
+
+## COMPETENCIAS TÉCNICAS & HABILIDADES INTERDISCIPLINARIAS
+- **Visualización & BI:** Looker Studio, Power BI, Dashboards Ejecutivos, Excel Avanzado (Power Query, Tablas Dinámicas).
+- **Análisis Cuantitativo:** Python (Pandas, Matplotlib, Seaborn), SQL, Análisis Exploratorio (EDA), KPIs Operativos.
+- **Gobernanza de Información:** Modelos MIPG, Depuración de Registros, Conciliación de Inconsistencias, Métricas SLA.
+- **Habilidades Estratégicas:** Presentación ante directivos, Mediación en mesas institucionales, Storytelling con Datos.
