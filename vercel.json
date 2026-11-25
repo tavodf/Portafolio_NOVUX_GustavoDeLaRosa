@@ -40,7 +40,7 @@
       "destination": "/sitemap.xml"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!_vercel/).*)",
       "destination": "/index.html"
     }
   ]
