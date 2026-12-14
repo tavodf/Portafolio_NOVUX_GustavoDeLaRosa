@@ -7,7 +7,7 @@ import {
 import { sfx } from '../utils/soundEffects';
 import { useLanguage } from '../context/LanguageContext';
 
-const DEFAULT_WEBHOOK_URL = (import.meta as any).env?.VITE_GOOGLE_SHEETS_WEBHOOK_URL || 'https://script.google.com/macros/s/AKfycbwNnNewUu94j1FEPH4SFvs_hUVzD1__txyA1o9sTroozVqpTLbnZvjNjCP9aa3yNuQL/exec';
+const DEFAULT_WEBHOOK_URL = (import.meta as any).env?.VITE_GOOGLE_SHEETS_WEBHOOK_URL || '';
 
 const GOOGLE_APPS_SCRIPT_TEMPLATE = `/**
  * NOVUX Data & Development - Official Google Sheets Webhook & Email Alert

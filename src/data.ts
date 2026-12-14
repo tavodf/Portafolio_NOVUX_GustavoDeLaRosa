@@ -317,6 +317,28 @@ export const servicesEs: Record<string, Service> = {
       { name: 'Recharts', iconName: 'chart' },
     ]
   },
+  'CASE-SALES-COPILOT': {
+    id: 'CASE-SALES-COPILOT',
+    categoryTitle: '[ SALES COPILOT ]',
+    shortIdentifier: '[ SALES COPILOT ]',
+    tag: '[ SALES COPILOT ]',
+    caseBadge: 'CASE-SALES-COPILOT',
+    statusTag: '[OPERACIÓN INTERNA HITL // EVENT SOURCING + WA DMZ]',
+    keyMetric: 'Prospección B2B + DQS 0-100 + DMZ WhatsApp + Tesorería 50/50',
+    shortDescription: 'Centro de comando comercial HITL con agentes de prospección, calificación DQS, mensajería WhatsApp DMZ y control de tesorería.',
+    heading: 'NOVUX SALES COPILOT — Motor Comercial HITL & WhatsApp DMZ',
+    description: 'Orquestador comercial interno construido con FastAPI, SQLite WAL (Event Sourcing) y Baileys DMZ para prospección B2B, seguimiento multicanal y control de cierres sin intervención manual repetitiva.',
+    businessProblem: 'Equipos comerciales que pierden oportunidades por seguimiento inconsistente, prospección manual lenta y falta de trazabilidad entre WhatsApp, CRM y cobros.',
+    businessValue: 'Automatización gobernada (Human-in-the-Loop) desde la detección del lead hasta el anticipo 50/50, con auditoría completa en SQLite Event Sourcing.',
+    targetAudience: 'Empresas B2B, Agencias de Servicios, Distribuidoras y Equipos de Ventas Consultivas.',
+    ctaText: 'COTIZAR ARQUITECTURA CRM',
+    techStack: [
+      { name: 'Python / FastAPI', iconName: 'python' },
+      { name: 'SQLite WAL', iconName: 'database' },
+      { name: 'Node + Baileys DMZ', iconName: 'shield' },
+      { name: 'Agentes HITL', iconName: 'cpu' },
+    ]
+  },
   'LABORATORIO_INVESTIGACION': {
     id: 'LABORATORIO_INVESTIGACION',
     categoryTitle: 'LABORATORIO E INVESTIGACIÓN',
@@ -655,6 +677,28 @@ export const servicesEn: Record<string, Service> = {
       { name: 'Recharts', iconName: 'chart' },
     ]
   },
+  'CASE-SALES-COPILOT': {
+    id: 'CASE-SALES-COPILOT',
+    categoryTitle: '[ SALES COPILOT ]',
+    shortIdentifier: '[ SALES COPILOT ]',
+    tag: '[ SALES COPILOT ]',
+    caseBadge: 'CASE-SALES-COPILOT',
+    statusTag: '[INTERNAL HITL OPS // EVENT SOURCING + WA DMZ]',
+    keyMetric: 'B2B Prospecting + DQS 0-100 + WhatsApp DMZ + 50/50 Treasury',
+    shortDescription: 'HITL commercial command center with prospecting agents, DQS scoring, isolated WhatsApp DMZ, and treasury tracking.',
+    heading: 'NOVUX SALES COPILOT — HITL Commercial Engine & WhatsApp DMZ',
+    description: 'Internal commercial orchestrator powered by FastAPI, SQLite WAL Event Sourcing, and Baileys DMZ for B2B lead discovery, structured follow-up, and auditable closing workflows.',
+    businessProblem: 'B2B sales teams losing deals due to slow manual prospecting, fragmented WhatsApp threads, and zero traceability between outreach and collections.',
+    businessValue: 'Governed Human-in-the-Loop automation from lead discovery to 50/50 closing with full Event Sourcing auditability.',
+    targetAudience: 'B2B Companies, Service Agencies, Distributors, and Consultative Sales Teams.',
+    ctaText: 'REQUEST CRM ARCHITECTURE',
+    techStack: [
+      { name: 'Python / FastAPI', iconName: 'python' },
+      { name: 'SQLite WAL', iconName: 'database' },
+      { name: 'Node + Baileys DMZ', iconName: 'shield' },
+      { name: 'HITL Agents', iconName: 'cpu' },
+    ]
+  },
 
   'LABORATORIO_INVESTIGACION': {
     id: 'LABORATORIO_INVESTIGACION',
@@ -704,6 +748,7 @@ export const getLocalizedServiceList = (lang: 'es' | 'en' = 'es'): Service[] => 
     current['CASE-COT-OPS'],
     current['CASE-CPC-PULSE'],
     current['CASE-PCD-PRICING'],
+    current['CASE-SALES-COPILOT'],
     current['LABORATORIO_INVESTIGACION']
   ];
 };
@@ -716,6 +761,7 @@ export const serviceList = [
   servicesEs['CASE-COT-OPS'],
   servicesEs['CASE-CPC-PULSE'],
   servicesEs['CASE-PCD-PRICING'],
+  servicesEs['CASE-SALES-COPILOT'],
   servicesEs['LABORATORIO_INVESTIGACION']
 ];
 

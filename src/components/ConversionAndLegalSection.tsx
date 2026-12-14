@@ -207,11 +207,11 @@ export function ConversionAndLegalSection() {
                 />
                 {lang === 'en' ? (
                   <span>
-                    I authorize the processing of my contact details in accordance with <strong className="text-zinc-200">Data Protection Law 1581 of 2012</strong> and the Information Processing Policy (PTI) of NOVUX S.A.S. exclusively for quoting and commercial communication purposes.
+                    I authorize the processing of my contact details in accordance with <strong className="text-zinc-200">Data Protection Law 1581 of 2012</strong> and the Information Processing Policy (PTI) of NOVUX (Gustavo Alberto De La Rosa Flórez — Natural Person with RUT) exclusively for quoting and commercial communication purposes.
                   </span>
                 ) : (
                   <span>
-                    Autorizo el tratamiento de mis datos de contacto conforme a la <strong className="text-zinc-200">Ley 1581 de 2012</strong> de la República de Colombia y la Política de Tratamiento de Información (PTI) de NOVUX S.A.S. para fines exclusivos de cotización y relacionamiento comercial.
+                    Autorizo el tratamiento de mis datos de contacto conforme a la <strong className="text-zinc-200">Ley 1581 de 2012</strong> de la República de Colombia y la Política de Tratamiento de Información (PTI) de NOVUX (Gustavo Alberto De La Rosa Flórez — Persona Natural con RUT) para fines exclusivos de cotización y relacionamiento comercial.
                   </span>
                 )}
               </label>
@@ -248,7 +248,7 @@ export function ConversionAndLegalSection() {
           <div className="bg-[#0e0e15] border border-zinc-800 rounded-xl p-6 shadow-xl">
             <div className="flex items-center gap-2 text-xs font-mono text-[#FFE066] mb-3">
               <Lock size={14} className="text-[#C5A059]" />
-              <span>{lang === 'en' ? 'SHIELDED B2B LEGAL DOCUMENT KIT // NOVUX S.A.S.' : 'KIT DOCUMENTAL LEGAL BLINDADO // NOVUX S.A.S.'}</span>
+              <span>{lang === 'en' ? 'SHIELDED B2B LEGAL DOCUMENT KIT // NOVUX' : 'KIT DOCUMENTAL LEGAL BLINDADO // NOVUX'}</span>
             </div>
             <p className="text-xs text-zinc-400 font-sans mb-4 leading-relaxed">
               {lang === 'en'
@@ -282,8 +282,8 @@ export function ConversionAndLegalSection() {
           {/* Tarjeta de Datos Corporativos Oficiales */}
           <div className="p-4 rounded-xl bg-black/80 border border-zinc-800 flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
             <div>
-              <span className="text-zinc-500 block text-[10px]">{lang === 'en' ? 'CORPORATE ENTITY:' : 'RAZÓN SOCIAL:'}</span>
-              <strong className="text-zinc-200">NOVUX S.A.S.</strong>
+              <span className="text-zinc-500 block text-[10px]">{lang === 'en' ? 'LEGAL ENTITY (RUT):' : 'TITULARIDAD LEGAL (RUT):'}</span>
+              <strong className="text-zinc-200">{lang === 'en' ? 'NOVUX — Persona Natural con RUT (No IVA)' : 'NOVUX — Persona Natural con RUT (No Responsable de IVA)'}</strong>
             </div>
             <div>
               <span className="text-zinc-500 block text-[10px]">{lang === 'en' ? 'JURISDICTION:' : 'JURISDICCIÓN:'}</span>
