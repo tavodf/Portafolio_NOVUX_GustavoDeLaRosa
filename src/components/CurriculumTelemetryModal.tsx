@@ -1739,7 +1739,7 @@ export function CurriculumTelemetryModal() {
                           </div>
                         </div>
                         <span className="text-[11px] font-mono text-[#00f0ff] font-bold bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-2.5 py-1 rounded w-fit">
-                          2021 – 2023
+                          {lang === 'en' ? 'Oct 2022 – May 2023' : 'Octubre 2022 – Mayo 2023'}
                         </span>
                       </div>
 
@@ -1747,8 +1747,8 @@ export function CurriculumTelemetryModal() {
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
                           <h4 className="text-sm font-serif font-bold text-white">
                             {lang === 'en'
-                              ? 'Ground Operations, Operational Safety (SMS) & Compliance'
-                              : 'Operaciones Terrestres, Seguridad Operacional (SMS) & Cumplimiento'}
+                              ? 'Ground Operations Agent'
+                              : 'Agente de Operaciones Terrestres'}
                           </h4>
                           <span className="text-[10.5px] font-mono text-emerald-400 font-bold bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-500/30">
                             {lang === 'en' ? '100.00% SMS / AVSEC SCORE' : 'CALIFICACIÓN 100.00% SMS / AVSEC'}

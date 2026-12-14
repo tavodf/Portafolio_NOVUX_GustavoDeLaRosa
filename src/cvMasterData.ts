@@ -243,8 +243,8 @@ export const MASTER_EXPERIENCE_DATA: MasterExperienceEntity[] = [
     color: '#00F0FF',
     roles: [
       {
-        role: 'Operaciones Terrestres, Seguridad Operacional (SMS) & Cumplimiento',
-        period: '2021 – 2023',
+        role: 'Agente de Operaciones Terrestres',
+        period: 'Octubre 2022 – Mayo 2023',
         highlights: [
           'Ejecuté protocolos de seguridad operacional en rampa y atención en tierra bajo estándares aeronáuticos internacionales, obteniendo calificación del 100.00% en Safety Management System (SMS).',
           'Cumplí de forma estricta auditorías de seguridad aeroportuaria AVSEC (100%), normas anticorrupción FCPA y coordinación de pasajeros y equipajes especiales.'
@@ -645,8 +645,8 @@ export const SPECIALIZED_CV_PROFILES: SpecializedCvProfile[] = [
       },
       {
         company: 'Avianca Express',
-        role: 'Operaciones Terrestres & Safety Management System (SMS)',
-        dates: '2021 – 2023',
+        role: 'Agente de Operaciones Terrestres',
+        dates: 'Octubre 2022 – Mayo 2023',
         bullets: [
           { prefix: '', text: 'Trabajé en rampa bajo normas estrictas de seguridad aérea SMS y AVSEC, logrando 100% de cumplimiento en auditorías operacionales.' }
         ]
@@ -808,8 +808,8 @@ export const SPECIALIZED_CV_PROFILES: SpecializedCvProfile[] = [
       },
       {
         company: 'Avianca Express',
-        role: 'Operaciones Terrestres & Safety Management System (SMS)',
-        dates: '2021 – 2023',
+        role: 'Agente de Operaciones Terrestres',
+        dates: 'Octubre 2022 – Mayo 2023',
         bullets: [
           { prefix: '', text: 'Coordiné operaciones en tierra bajo estándares aeroportuarios exigentes con nota perfecta de 100% en seguridad SMS y AVSEC.' }
         ]
@@ -997,8 +997,8 @@ export const MASTER_EXPERIENCE_DATA_EN: MasterExperienceEntity[] = [
     color: '#00F0FF',
     roles: [
       {
-        role: 'Ground Operations, Operational Safety (SMS) & Compliance',
-        period: '2021 – 2023',
+        role: 'Ground Operations Agent',
+        period: 'Oct 2022 – May 2023',
         highlights: [
           'Carried out ramp safety protocols and ground operations under international aviation standards, earning a 100.00% rating in Safety Management Systems (SMS).',
           'Passed strict AVSEC airport security audits (100%), FCPA anti-corruption standards, and special passenger/baggage handling logistics.'
@@ -1046,8 +1046,8 @@ export const SPECIALIZED_CV_PROFILES_EN: SpecializedCvProfile[] = SPECIALIZED_CV
         },
         {
           company: 'Avianca Express',
-          role: 'Ground Operations & Safety Management System (SMS)',
-          dates: '2021 – 2023',
+          role: 'Ground Operations Agent',
+          dates: 'Oct 2022 – May 2023',
           bullets: [
             { prefix: '', text: 'Worked ramp operations under strict aviation safety (SMS) and AVSEC standards, achieving 100% compliance on audits.' }
           ]
@@ -1193,8 +1193,8 @@ export const SPECIALIZED_CV_PROFILES_EN: SpecializedCvProfile[] = SPECIALIZED_CV
         },
         {
           company: 'Avianca Express',
-          role: 'Ground Operations & Safety Management System (SMS)',
-          dates: '2021 – 2023',
+          role: 'Ground Operations Agent',
+          dates: 'Oct 2022 – May 2023',
           bullets: [
             { prefix: '', text: 'Handled ground logistics under strict airport safety protocols with 100% audit scores in SMS and AVSEC.' }
           ]

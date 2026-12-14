@@ -45,7 +45,7 @@ Mi enfoque integral no proviene de una fórmula académica rígida, sino de una 
 
 ### 2. Avianca Express | Aeropuerto Internacional El Dorado
 
-**Operaciones Terrestres, Seguridad Operacional (SMS) & Cumplimiento** *(Octubre 2022 – Mayo 2023)*
+**Agente de Operaciones Terrestres** *(Octubre 2022 – Mayo 2023)*
 - **Seguridad Operacional (SMS):** Gestión de protocolos de seguridad en rampa y operaciones terrestres bajo estándares aeronáuticos internacionales, certificado con calificación de 100.00% en Safety Management System.
 - **Cumplimiento Normativo y Ética Corporativa:** Aplicación estricta de normatividad anticorrupción (FCPA), protocolos de seguridad aeroportuaria AVSEC (100% calificación) y manejo logístico de pasajeros y equipajes especiales.
 
