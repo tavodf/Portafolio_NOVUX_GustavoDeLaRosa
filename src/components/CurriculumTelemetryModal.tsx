@@ -49,97 +49,97 @@ const PROJECTS_TELEMETRY: ProjectTelemetryData[] = [
     id: 'COT',
     tag: 'COT',
     shortName: 'Novux COT',
-    fullName: 'Tactical Digital Twin C2 // WebGL 2.0 (demo-c2.novuxops.com)',
+    fullName: 'Control de Equipos en Campo en Tiempo Real',
     primaryColor: '#00F0FF',
     secondaryColor: '#38BDF8',
     conceptHours: 68,
     materializeHours: 182,
     totalHours: 250,
-    badgeEfficiency: '+66% Entrega Ágil',
-    conceptDetails: 'Modelado geodésico submétrico Gauss-Haversine, cálculo de dispersión orbital y protocolos C2.',
-    materializeDetails: 'Motor 3D WebGL 2.0 con Three.js Engine a 60 FPS GPU continuos, MapLibre GL y sellado criptográfico SHA-256.',
-    techStack: ['WebGL 2.0', 'Three.js 3D', 'Gauss-Haversine', 'MapLibre GL', 'Hash SHA-256'],
-    deliverable: 'Gemelo Digital 3D de comando en terreno con radar 360°, geoposicionamiento submétrico y cadena de custodia criptográfica.'
+    badgeEfficiency: 'Entrega 66% más rápida',
+    conceptDetails: 'Diseñamos cómo ubicar con precisión a los equipos en terreno y registrar cada visita con respaldo verificable.',
+    materializeDetails: 'Construimos un mapa interactivo fluido en navegador con seguimiento en vivo y fotos validadas con fecha y ubicación.',
+    techStack: ['Mapa 3D', 'Ubicación en Vivo', 'Evidencia Fotográfica', 'Web Rápida'],
+    deliverable: 'Plataforma para supervisar personal en calle en tiempo real, recibir fotos verificadas y evitar reclamos operativos.'
   },
   {
     id: 'PCD',
     tag: 'PCD',
     shortName: 'Novux PCD',
-    fullName: 'Market Pricing & Trading Terminal (Adidas, Dafiti, Falabella, Éxito)',
+    fullName: 'Monitoreo de Precios de la Competencia',
     primaryColor: '#F59E0B',
     secondaryColor: '#D97706',
     conceptHours: 52,
     materializeHours: 138,
     totalHours: 190,
-    badgeEfficiency: '+61% Reducción Time-to-Market',
-    conceptDetails: 'Formulación matemática de elasticidad de demanda, normalización unitaria dimensional ($/g, $/ml) y matching difuso.',
-    materializeDetails: 'Normalizador regex dimensional, auditoría paralela multi-nodo, simulador Buy-Box y ticker dinámico en Recharts.',
-    techStack: ['Python Core', 'Regex Dimensional', 'Elasticidad Dinámica', 'Recharts Ticker'],
-    deliverable: 'Motor de arbitraje comercial B2B con normalización unitaria y optimización algorítmica de márgenes y Buy-Box.'
+    badgeEfficiency: '61% menos tiempo de análisis',
+    conceptDetails: 'Definimos una fórmula justa para comparar productos de distinto tamaño o presentación (por gramo, mililitro o unidad).',
+    materializeDetails: 'Creamos un tablero visual que revisa varias tiendas al tiempo (Éxito, Falabella, Adidas, Dafiti) y sugiere el precio ideal.',
+    techStack: ['Python', 'Comparación Automática', 'Gráficas de Precios', 'Alertas'],
+    deliverable: 'Herramienta comercial que vigila precios de competidores a diario y ayuda a vender más sin regalar margen.'
   },
   {
     id: 'ARES',
     tag: 'ARES',
-    shortName: 'Novux ARES SCRAP',
-    fullName: 'Resilient L7 Data Harvesting // Paper NOVUX-ENG-001',
+    shortName: 'Novux ARES',
+    fullName: 'Recolección Automática de Datos Web',
     primaryColor: '#EF4444',
     secondaryColor: '#DC2626',
     conceptHours: 58,
     materializeHours: 152,
     totalHours: 210,
-    badgeEfficiency: '+63% Aceleración de Pipeline',
-    conceptDetails: 'Topología de recolección distribuida, contratos Pydantic fuertemente tipados y mitigación SSRF.',
-    materializeDetails: 'Parser nativo en lenguaje C (libxml2) en RAM, evasión WAF L7 y FastAPI concurrente.',
-    techStack: ['Python Asíncrono', 'libxml2 en RAM', 'Pydantic', 'FastAPI', 'SLA 99.98%'],
-    deliverable: 'Infraestructura de extracción masiva de alta disponibilidad 24/7 y canalización a Data Lakes sin bloqueos WAF.'
+    badgeEfficiency: '63% menos trabajo manual',
+    conceptDetails: 'Planeamos cómo recolectar grandes volúmenes de información pública de internet de forma ordenada y sin errores.',
+    materializeDetails: 'Programamos un recolector automático rápido en Python que entrega los datos limpios y listos para Excel o reportes.',
+    techStack: ['Python', 'Automatización Web', 'Datos Limpios', 'Exportación Excel'],
+    deliverable: 'Sistema que recopila catálogos, precios y directorios de internet 24/7 para ahorrar horas de copia manual.'
   },
   {
     id: 'CPC',
     tag: 'CPC',
     shortName: 'Novux CPC',
-    fullName: 'Political & LegalTech Intelligence // IDL-RADAR',
+    fullName: 'Inteligencia Territorial y Contratos Públicos',
     primaryColor: '#E5A93C',
     secondaryColor: '#B45309',
     conceptHours: 62,
     materializeHours: 148,
     totalHours: 210,
-    badgeEfficiency: '+62% Automatización Auditoría',
-    conceptDetails: 'Modelado matemático de ordenación topológica Kahn DAG para resolución de dependencias legislativas y cruce E-14 / E-24.',
-    materializeDetails: 'Hemiciclo legislativo 3D (45 curules) en Three.js, radar normativo IDL-RADAR y auditoría forense electoral automatizada.',
-    techStack: ['Kahn DAG', 'Three.js 3D', 'FastAPI', 'Auditoría E-14/E-24'],
-    deliverable: 'Plataforma de inteligencia política, trazabilidad legislativa sin ciclos y veeduría técnica en tiempo real.'
+    badgeEfficiency: '62% menos tiempo de revisión',
+    conceptDetails: 'Organizamos cómo cruzar información pública de votaciones, proyectos y contratos estatales para detectar hallazgos rápido.',
+    materializeDetails: 'Desarrollamos una vista interactiva de 45 curules y paneles de consulta rápida sobre contratos y datos territoriales.',
+    techStack: ['Panel Interactivo', 'Datos Públicos', 'Python', 'Visualización 3D'],
+    deliverable: 'Plataforma clara para analizar contratación pública, votaciones y territorio en minutos en lugar de semanas.'
   },
   {
     id: 'TAZARTE',
     tag: 'TAZARTE',
     shortName: 'TazArte',
-    fullName: 'E-Commerce Interactivo, Galería & Reservas Toberín',
+    fullName: 'Tienda Online, Galería y Reservas',
     primaryColor: '#10B981',
     secondaryColor: '#059669',
     conceptHours: 34,
     materializeHours: 96,
     totalHours: 130,
-    badgeEfficiency: '+68% Conversión Sin Fricción',
-    conceptDetails: 'Arquitectura de experiencia de usuario interactiva para comercialización de arte, catálogo curado y motor de agendamiento en Toberín.',
-    materializeDetails: 'Frontend reactivo de alta velocidad, galería inmersiva de alta resolución, carrito de conversión directa y flujo de reservas automatizado.',
-    techStack: ['React 19', 'Tailwind CSS', 'Booking Engine', 'UX Conversión'],
-    deliverable: 'Plataforma integral de comercio electrónico, exhibición digital y gestión de reservas comerciales en producción.'
+    badgeEfficiency: '68% más fácil de reservar',
+    conceptDetails: 'Diseñamos una experiencia cálida y sencilla para mostrar obras de arte y agendar experiencias sin fricción.',
+    materializeDetails: 'Construimos un sitio rápido con galería visual, carrito de compras directo y reservas automáticas para clientes.',
+    techStack: ['React', 'Diseño Web', 'Reservas Online', 'E-Commerce'],
+    deliverable: 'Sitio web comercial completo para exhibir productos, vender en línea y recibir reservas automáticamente.'
   },
   {
     id: 'IA-LOCAL',
     tag: 'IA-LOCAL',
-    shortName: 'Qwen 3.8-9B Local Engine',
-    fullName: 'Inferencia Híbrida Vulkan (:1234 // 10.03 tok/s)',
+    shortName: 'IA Privada Local',
+    fullName: 'Asistente de Inteligencia Artificial Propio ($0 en Nube)',
     primaryColor: '#8B5CF6',
     secondaryColor: '#6D28D9',
     conceptHours: 44,
     materializeHours: 106,
     totalHours: 150,
-    badgeEfficiency: '100% Ahorro Tokens API ($0 COP)',
-    conceptDetails: 'Especificación de inferencia soberana local sin fuga de datos a nubes externas y aceleración híbrida sobre GPU/Vulkan.',
-    materializeDetails: 'Servidor de inferencia local en puerto :1234 sosteniendo 10.03 tok/s, integración RAG local y eliminación del 100% en facturación de APIs externas.',
-    techStack: ['Qwen 3.8-9B', 'Vulkan GPU', 'Local Server :1234', 'Zero Cloud Cost'],
-    deliverable: 'Motor de Inteligencia Artificial local soberano operando a 10.03 tok/s con privacidad absoluta y costo $0 COP por token.'
+    badgeEfficiency: '100% ahorro en cuotas de IA',
+    conceptDetails: 'Evaluamos cómo usar inteligencia artificial sin enviar documentos confidenciales a servidores externos ni pagar mensualidades.',
+    materializeDetails: 'Instalamos un modelo de IA funcionando directamente en equipo propio para leer y resumir información con privacidad total.',
+    techStack: ['IA Local', 'Privacidad Total', 'Costo $0 Mensual', 'Análisis de Textos'],
+    deliverable: 'Asistente de inteligencia artificial privado que trabaja sin pagar tokens en la nube y protege los datos internos.'
   }
 ];
 
@@ -369,7 +369,6 @@ export function CurriculumTelemetryModal() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<TabKey>('TELEMETRY');
   const [selectedProjectId, setSelectedProjectId] = useState<string>('COT');
-  const [badgeViewMode, setBadgeViewMode] = useState<'TABLE' | 'CARDS'>('TABLE');
   const [badgeFilter, setBadgeFilter] = useState<'ALL' | 'IBM' | 'COURSERA' | 'MINTIC' | 'GOOGLE'>('ALL');
   const [masterCertFilter, setMasterCertFilter] = useState<'ALL' | 'DATA' | 'DEV' | 'LEGAL' | 'OPER' | 'AGILE' | 'MKT' | 'FOTO_ACAD'>('ALL');
 
@@ -469,7 +468,6 @@ export function CurriculumTelemetryModal() {
           <div className="absolute right-full mr-3 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none whitespace-nowrap hidden sm:block">
             <div className="bg-[#070914]/95 border border-[#00f0ff]/50 text-white text-xs font-mono px-3 py-1.5 rounded shadow-[0_0_25px_rgba(0,240,255,0.35)] backdrop-blur-md flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#00f0ff] animate-ping" />
-              <span className="font-bold text-[#00f0ff]">CV //</span>
               <span>{t('cvTooltip')}</span>
             </div>
           </div>
@@ -481,7 +479,7 @@ export function CurriculumTelemetryModal() {
             onClick={handleOpen}
             onMouseEnter={() => sfx.playHover()}
             className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-[#060814] via-[#121329] to-[#060814] text-white shadow-[0_12px_28px_rgba(0,0,0,0.85),0_0_25px_rgba(0,240,255,0.4)] flex items-center justify-center cursor-pointer border-2 border-[#00f0ff]/80 hover:border-[#FFE066] relative transition-colors duration-300"
-            aria-label="Ver Hoja de Vida y Telemetría Profesional"
+            aria-label={lang === 'en' ? 'Open Gustavo De La Rosa Resume' : 'Ver Hoja de Vida de Gustavo De La Rosa'}
           >
             {/* Brillo Isométrico Superior */}
             <div className="absolute inset-0 rounded-full bg-gradient-to-b from-white/20 via-transparent to-transparent pointer-events-none" />
@@ -539,7 +537,7 @@ export function CurriculumTelemetryModal() {
                       <div className="absolute inset-0 border border-[#00F0FF]/30 rounded pointer-events-none" />
                     </div>
                     <span className="font-mono text-[8.5px] font-bold text-[#00F0FF] tracking-wider text-center mt-1 block uppercase">
-                      {lang === 'en' ? 'ANALYST & DEV' : 'ANALISTA & DEV'}
+                      {lang === 'en' ? 'DATA & OPS' : 'DATOS Y OPS'}
                     </span>
                   </div>
 
@@ -550,13 +548,13 @@ export function CurriculumTelemetryModal() {
                       </span>
                       <span className="px-2 py-0.5 rounded bg-emerald-950/70 border border-emerald-500/40 font-mono text-[10px] text-emerald-400 font-bold flex items-center gap-1 shadow-sm">
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                        {lang === 'en' ? 'AVAILABLE // BOGOTA & REMOTE' : 'DISPONIBLE // BOGOTÁ & REMOTO'}
+                        {lang === 'en' ? 'AVAILABLE · BOGOTA & REMOTE' : 'DISPONIBLE · BOGOTÁ Y REMOTO'}
                       </span>
                     </div>
 
-                    <h1 className="text-xl sm:text-2xl font-serif font-bold text-white tracking-wide">
+                    <h2 className="text-xl sm:text-2xl font-serif font-bold text-white tracking-wide">
                       Gustavo Alberto De La Rosa Flórez
-                    </h1>
+                    </h2>
                     <p className="text-xs sm:text-sm text-[#FFE066] font-mono font-medium mt-0.5">
                       {masterProfile.headline}
                     </p>
@@ -579,8 +577,8 @@ export function CurriculumTelemetryModal() {
                       title={lang === 'en' ? 'Download Master Resume in Markdown (.md)' : 'Descargar Perfil Profesional Maestro en formato Markdown (.md)'}
                     >
                       <Download size={13} />
-                      <span className="hidden sm:inline">{lang === 'en' ? 'DOWNLOAD' : 'DESCARGAR'}</span>
-                      <span>.MD MASTER</span>
+                      <span className="hidden sm:inline">{lang === 'en' ? 'DOWNLOAD RESUME' : 'DESCARGAR CV'}</span>
+                      <span>(.MD)</span>
                     </button>
                   ) : (
                     <div className="flex items-center gap-1.5">
@@ -612,18 +610,18 @@ export function CurriculumTelemetryModal() {
                   <button
                     onClick={handleClose}
                     className="p-2 rounded-lg bg-zinc-900 border border-zinc-700 hover:border-red-400 text-zinc-400 hover:text-white transition-colors cursor-pointer"
-                    title={lang === 'en' ? 'Close Modal' : 'Cerrar Consola'}
+                    title={lang === 'en' ? 'Close Resume' : 'Cerrar Hoja de Vida'}
                   >
                     <X size={18} />
                   </button>
                 </div>
               </div>
 
-              {/* Barra de Navegación Canónica de las 5 Pestañas — SIGLAS TÁCTICAS COMPACTAS */}
-              <div className="grid grid-cols-5 border-b border-zinc-800 bg-[#05060b] px-2 sm:px-6 gap-1 sm:gap-2">
+              {/* Barra de Navegación de las 4 Pestañas — Orden ejecutivo para reclutadores */}
+              <div className="grid grid-cols-4 border-b border-zinc-800 bg-[#05060b] px-2 sm:px-6 gap-1 sm:gap-2">
                 <button
                   onClick={() => handleTabChange('TELEMETRY')}
-                  title={lang === 'en' ? 'Master Profile, 3 Strategic Pillars & Track Record' : 'Dashboard Maestro, 3 Pilares y Telemetría de Rendimiento'}
+                  title={lang === 'en' ? 'Professional Summary & Key Strengths' : 'Resumen Profesional y Fortalezas Clave'}
                   className={`py-2.5 px-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 border-b-2 transition-all cursor-pointer whitespace-nowrap ${
                     activeTab === 'TELEMETRY'
                       ? 'border-[#00f0ff] text-[#00f0ff] bg-[#00f0ff]/10'
@@ -631,25 +629,12 @@ export function CurriculumTelemetryModal() {
                   }`}
                 >
                   <Cpu size={13} className="shrink-0" />
-                  <span>{lang === 'en' ? '1 PROFILE' : '1 PERFIL'}</span>
-                </button>
-
-                <button
-                  onClick={() => handleTabChange('PROJECTS_DASHBOARD')}
-                  title={lang === 'en' ? 'Projects Dashboard & Deployed Software Assets' : 'Dashboard de Proyectos y Telemetría Temporal'}
-                  className={`py-2.5 px-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 border-b-2 transition-all cursor-pointer whitespace-nowrap ${
-                    activeTab === 'PROJECTS_DASHBOARD'
-                      ? 'border-[#38bdf8] text-[#38bdf8] bg-[#38bdf8]/10'
-                      : 'border-transparent text-zinc-400 hover:text-zinc-200 hover:bg-white/5'
-                  }`}
-                >
-                  <BarChart3 size={13} className="shrink-0" />
-                  <span>{lang === 'en' ? '2 PROJECTS' : '2 PROYECTOS'}</span>
+                  <span>{lang === 'en' ? '1. PROFILE' : '1. PERFIL'}</span>
                 </button>
 
                 <button
                   onClick={() => handleTabChange('EXPERIENCE')}
-                  title={lang === 'en' ? 'Demonstrable Experience (Santa Fe, Avianca Express, NOVUX)' : 'Experiencia Demostrable (Santa Fe, Avianca Express, NOVUX)'}
+                  title={lang === 'en' ? 'Work Experience (Santa Fe, Avianca Express, NOVUX)' : 'Experiencia Laboral (Alcaldía Santa Fe, Avianca Express, NOVUX)'}
                   className={`py-2.5 px-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 border-b-2 transition-all cursor-pointer whitespace-nowrap ${
                     activeTab === 'EXPERIENCE'
                       ? 'border-[#FFE066] text-[#FFE066] bg-[#FFE066]/10'
@@ -657,12 +642,12 @@ export function CurriculumTelemetryModal() {
                   }`}
                 >
                   <Briefcase size={13} className="shrink-0" />
-                  <span>{lang === 'en' ? '3 EXPERIENCE' : '3 TRAYECTORIA'}</span>
+                  <span>{lang === 'en' ? '2. EXPERIENCE' : '2. EXPERIENCIA'}</span>
                 </button>
 
                 <button
                   onClick={() => handleTabChange('BADGES')}
-                  title={lang === 'en' ? 'Master Certifications Inventory (+920 Hours)' : 'Inventario Maestro de Certificaciones (+920 Horas)'}
+                  title={lang === 'en' ? 'Certified Training (+920 Hours)' : 'Formación y Certificaciones (+920 Horas)'}
                   className={`py-2.5 px-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 border-b-2 transition-all cursor-pointer whitespace-nowrap ${
                     activeTab === 'BADGES'
                       ? 'border-[#a855f7] text-[#a855f7] bg-[#a855f7]/10'
@@ -670,20 +655,20 @@ export function CurriculumTelemetryModal() {
                   }`}
                 >
                   <Award size={13} className="shrink-0" />
-                  <span>{lang === 'en' ? '4 CERTS (+920H)' : '4 CERT (+920H)'}</span>
+                  <span>{lang === 'en' ? '3. TRAINING' : '3. FORMACIÓN'}</span>
                 </button>
 
                 <button
-                  onClick={() => handleTabChange('CALCULATOR')}
-                  title={lang === 'en' ? 'Financial Valuation, ROI & Hiring Simulator' : 'Valoración Real, ROI & Simulador de Contratación'}
+                  onClick={() => handleTabChange('PROJECTS_DASHBOARD')}
+                  title={lang === 'en' ? 'Real Projects Built & Results' : 'Proyectos Reales Desarrollados y Resultados'}
                   className={`py-2.5 px-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 border-b-2 transition-all cursor-pointer whitespace-nowrap ${
-                    activeTab === 'CALCULATOR'
-                      ? 'border-[#10b981] text-[#10b981] bg-[#10b981]/10'
+                    activeTab === 'PROJECTS_DASHBOARD'
+                      ? 'border-[#38bdf8] text-[#38bdf8] bg-[#38bdf8]/10'
                       : 'border-transparent text-zinc-400 hover:text-zinc-200 hover:bg-white/5'
                   }`}
                 >
-                  <Calculator size={13} className="shrink-0" />
-                  <span>{lang === 'en' ? '5 ROI & VALUE' : '5 RETORNO ROI'}</span>
+                  <BarChart3 size={13} className="shrink-0" />
+                  <span>{lang === 'en' ? '4. PROJECTS' : '4. PROYECTOS'}</span>
                 </button>
               </div>
 
@@ -691,23 +676,23 @@ export function CurriculumTelemetryModal() {
               <div className="p-4 sm:p-6 overflow-y-auto flex-1 font-sans space-y-6">
 
                 {/* ================================================================= */}
-                {/* PESTAÑA 1: DASHBOARD MAESTRO, PILARES & STACK TÉCNICO              */}
+                {/* PESTAÑA 1: PERFIL PROFESIONAL, LOGROS Y HERRAMIENTAS              */}
                 {/* ================================================================= */}
                 {activeTab === 'TELEMETRY' && (
                   <div className="space-y-6 animate-in fade-in duration-200 text-left">
-                    {/* SELECTOR DE PERFILES // MASTER & 5 MATRICES ESPECIALIZADAS POR SKILL */}
+                    {/* SELECTOR DE PERFILES PARA RECLUTADORES */}
                     <div className="p-3 rounded-lg bg-black/80 border border-zinc-800 space-y-2.5">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 border-b border-zinc-800/80 pb-2">
                         <div className="flex items-center gap-2">
                           <Layers2 size={15} className="text-[#00F0FF]" />
                           <span className="font-mono text-xs font-bold text-white uppercase tracking-wider">
-                            {lang === 'en' ? 'SPECIALIZED RESUMES BY SKILL // ATS FORMAT (1 PAGE) & MASTER' : 'HOJAS DE VIDA POR SKILL // FORMATO ATS (1 PÁGINA) & MASTER'}
+                            {lang === 'en' ? 'KEY ROLES' : 'ROLES CLAVE'}
                           </span>
                         </div>
                         <span className="text-[10px] font-mono text-zinc-400">
                           {selectedProfileId === 'MASTER'
-                            ? (lang === 'en' ? 'Comprehensive View: Master Profile' : 'Vista Integral: Perfil Maestro')
-                            : (lang === 'en' ? `Specialized View: Profile ${selectedProfileId.replace('PERFIL_', '')}` : `Vista Especializada: Perfil ${selectedProfileId.replace('PERFIL_', '')}`)}
+                            ? (lang === 'en' ? 'General Overview' : 'Vista General')
+                            : (lang === 'en' ? `Role 0${selectedProfileId.replace('PERFIL_', '')}` : `Rol 0${selectedProfileId.replace('PERFIL_', '')}`)}
                         </span>
                       </div>
 
@@ -724,9 +709,8 @@ export function CurriculumTelemetryModal() {
                               : 'bg-black/50 border-zinc-800 text-zinc-400 hover:text-white hover:border-zinc-700'
                           }`}
                         >
-                          <span className="text-[9px] uppercase tracking-wider text-zinc-400">GENERAL</span>
-                          <span className="text-white font-bold truncate">★ MASTER CV</span>
-                          <span className="text-[9px] text-[#00F0FF] mt-0.5">{lang === 'en' ? '3 Pillars + KPIs' : '3 Pilares + KPIs'}</span>
+                          <span className="text-white font-bold truncate">★ {lang === 'en' ? 'GENERAL CV' : 'CV GENERAL'}</span>
+                          <span className="text-[9px] text-[#00F0FF] mt-1">{lang === 'en' ? '3 Pillars + KPIs' : '3 Pilares + KPIs'}</span>
                         </button>
 
                         {specializedProfiles.map((p) => {
@@ -746,11 +730,10 @@ export function CurriculumTelemetryModal() {
                               }`}
                               style={isSelected ? { borderColor: p.primaryColor, color: p.primaryColor } : {}}
                             >
-                              <span className="text-[9px] uppercase tracking-wider text-zinc-500">{lang === 'en' ? 'PROFILE' : 'PERFIL'} 0{p.number}</span>
                               <span className="text-white font-bold truncate" title={p.targetRole}>
                                 {p.shortTag}
                               </span>
-                              <span className="text-[9px] mt-0.5 truncate" style={{ color: p.primaryColor }}>
+                              <span className="text-[9px] mt-1 truncate" style={{ color: p.primaryColor }}>
                                 {p.targetRole}
                               </span>
                             </button>
@@ -993,18 +976,18 @@ export function CurriculumTelemetryModal() {
                             style={{ borderTopColor: pillar.color, borderTopWidth: '2px' }}
                           >
                             <div>
-                              <div className="flex items-center justify-between mb-1.5">
-                                <span 
-                                  className="text-[9.5px] font-mono font-bold px-2 py-0.5 rounded border"
+                              <div className="flex flex-col items-start gap-2 mb-3">
+                                <span
+                                  className="text-[10.5px] font-mono font-bold px-2.5 py-1 rounded border tracking-widest whitespace-nowrap"
                                   style={{
                                     color: pillar.color,
-                                    borderColor: `${pillar.color}40`,
+                                    borderColor: `${pillar.color}50`,
                                     backgroundColor: `${pillar.color}15`
                                   }}
                                 >
                                   {pillar.badge}
                                 </span>
-                                <span className="text-[10px] font-mono text-emerald-400 font-bold">
+                                <span className="text-[11px] font-mono text-emerald-400 font-semibold leading-snug">
                                   {pillar.metrics}
                                 </span>
                               </div>
@@ -1094,7 +1077,7 @@ export function CurriculumTelemetryModal() {
                       <div className="flex items-center justify-between border-b border-zinc-800 pb-2 mb-3">
                         <span className="font-mono text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1.5">
                           <Clock size={14} className="text-[#00f0ff]" />
-                          <span>{lang === 'en' ? 'WORK CADENCE & OPERATIONAL CAPACITY (LOGGED TELEMETRY)' : 'RITMO DE PRODUCCIÓN Y CAPACIDAD LABORAL (TELEMETRÍA REAL)'}</span>
+                          <span>{lang === 'en' ? 'AVAILABILITY & WORK CAPACITY' : 'DISPONIBILIDAD Y DEDICACIÓN LABORAL'}</span>
                         </span>
                         <span className="text-[10px] font-mono text-emerald-400 font-bold bg-emerald-950/70 border border-emerald-500/40 px-2 py-0.5 rounded">
                           {lang === 'en' ? 'IMMEDIATE AVAILABILITY' : 'DISPONIBILIDAD INMEDIATA'}
@@ -1339,100 +1322,224 @@ export function CurriculumTelemetryModal() {
 
                 {activeTab === 'PROJECTS_DASHBOARD' && (
                   <div className="space-y-6 animate-in fade-in duration-200 text-left">
-                    {/* Header del Dashboard Táctico */}
+                    {/* 1. PRIMERO: LOS 6 PROYECTOS EXPLICADOS EN LENGUAJE CLARO */}
+                    <div className="space-y-3">
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800 pb-2">
+                        <div className="flex items-center gap-2">
+                          <Layers2 size={15} className="text-[#38bdf8]" />
+                          <h3 className="font-mono text-xs font-bold text-white uppercase tracking-wider">
+                            {lang === 'en' ? 'LIVE PROJECTS EXPLAINED (CLICK ONE TO SEE DETAILS)' : 'PROYECTOS REALES EXPLICADOS (HAZ CLIC PARA VER EL DETALLE)'}
+                          </h3>
+                        </div>
+                        <span className="text-[10px] font-mono text-emerald-400 font-bold bg-emerald-950/70 border border-emerald-500/40 px-2 py-0.5 rounded">
+                          {lang === 'en' ? '6 LIVE SOLUTIONS' : '6 SOLUCIONES FUNCIONANDO'}
+                        </span>
+                      </div>
+
+                      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 font-sans">
+                        {projectsTelemetry.map((p) => {
+                          const isSelected = selectedProjectId === p.id;
+                          return (
+                            <button
+                              key={p.id}
+                              type="button"
+                              onClick={() => {
+                                sfx.playSelect();
+                                setSelectedProjectId(p.id);
+                              }}
+                              className={`p-3.5 rounded-lg border text-left transition-all cursor-pointer flex flex-col justify-between gap-2 ${
+                                isSelected
+                                  ? 'bg-[#0e1224] border-[#38bdf8] shadow-[0_0_18px_rgba(56,189,248,0.22)]'
+                                  : 'bg-black/60 border-zinc-800 hover:border-zinc-600'
+                              }`}
+                              style={{ borderTopColor: p.primaryColor, borderTopWidth: '2px' }}
+                            >
+                              <div>
+                                <div className="flex items-center justify-between gap-2 mb-1.5">
+                                  <span className="font-serif text-sm font-bold text-white">
+                                    {p.shortName}
+                                  </span>
+                                  <span
+                                    className="font-mono text-[9.5px] font-bold px-1.5 py-0.5 rounded border whitespace-nowrap"
+                                    style={{
+                                      color: p.primaryColor,
+                                      borderColor: `${p.primaryColor}50`,
+                                      backgroundColor: `${p.primaryColor}15`
+                                    }}
+                                  >
+                                    {p.totalHours} h
+                                  </span>
+                                </div>
+                                <p className="text-[11px] font-mono text-[#FFE066] mb-1.5">
+                                  {p.fullName}
+                                </p>
+                                <p className="text-xs text-zinc-300 leading-relaxed">
+                                  {p.deliverable}
+                                </p>
+                              </div>
+                              <span className="text-[10px] font-mono text-emerald-400 font-semibold pt-2 border-t border-zinc-800/80 block">
+                                ✓ {p.badgeEfficiency}
+                              </span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+
+                    {/* 2. DETALLE EXPLICADO DEL PROYECTO SELECCIONADO */}
+                    <div className="p-4 rounded-lg bg-[#070914] border border-zinc-800 text-left space-y-4">
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800 pb-2">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span 
+                            className="font-mono text-xs font-bold px-2 py-0.5 rounded border whitespace-nowrap"
+                            style={{
+                              color: activeProject.primaryColor,
+                              borderColor: `${activeProject.primaryColor}50`,
+                              backgroundColor: `${activeProject.primaryColor}15`
+                            }}
+                          >
+                            {activeProject.shortName}
+                          </span>
+                          <h4 className="font-serif text-sm font-bold text-white">
+                            {activeProject.fullName}
+                          </h4>
+                        </div>
+                        <span className="font-mono text-[10px] text-emerald-400 font-bold bg-emerald-950/70 border border-emerald-500/40 px-2 py-0.5 rounded self-start sm:self-auto">
+                          {activeProject.badgeEfficiency}
+                        </span>
+                      </div>
+
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 font-sans text-xs">
+                        <div className="p-3 rounded bg-black/60 border border-zinc-800">
+                          <span className="font-mono text-[10px] text-[#FFE066] font-bold block mb-1 uppercase">
+                            {lang === 'en' ? `1. HOW WE PLANNED IT (${activeProject.conceptHours} Hours)` : `1. CÓMO SE PLANEÓ (${activeProject.conceptHours} Horas)`}
+                          </span>
+                          <p className="text-zinc-300 leading-relaxed">
+                            {activeProject.conceptDetails}
+                          </p>
+                        </div>
+
+                        <div className="p-3 rounded bg-black/60 border border-zinc-800">
+                          <span className="font-mono text-[10px] text-[#00f0ff] font-bold block mb-1 uppercase">
+                            {lang === 'en' ? `2. HOW WE BUILT IT (${activeProject.materializeHours} Hours)` : `2. CÓMO SE CONSTRUYÓ (${activeProject.materializeHours} Horas)`}
+                          </span>
+                          <p className="text-zinc-300 leading-relaxed">
+                            {activeProject.materializeDetails}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="p-3 rounded bg-black/60 border border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-xs">
+                        <div>
+                          <span className="text-[10px] text-zinc-400 block uppercase mb-1">
+                            {lang === 'en' ? 'MAIN RESULT DELIVERED:' : 'QUÉ LOGRA ESTE PROYECTO:'}
+                          </span>
+                          <span className="text-zinc-200 font-sans font-medium">
+                            {activeProject.deliverable}
+                          </span>
+                        </div>
+                        <div className="flex flex-wrap gap-1 shrink-0">
+                          {activeProject.techStack.map((tech, tIdx) => (
+                            <span key={tIdx} className="px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono">
+                              {tech}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* 3. ABAJO: RESUMEN DE TIEMPO INVERTIDO Y GRÁFICA COMPARATIVA (LENGUAJE AMIGABLE) */}
                     <div className="p-4 rounded-lg bg-[#070914] border border-[#38bdf8]/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                       <div>
                         <div className="flex items-center gap-2 mb-1">
                           <BarChart3 size={15} className="text-[#38bdf8]" />
                           <h3 className="font-mono text-xs font-bold text-[#38bdf8] uppercase tracking-wider">
-                            {lang === 'en' ? 'PROJECT TELEMETRY DASHBOARD // 6 PRODUCTION ARCHITECTURES' : 'DASHBOARD DE TELEMETRÍA TEMPORAL // 6 PROYECTOS & ARQUITECTURAS EN PRODUCCIÓN'}
+                            {lang === 'en' ? 'TIME & DEDICATION SUMMARY · 6 LIVE PROJECTS' : 'RESUMEN DE TIEMPO Y DEDICACIÓN · 6 PROYECTOS EN VIVO'}
                           </h3>
                         </div>
                         <p className="text-xs text-zinc-300 font-sans leading-relaxed">
                           {lang === 'en'
-                            ? <span>Logged hours of <b>Logical Architecture &amp; Design</b> vs. <b>Code Writing &amp; Deployment</b> across the 6 developed software solutions.</span>
-                            : <span>Registro de horas reales de <b>Arquitectura &amp; Diseño Lógico</b> vs. <b>Escritura de Código &amp; Despliegue</b> en las 6 soluciones de software desarrolladas.</span>}
+                            ? <span>Real hours invested in <b>Planning &amp; Design</b> vs. <b>Development &amp; Launch</b> across all 6 solutions.</span>
+                            : <span>Horas reales dedicadas a <b>Diseño y Planeación</b> frente a <b>Desarrollo y Puesta en Marcha</b> en las 6 soluciones.</span>}
                         </p>
                       </div>
 
                       <div className="flex items-center gap-2 shrink-0 font-mono text-[10.5px]">
                         <span className="bg-emerald-950/70 border border-emerald-500/40 text-emerald-400 px-2 py-1 rounded font-bold">
-                          {lang === 'en' ? 'DEPLOYMENT AUDIT: 100% IN PRODUCTION' : 'AUDITORÍA DE DESPLIEGUE: 100% EN PRODUCCIÓN'}
+                          {lang === 'en' ? '100% BUILT & RUNNING' : '100% EN FUNCIONAMIENTO'}
                         </span>
                       </div>
                     </div>
 
-                    {/* Resumen Superior de Indicadores KPI */}
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-3 font-mono">
                       <div className="p-3 rounded bg-black/70 border border-zinc-800">
-                        <span className="text-[9.5px] text-zinc-500 block uppercase">
-                          {lang === 'en' ? 'TOTAL CORE HOURS:' : 'TOTAL HORAS CORE:'}
+                        <span className="text-[9.5px] text-zinc-400 block uppercase">
+                          {lang === 'en' ? 'HOURS INVESTED:' : 'HORAS INVERTIDAS:'}
                         </span>
                         <strong className="text-white text-lg font-bold block mt-0.5">{totalCoreProjectsHours} h</strong>
                         <span className="text-[9.5px] text-zinc-400">
-                          {lang === 'en' ? '6 Proprietary Engineering Units' : '6 Unidades de Ingeniería Propietarias'}
+                          {lang === 'en' ? '6 Solutions Built End-to-End' : '6 soluciones creadas desde cero'}
                         </span>
                       </div>
 
                       <div className="p-3 rounded bg-black/70 border border-zinc-800">
                         <span className="text-[9.5px] text-[#FFE066] block uppercase">
-                          {lang === 'en' ? 'ARCHITECTURE & DESIGN:' : 'CONCEPTUALIZACIÓN:'}
+                          {lang === 'en' ? 'PLANNING & DESIGN:' : 'DISEÑO Y PLANEACIÓN:'}
                         </span>
                         <strong className="text-[#FFE066] text-lg font-bold block mt-0.5">{totalConceptHours} h</strong>
                         <span className="text-[9.5px] text-zinc-400">
-                          {lang === 'en' ? '27.9% Logic & Design in Gemini/NotebookLM' : '27.9% Arquitectura & Lógica en Gemini/NotebookLM'}
+                          {lang === 'en' ? '27.9% Research & Solution Design' : '27.9% investigación y diseño'}
                         </span>
                       </div>
 
                       <div className="p-3 rounded bg-black/70 border border-zinc-800">
                         <span className="text-[9.5px] text-[#00f0ff] block uppercase">
-                          {lang === 'en' ? 'CODE & DEPLOYMENT:' : 'MATERIALIZACIÓN:'}
+                          {lang === 'en' ? 'DEVELOPMENT & LAUNCH:' : 'DESARROLLO Y PRUEBAS:'}
                         </span>
                         <strong className="text-[#00f0ff] text-lg font-bold block mt-0.5">{totalMaterializeHours} h</strong>
                         <span className="text-[9.5px] text-zinc-400">
-                          {lang === 'en' ? '72.1% Code, L7 Scraping & Hardening in Antigravity' : '72.1% Código, Scraping L7 & Hardening en Antigravity'}
+                          {lang === 'en' ? '72.1% Coding, Testing & Delivery' : '72.1% programación y publicación'}
                         </span>
                       </div>
 
                       <div className="p-3 rounded bg-black/70 border border-zinc-800">
                         <span className="text-[9.5px] text-emerald-400 block uppercase">
-                          {lang === 'en' ? 'GLOBAL EFFICIENCY:' : 'EFICIENCIA GLOBAL:'}
+                          {lang === 'en' ? 'TIME SAVED:' : 'MEJORA EN TIEMPOS:'}
                         </span>
                         <strong className="text-emerald-400 text-lg font-bold block mt-0.5">+64.8%</strong>
                         <span className="text-[9.5px] text-zinc-400">
-                          {lang === 'en' ? '2.78M RAG Tokens • 148 WIP=1 Pins' : '2.78M Tokens RAG • 148 Pines WIP=1'}
+                          {lang === 'en' ? 'Faster Delivery, Less Manual Work' : 'Entregas más rápidas y ordenadas'}
                         </span>
                       </div>
                     </div>
 
-                    {/* GRÁFICA COMPARATIVA DE HORAS Y CAPACIDAD */}
+                    {/* GRÁFICA COMPARATIVA DE HORAS */}
                     <div className="p-4 rounded-lg bg-[#070912] border border-zinc-800 relative overflow-hidden">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800/80 pb-2 mb-4 font-mono text-xs">
                         <span className="text-white font-bold flex items-center gap-1.5">
                           <Layers2 size={13} className="text-[#38bdf8]" />
                           <span>
                             {lang === 'en'
-                              ? 'HOUR ALLOCATION PER SYSTEM: ARCHITECTURE & DESIGN VS. CODE & DEPLOYMENT'
-                              : 'DISTRIBUCIÓN DE HORAS POR UNIDAD: CONCEPTUALIZACIÓN VS. MATERIALIZACIÓN'}
+                              ? 'TIME SPENT PER PROJECT: PLANNING VS. DEVELOPMENT'
+                              : 'TIEMPO POR PROYECTO: DISEÑO VS. DESARROLLO'}
                           </span>
                         </span>
                         <div className="flex items-center gap-3 text-[10px]">
                           <span className="flex items-center gap-1 text-[#FFE066]">
                             <span className="w-2.5 h-2.5 rounded-sm bg-[#FFE066]/80" />
-                            <span>{lang === 'en' ? 'Architecture & Logic' : 'Conceptualización'}</span>
+                            <span>{lang === 'en' ? 'Planning & Design' : 'Diseño'}</span>
                           </span>
                           <span className="flex items-center gap-1 text-[#00f0ff]">
                             <span className="w-2.5 h-2.5 rounded-sm bg-[#00f0ff]/80" />
-                            <span>{lang === 'en' ? 'Code & Deployment' : 'Materialización'}</span>
+                            <span>{lang === 'en' ? 'Development' : 'Desarrollo'}</span>
                           </span>
                         </div>
                       </div>
 
-                      {/* Visualizador de Barras Horizontales Tácticas */}
                       <div className="space-y-3 font-mono">
                         {projectsTelemetry.map((p) => {
                           const isSelected = selectedProjectId === p.id;
-                          const maxHours = 250; // Escala máxima normalizada
+                          const maxHours = 250;
                           const conceptWidthPct = (p.conceptHours / maxHours) * 100;
                           const materializeWidthPct = (p.materializeHours / maxHours) * 100;
 
@@ -1451,40 +1558,26 @@ export function CurriculumTelemetryModal() {
                             >
                               <div className="flex flex-col sm:flex-row sm:items-center justify-between text-xs mb-1.5 gap-1">
                                 <div className="flex items-center gap-2">
-                                  <span 
-                                    className="px-1.5 py-0.2 rounded text-[10px] font-bold border"
-                                    style={{
-                                      color: p.primaryColor,
-                                      borderColor: `${p.primaryColor}50`,
-                                      backgroundColor: `${p.primaryColor}15`
-                                    }}
-                                  >
-                                    [{p.tag}]
-                                  </span>
                                   <span className={`font-bold ${isSelected ? 'text-white' : 'text-zinc-300'}`}>
                                     {p.shortName}
                                   </span>
-                                  <span className="text-[10px] text-zinc-500 hidden md:inline truncate max-w-xs">
+                                  <span className="text-[10px] text-zinc-400 hidden md:inline truncate max-w-xs">
                                     — {p.fullName}
                                   </span>
                                 </div>
 
                                 <div className="flex items-center gap-3 text-[10px] text-zinc-400">
-                                  <span>{lang === 'en' ? 'Arch:' : 'Concepto:'} <b className="text-[#FFE066]">{p.conceptHours}h</b></span>
-                                  <span>{lang === 'en' ? 'Code:' : 'Código:'} <b className="text-[#00f0ff]">{p.materializeHours}h</b></span>
+                                  <span>{lang === 'en' ? 'Design:' : 'Diseño:'} <b className="text-[#FFE066]">{p.conceptHours}h</b></span>
+                                  <span>{lang === 'en' ? 'Build:' : 'Desarrollo:'} <b className="text-[#00f0ff]">{p.materializeHours}h</b></span>
                                   <span className="text-white font-bold">Total: {p.totalHours}h</span>
-                                  <span className="text-emerald-400 font-bold bg-emerald-950/60 px-1.5 py-0.2 rounded border border-emerald-500/30">
-                                    {p.badgeEfficiency}
-                                  </span>
                                 </div>
                               </div>
 
-                              {/* Barra Apilada Visual */}
                               <div className="w-full h-3 bg-zinc-950 rounded overflow-hidden flex border border-zinc-800">
                                 <div 
                                   style={{ width: `${conceptWidthPct}%` }}
                                   className="h-full bg-gradient-to-r from-amber-500 to-amber-400 transition-all duration-500"
-                                  title={`${lang === 'en' ? 'Architecture & Design' : 'Conceptualización'}: ${p.conceptHours}h`}
+                                  title={`${lang === 'en' ? 'Planning & Design' : 'Diseño y Planeación'}: ${p.conceptHours}h`}
                                 />
                                 <div 
                                   style={{ 
@@ -1492,74 +1585,12 @@ export function CurriculumTelemetryModal() {
                                     backgroundColor: p.primaryColor
                                   }}
                                   className="h-full opacity-90 transition-all duration-500"
-                                  title={`${lang === 'en' ? 'Code & Deployment' : 'Materialización'}: ${p.materializeHours}h`}
+                                  title={`${lang === 'en' ? 'Development' : 'Desarrollo'}: ${p.materializeHours}h`}
                                 />
                               </div>
                             </div>
                           );
                         })}
-                      </div>
-                    </div>
-
-                    {/* SELECTOR Y PANEL DE DETALLE DE LA UNIDAD ACTIVA */}
-                    <div className="p-4 rounded-lg bg-[#070914] border border-zinc-800 text-left space-y-4">
-                      <div className="flex items-center justify-between border-b border-zinc-800 pb-2">
-                        <div className="flex items-center gap-2">
-                          <span 
-                            className="font-mono text-xs font-bold px-2 py-0.5 rounded border"
-                            style={{
-                              color: activeProject.primaryColor,
-                              borderColor: `${activeProject.primaryColor}50`,
-                              backgroundColor: `${activeProject.primaryColor}15`
-                            }}
-                          >
-                            [{activeProject.tag}] // {lang === 'en' ? 'PROPRIETARY SYSTEM' : 'SISTEMA PROPIETARIO'}
-                          </span>
-                          <h4 className="font-serif text-sm font-bold text-white">
-                            {activeProject.shortName}: {activeProject.fullName}
-                          </h4>
-                        </div>
-                        <span className="font-mono text-[10px] text-emerald-400 font-bold bg-emerald-950/70 border border-emerald-500/40 px-2 py-0.5 rounded">
-                          {activeProject.badgeEfficiency}
-                        </span>
-                      </div>
-
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 font-sans text-xs">
-                        <div className="p-3 rounded bg-black/60 border border-zinc-800">
-                          <span className="font-mono text-[10px] text-[#FFE066] font-bold block mb-1">
-                            {lang === 'en' ? `PHASE 1: LOGICAL ARCHITECTURE (${activeProject.conceptHours} Hours)` : `FASE 1: CONCEPTUALIZACIÓN LÓGICA (${activeProject.conceptHours} Horas)`}
-                          </span>
-                          <p className="text-zinc-300 leading-relaxed">
-                            {activeProject.conceptDetails}
-                          </p>
-                        </div>
-
-                        <div className="p-3 rounded bg-black/60 border border-zinc-800">
-                          <span className="font-mono text-[10px] text-[#00f0ff] font-bold block mb-1">
-                            {lang === 'en' ? `PHASE 2: CODE & HARDENING (${activeProject.materializeHours} Hours)` : `FASE 2: MATERIALIZACIÓN & HARDENING (${activeProject.materializeHours} Horas)`}
-                          </span>
-                          <p className="text-zinc-300 leading-relaxed">
-                            {activeProject.materializeDetails}
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="p-3 rounded bg-black/60 border border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-xs">
-                        <div>
-                          <span className="text-[10px] text-zinc-500 block uppercase mb-1">
-                            {lang === 'en' ? 'PRODUCTION-VALIDATED DELIVERABLE:' : 'ENTREGABLE VALIDADO EN PRODUCCIÓN:'}
-                          </span>
-                          <span className="text-zinc-200 font-sans font-medium">
-                            {activeProject.deliverable}
-                          </span>
-                        </div>
-                        <div className="flex flex-wrap gap-1 shrink-0">
-                          {activeProject.techStack.map((tech, tIdx) => (
-                            <span key={tIdx} className="px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono">
-                              {tech}
-                            </span>
-                          ))}
-                        </div>
                       </div>
                     </div>
                   </div>
@@ -1826,40 +1857,6 @@ export function CurriculumTelemetryModal() {
                       </div>
 
                       <div className="flex items-center gap-2 shrink-0">
-                        {/* Selector de Modo: Tabla vs Tarjetas */}
-                        <div className="flex rounded bg-black/80 border border-zinc-800 p-0.5 font-mono text-[11px]">
-                          <button
-                            type="button"
-                            onClick={() => {
-                              sfx.playSelect();
-                              setBadgeViewMode('TABLE');
-                            }}
-                            className={`px-2.5 py-1 rounded flex items-center gap-1.5 transition-colors cursor-pointer ${
-                              badgeViewMode === 'TABLE'
-                                ? 'bg-[#a855f7] text-white font-bold shadow-sm'
-                                : 'text-zinc-400 hover:text-white'
-                            }`}
-                          >
-                            <Table2 size={12} />
-                            <span>{lang === 'en' ? 'Table' : 'Tabla'}</span>
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => {
-                              sfx.playSelect();
-                              setBadgeViewMode('CARDS');
-                            }}
-                            className={`px-2.5 py-1 rounded flex items-center gap-1.5 transition-colors cursor-pointer ${
-                              badgeViewMode === 'CARDS'
-                                ? 'bg-[#a855f7] text-white font-bold shadow-sm'
-                                : 'text-zinc-400 hover:text-white'
-                            }`}
-                          >
-                            <LayoutGrid size={12} />
-                            <span>{lang === 'en' ? 'Cards' : 'Tarjetas'}</span>
-                          </button>
-                        </div>
-
                         <a
                           href={CREDLY_PROFILE_URL}
                           target="_blank"
@@ -1873,164 +1870,110 @@ export function CurriculumTelemetryModal() {
                       </div>
                     </div>
 
-                    {/* Resumen Superior de Horas por Dominio */}
-                    <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2 font-mono text-center">
-                      <div className="p-2 rounded bg-black/60 border border-[#00F0FF]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">{lang === 'en' ? 'DATA & AI' : 'DATA & IA'}</span>
-                        <strong className="text-[#00F0FF] text-xs font-bold">+220h</strong>
-                        <span className="text-[8px] text-zinc-500 block">{lang === 'en' ? '7 Courses' : '7 Cursos'}</span>
-                      </div>
-                      <div className="p-2 rounded bg-black/60 border border-[#FFE066]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">DEV PYTHON</span>
-                        <strong className="text-[#FFE066] text-xs font-bold">+185h</strong>
-                        <span className="text-[8px] text-zinc-500 block">{lang === 'en' ? '5 Courses' : '5 Cursos'}</span>
-                      </div>
-                      <div className="p-2 rounded bg-black/60 border border-[#38BDF8]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">{lang === 'en' ? 'MEDIATION' : 'RESOLUCIÓN'}</span>
-                        <strong className="text-[#38BDF8] text-xs font-bold">+132h</strong>
-                        <span className="text-[8px] text-zinc-500 block">CCB 120h</span>
-                      </div>
-                      <div className="p-2 rounded bg-black/60 border border-[#EC4899]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">{lang === 'en' ? 'PHOTOGRAPHY' : 'FOTOGRAFÍA'}</span>
-                        <strong className="text-[#EC4899] text-xs font-bold">+216h</strong>
-                        <span className="text-[8px] text-zinc-500 block">Zona Cinco</span>
-                      </div>
-                      <div className="p-2 rounded bg-black/60 border border-[#10B981]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">E-COMMERCE</span>
-                        <strong className="text-[#10B981] text-xs font-bold">+90h</strong>
-                        <span className="text-[8px] text-zinc-500 block">Google/CCB</span>
-                      </div>
-                      <div className="p-2 rounded bg-black/60 border border-[#a855f7]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">{lang === 'en' ? 'AGILE/SEC' : 'AGILIDAD/SEC'}</span>
-                        <strong className="text-[#a855f7] text-xs font-bold">+50h</strong>
-                        <span className="text-[8px] text-zinc-500 block">IBM Skills</span>
-                      </div>
-                      <div className="p-2 rounded bg-black/60 border border-[#F59E0B]/30">
-                        <span className="text-[8.5px] text-zinc-400 block uppercase">{lang === 'en' ? 'AVIATION' : 'AERONÁUTICA'}</span>
-                        <strong className="text-[#F59E0B] text-xs font-bold">100%</strong>
-                        <span className="text-[8px] text-zinc-500 block">SMS/AVSEC</span>
-                      </div>
-                    </div>
-
-                    {/* Filtros por Categoría */}
-                    <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none font-mono text-[10.5px]">
-                      <span className="text-zinc-500 uppercase text-[10px] mr-1 hidden sm:inline">{lang === 'en' ? 'FILTER:' : 'FILTRO:'}</span>
+                    {/* Botones de Dominio + Filtro Unificado (sin redundancia) */}
+                    <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2 font-mono text-center">
                       {[
-                        { key: 'ALL', label: lang === 'en' ? `ALL (${masterCertifications.length})` : `TODAS (${masterCertifications.length})` },
-                        { key: 'DATA', label: lang === 'en' ? 'DATA & AI (7)' : 'DATA & IA (7)' },
-                        { key: 'DEV', label: 'DEV & PYTHON (5)' },
-                        { key: 'LEGAL', label: lang === 'en' ? 'MEDIATION CCB (3)' : 'RESOLUCIÓN CCB (3)' },
-                        { key: 'OPER', label: lang === 'en' ? 'AVIATION SMS (5)' : 'AERONÁUTICA SMS (5)' },
-                        { key: 'AGILE', label: 'AGILE & SEC (3)' },
-                        { key: 'MKT', label: 'E-COMMERCE (4)' },
-                        { key: 'FOTO_ACAD', label: 'VISUAL & ACAD (4)' }
-                      ].map((f) => (
-                        <button
-                          key={f.key}
-                          type="button"
-                          onClick={() => {
-                            sfx.playSelect();
-                            setMasterCertFilter(f.key as any);
-                          }}
-                          className={`px-2.5 py-1 rounded transition-colors whitespace-nowrap cursor-pointer border ${
-                            masterCertFilter === f.key
-                              ? 'bg-[#a855f7]/20 border-[#a855f7] text-[#a855f7] font-bold'
-                              : 'bg-black/40 border-zinc-800 text-zinc-400 hover:text-zinc-200 hover:border-zinc-700'
-                          }`}
-                        >
-                          {f.label}
-                        </button>
-                      ))}
+                        {
+                          key: 'ALL',
+                          title: lang === 'en' ? 'ALL' : 'TODAS',
+                          metric: '+920h',
+                          sub: `${masterCertifications.length} ${lang === 'en' ? 'Certs' : 'Certs'}`,
+                          color: '#ffffff',
+                        },
+                        {
+                          key: 'DATA',
+                          title: lang === 'en' ? 'DATA & AI' : 'DATA & IA',
+                          metric: '+220h',
+                          sub: lang === 'en' ? '7 Courses' : '7 Cursos',
+                          color: '#00F0FF',
+                        },
+                        {
+                          key: 'DEV',
+                          title: 'DEV PYTHON',
+                          metric: '+185h',
+                          sub: lang === 'en' ? '5 Courses' : '5 Cursos',
+                          color: '#FFE066',
+                        },
+                        {
+                          key: 'LEGAL',
+                          title: lang === 'en' ? 'MEDIATION' : 'RESOLUCIÓN',
+                          metric: '+132h',
+                          sub: 'CCB 120h',
+                          color: '#38BDF8',
+                        },
+                        {
+                          key: 'FOTO_ACAD',
+                          title: lang === 'en' ? 'PHOTOGRAPHY' : 'FOTOGRAFÍA',
+                          metric: '+216h',
+                          sub: 'Zona Cinco',
+                          color: '#EC4899',
+                        },
+                        {
+                          key: 'MKT',
+                          title: 'E-COMMERCE',
+                          metric: '+90h',
+                          sub: 'Google/CCB',
+                          color: '#10B981',
+                        },
+                        {
+                          key: 'AGILE',
+                          title: lang === 'en' ? 'AGILE/SEC' : 'AGILIDAD/SEC',
+                          metric: '+50h',
+                          sub: 'IBM Skills',
+                          color: '#a855f7',
+                        },
+                        {
+                          key: 'OPER',
+                          title: lang === 'en' ? 'AVIATION' : 'AERONÁUTICA',
+                          metric: '100%',
+                          sub: 'SMS/AVSEC',
+                          color: '#F59E0B',
+                        },
+                      ].map((cat) => {
+                        const isActive = masterCertFilter === cat.key;
+                        return (
+                          <button
+                            key={cat.key}
+                            type="button"
+                            onClick={() => {
+                              sfx.playSelect();
+                              setMasterCertFilter(
+                                isActive && cat.key !== 'ALL' ? 'ALL' : (cat.key as any)
+                              );
+                            }}
+                            className={`p-2 rounded transition-all cursor-pointer border text-center ${
+                              isActive
+                                ? 'bg-white/10 scale-[1.02]'
+                                : 'bg-black/60 hover:bg-white/5 opacity-85 hover:opacity-100'
+                            }`}
+                            style={{
+                              borderColor: isActive ? cat.color : `${cat.color}40`,
+                              boxShadow: isActive ? `0 0 14px ${cat.color}35` : undefined,
+                            }}
+                          >
+                            <span
+                              className={`text-[8.5px] block uppercase ${
+                                isActive ? 'text-white font-bold' : 'text-zinc-400'
+                              }`}
+                            >
+                              {cat.title}
+                            </span>
+                            <strong
+                              className="text-xs font-bold block"
+                              style={{ color: cat.color }}
+                            >
+                              {cat.metric}
+                            </strong>
+                            <span className="text-[8px] text-zinc-400 block">
+                              {cat.sub}
+                            </span>
+                          </button>
+                        );
+                      })}
                     </div>
 
-                    {/* VISTA 1: TABLA TÁCTICA AUDITABLE */}
-                    {badgeViewMode === 'TABLE' && (
-                      <div className="overflow-x-auto rounded-lg border border-zinc-800 bg-[#070912]">
-                        <table className="w-full text-left font-mono text-xs">
-                          <thead className="bg-[#0e1222] border-b border-zinc-800 text-[10px] text-zinc-400 uppercase tracking-wider">
-                            <tr>
-                              <th className="py-2.5 px-3 w-12 text-center">#</th>
-                              <th className="py-2.5 px-3 min-w-[120px]">{lang === 'en' ? 'Code' : 'Código'}</th>
-                              <th className="py-2.5 px-3 min-w-[240px]">{lang === 'en' ? 'Official Certification' : 'Certificación Oficial'}</th>
-                              <th className="py-2.5 px-3 min-w-[70px]">{lang === 'en' ? 'Hours / Score' : 'Horas / Nota'}</th>
-                              <th className="py-2.5 px-3 min-w-[170px]">{lang === 'en' ? 'Issuing Institution' : 'Institución Emisora'}</th>
-                              <th className="py-2.5 px-3 min-w-[120px]">{lang === 'en' ? 'Domain' : 'Área'}</th>
-                              <th className="py-2.5 px-3 text-right min-w-[90px]">{lang === 'en' ? 'Validation' : 'Validación'}</th>
-                            </tr>
-                          </thead>
-                          <tbody className="divide-y divide-zinc-800/60">
-                            {filteredMasterCertifications.map((c, idx) => (
-                              <tr 
-                                key={c.code} 
-                                className="hover:bg-white/[0.03] transition-colors group"
-                              >
-                                <td className="py-2.5 px-3 text-center text-zinc-500 text-[11px]">
-                                  {String(idx + 1).padStart(2, '0')}
-                                </td>
-                                <td className="py-2.5 px-3">
-                                  <span 
-                                    className="font-bold text-[10.5px] px-2 py-0.5 rounded border"
-                                    style={{
-                                      color: c.categoryColor,
-                                      borderColor: `${c.categoryColor}40`,
-                                      backgroundColor: `${c.categoryColor}15`
-                                    }}
-                                  >
-                                    [{c.code}]
-                                  </span>
-                                </td>
-                                <td className="py-2.5 px-3">
-                                  <div className="font-bold text-white group-hover:text-[#a855f7] transition-colors">
-                                    {c.name}
-                                  </div>
-                                  {c.gradeOrDetail && (
-                                    <span className="text-[9.5px] text-zinc-400 block mt-0.5">
-                                      {c.gradeOrDetail}
-                                    </span>
-                                  )}
-                                </td>
-                                <td className="py-2.5 px-3">
-                                  <span className="text-emerald-400 font-bold text-[11px]">
-                                    {c.hours ? `${c.hours}h` : c.hoursDisplay || '—'}
-                                  </span>
-                                </td>
-                                <td className="py-2.5 px-3">
-                                  <span className="text-[11px] font-medium text-zinc-300">
-                                    {c.issuer}
-                                  </span>
-                                </td>
-                                <td className="py-2.5 px-3">
-                                  <span className="text-[9.5px] font-bold px-2 py-0.5 rounded bg-zinc-900 border border-zinc-800 text-zinc-300">
-                                    {c.categoryLabel}
-                                  </span>
-                                </td>
-                                <td className="py-2.5 px-3 text-right whitespace-nowrap">
-                                  {c.validationUrl ? (
-                                    <a
-                                      href={c.validationUrl}
-                                      target="_blank"
-                                      rel="noopener noreferrer"
-                                      onClick={() => sfx.playClick()}
-                                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-[#a855f7]/10 hover:bg-[#a855f7]/30 border border-[#a855f7]/40 text-[#a855f7] hover:text-white text-[10px] font-bold transition-all cursor-pointer no-underline"
-                                    >
-                                      <CheckCircle2 size={11} className="text-emerald-400" />
-                                      <span>{lang === 'en' ? 'Verify' : 'Verificar'}</span>
-                                      <ExternalLink size={9} />
-                                    </a>
-                                  ) : (
-                                    <span className="text-[10px] text-zinc-500 font-mono">{lang === 'en' ? 'Official' : 'Oficial'}</span>
-                                  )}
-                                </td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
-                      </div>
-                    )}
-
-                    {/* VISTA 2: TARJETAS EN CUADRÍCULA */}
-                    {badgeViewMode === 'CARDS' && (
-                      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5">
+                    {/* Tarjetas de Certificaciones */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5">
                         {filteredMasterCertifications.map((item) => (
                           <div 
                             key={item.code}
@@ -2082,8 +2025,7 @@ export function CurriculumTelemetryModal() {
                             </div>
                           </div>
                         ))}
-                      </div>
-                    )}
+                    </div>
                   </div>
                 )}
 
@@ -2346,8 +2288,8 @@ export function CurriculumTelemetryModal() {
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                   <span>
                     {lang === 'en'
-                      ? 'NOVUX OPS // OFFICIAL RECORD OF OPERATIONAL CAPACITY & TELEMETRY'
-                      : 'NOVUX OPS // REGISTRO OFICIAL DE TELEMETRÍA Y CAPACIDAD OPERATIVA'}
+                      ? 'Gustavo Alberto De La Rosa Flórez · Verified Professional Resume'
+                      : 'Gustavo Alberto De La Rosa Flórez · Hoja de Vida Verificada'}
                   </span>
                 </div>
                 <span>{lang === 'en' ? 'BOGOTA D.C. • YEAR 2026' : 'BOGOTÁ D.C. • AÑO 2026'}</span>

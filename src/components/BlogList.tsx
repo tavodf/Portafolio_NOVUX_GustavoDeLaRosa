@@ -292,8 +292,8 @@ export function BlogList({ posts, onSelectPost, onBackToHome, initialTag = null 
         <a
           href={getWhatsAppUrl(
             lang === 'en'
-              ? 'Hello Gustavo / NOVUX S.A.S., I was reading your Engineering Log and would like to inquire about a project.'
-              : 'Hola Gustavo / NOVUX S.A.S., estuve leyendo la Bitácora técnica y deseo consultar sobre un proyecto.'
+              ? 'Hello Gustavo / NOVUX, I was reading your Engineering Log and would like to inquire about a project.'
+              : 'Hola Gustavo / NOVUX, estuve leyendo la Bitácora técnica y deseo consultar sobre un proyecto.'
           )}
           target="_blank"
           rel="noopener noreferrer"

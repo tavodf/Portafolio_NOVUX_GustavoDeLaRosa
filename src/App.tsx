@@ -3,108 +3,294 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Home } from './components/Home';
-import { ServiceDetail } from './components/ServiceDetail';
-import { BlogList } from './components/BlogList';
-import { BlogPostView } from './components/BlogPostView';
-import { Noticias } from './components/Noticias';
 import { MatrixRain } from './components/MatrixRain';
 import { AudioPlayer } from './components/AudioPlayer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
-import { CurriculumTelemetryModal } from './components/CurriculumTelemetryModal';
 import { services, getLocalizedServices } from './data';
 import { useLanguage } from './context/LanguageContext';
 import { blogPosts, getLocalizedBlogPosts } from './blogData';
 import { ServiceId, BlogPost, TechNewsItem } from './types';
 import { sfx } from './utils/soundEffects';
+import { updatePageSeo } from './utils/seo';
+
+const ServiceDetail = lazy(() =>
+  import('./components/ServiceDetail').then((m) => ({ default: m.ServiceDetail }))
+);
+const BlogList = lazy(() =>
+  import('./components/BlogList').then((m) => ({ default: m.BlogList }))
+);
+const BlogPostView = lazy(() =>
+  import('./components/BlogPostView').then((m) => ({ default: m.BlogPostView }))
+);
+const Noticias = lazy(() =>
+  import('./components/Noticias').then((m) => ({ default: m.Noticias }))
+);
+const CurriculumTelemetryModal = lazy(() =>
+  import('./components/CurriculumTelemetryModal').then((m) => ({
+    default: m.CurriculumTelemetryModal,
+  }))
+);
 
 type ViewMode = 'HOME' | 'BLOG' | 'BLOG_POST' | 'NOTICIAS' | ServiceId;
+
+function ViewFallback() {
+  return (
+    <div className="w-full min-h-[60vh] flex items-center justify-center">
+      <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-sm bg-[#0e0e13]/90 border border-[#C5A059]/40 text-[#FFE066] font-mono text-xs tracking-widest uppercase">
+        <span className="w-2 h-2 rounded-full bg-[#FFE066] animate-ping" />
+        <span>NOVUX // LOADING MODULE...</span>
+      </div>
+    </div>
+  );
+}
 
 export default function App() {
   const { lang } = useLanguage();
   const [currentView, setCurrentView] = useState<ViewMode>('HOME');
-  const [selectedPost, setSelectedPost] = useState<BlogPost | null>(blogPosts[0] || null);
+  const [selectedPostId, setSelectedPostId] = useState<string>(blogPosts[0]?.id || '4');
 
-  // Sincronización de rutas con deep-linking hash (#noticias, #blog, #servicio-...) y soporte nativo para botón ATRÁS
-  useEffect(() => {
-    const handleHashRouting = () => {
-      const hash = window.location.hash;
-      
-      // Si el hash está vacío o es raíz, volver a HOME
-      if (!hash || hash === '#' || hash === '#/' || hash === '#home') {
-        setCurrentView('HOME');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
+  const localizedPosts = getLocalizedBlogPosts(lang);
+  const selectedPost: BlogPost | null =
+    localizedPosts.find((p) => p.id === selectedPostId) || localizedPosts[0] || null;
+
+  const navigatePath = (path: string, replace = false) => {
+    try {
+      if (replace) {
+        window.history.replaceState(null, '', path);
+      } else {
+        window.history.pushState(null, '', path);
       }
+    } catch {
+      // Fallback seguro en entornos restringidos
+    }
+  };
 
-      if (hash.startsWith('#noticias')) {
-        setCurrentView('NOTICIAS');
-      } else if (hash.startsWith('#blog')) {
-        const match = hash.match(/id=([a-zA-Z0-9-_]+)/);
-        if (match && match[1]) {
-          const found = blogPosts.find(p => p.id === match[1] || p.slug === match[1]);
-          if (found) {
-            setSelectedPost(found);
-            setCurrentView('BLOG_POST');
+  // Enrutamiento limpio HTML5 History API (/blog/:slug, /servicios/:id, /noticias)
+  // con retrocompatibilidad automática para enlaces legacy #hash
+  useEffect(() => {
+    const syncRouteFromLocation = () => {
+      const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+      const hash = window.location.hash;
+
+      // 1. Retrocompatibilidad con enlaces legacy #hash (normaliza a ruta limpia)
+      if (hash && hash !== '#' && hash !== '#/' && hash !== '#home') {
+        if (hash.startsWith('#noticias')) {
+          const queryIdx = hash.indexOf('?');
+          const search = queryIdx >= 0 ? hash.slice(queryIdx) : '';
+          navigatePath(`/noticias${search}`, true);
+          setCurrentView('NOTICIAS');
+          return;
+        }
+        if (hash.startsWith('#blog')) {
+          const match = hash.match(/id=([a-zA-Z0-9-_]+)/);
+          if (match && match[1]) {
+            const found = blogPosts.find((p) => p.id === match[1] || p.slug === match[1]);
+            if (found) {
+              setSelectedPostId(found.id);
+              navigatePath(`/blog/${found.slug}`, true);
+              setCurrentView('BLOG_POST');
+              return;
+            }
+          }
+          navigatePath('/blog', true);
+          setCurrentView('BLOG');
+          return;
+        }
+        if (hash.startsWith('#servicio-')) {
+          const sId = hash.replace('#servicio-', '');
+          if (services[sId as ServiceId]) {
+            navigatePath(`/servicios/${sId}`, true);
+            setCurrentView(sId as ServiceId);
             return;
           }
         }
+      }
+
+      // 2. Rutas limpias canónicas
+      if (pathname === '/' || pathname === '/home') {
+        setCurrentView('HOME');
+        return;
+      }
+
+      if (pathname === '/noticias') {
+        setCurrentView('NOTICIAS');
+        return;
+      }
+
+      if (pathname === '/blog') {
         setCurrentView('BLOG');
-      } else if (hash.startsWith('#servicio-')) {
-        const sId = hash.replace('#servicio-', '');
+        return;
+      }
+
+      if (pathname.startsWith('/blog/')) {
+        const slugOrId = decodeURIComponent(pathname.replace('/blog/', ''));
+        const found = blogPosts.find((p) => p.slug === slugOrId || p.id === slugOrId);
+        if (found) {
+          setSelectedPostId(found.id);
+          setCurrentView('BLOG_POST');
+          return;
+        }
+        setCurrentView('BLOG');
+        return;
+      }
+
+      if (pathname.startsWith('/servicios/')) {
+        const sId = decodeURIComponent(pathname.replace('/servicios/', ''));
         if (services[sId as ServiceId]) {
           setCurrentView(sId as ServiceId);
           return;
         }
-        setCurrentView('HOME');
-      } else {
-        setCurrentView('HOME');
       }
+
+      setCurrentView('HOME');
     };
 
-    handleHashRouting();
-    window.addEventListener('hashchange', handleHashRouting);
-    window.addEventListener('popstate', handleHashRouting);
+    syncRouteFromLocation();
+    window.addEventListener('popstate', syncRouteFromLocation);
+    window.addEventListener('hashchange', syncRouteFromLocation);
     return () => {
-      window.removeEventListener('hashchange', handleHashRouting);
-      window.removeEventListener('popstate', handleHashRouting);
+      window.removeEventListener('popstate', syncRouteFromLocation);
+      window.removeEventListener('hashchange', syncRouteFromLocation);
     };
   }, []);
 
+  // SEO Dinámico: title, description, canonical, OpenGraph y JSON-LD por vista
+  useEffect(() => {
+    const isEn = lang === 'en';
+
+    if (currentView === 'HOME') {
+      updatePageSeo({
+        title: isEn
+          ? 'NOVUX | Software Factory, Data Analytics, L7 Scraping & Cloud Ops'
+          : 'NOVUX | Software Factory, Data Analytics, Scraping L7 & Cloud Ops',
+        description: isEn
+          ? 'NOVUX: Custom B2B software architecture, competitive pricing intelligence, L7 web data harvesting, and cloud operations with Compliance-by-Design.'
+          : 'NOVUX: Arquitectura de software a medida, analítica predictiva, scraping L7, automatización documental y operaciones cloud con enfoque Compliance-by-Design.',
+        path: '/',
+        type: 'website',
+      });
+      return;
+    }
+
+    if (currentView === 'BLOG') {
+      updatePageSeo({
+        title: isEn
+          ? 'Technical Engineering Log | NOVUX'
+          : 'Bitácora de Ingeniería y Arquitectura | NOVUX',
+        description: isEn
+          ? 'Deep-dive technical articles on AI token economics, L7 web scraping topologies, relational algebra, and B2B data engineering.'
+          : 'Artículos técnicos profundos sobre economía de tokens IA, topología de web scraping L7, álgebra relacional e ingeniería de datos B2B.',
+        path: '/blog',
+        type: 'website',
+      });
+      return;
+    }
+
+    if (currentView === 'BLOG_POST' && selectedPost) {
+      updatePageSeo({
+        title: `${selectedPost.title} | NOVUX`,
+        description: selectedPost.description,
+        path: `/blog/${selectedPost.slug}`,
+        type: 'article',
+        image: selectedPost.image || '/assets/novux-logo.png',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'TechArticle',
+          headline: selectedPost.title,
+          description: selectedPost.description,
+          datePublished: selectedPost.date,
+          author: {
+            '@type': 'Person',
+            name: selectedPost.author?.name || 'Gustavo Alberto De La Rosa Flórez',
+            url: 'https://www.linkedin.com/in/tavodelarosaf/',
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: 'NOVUX',
+            logo: {
+              '@type': 'ImageObject',
+              url: 'https://www.novuxops.com/assets/novux-logo.png',
+            },
+          },
+          mainEntityOfPage: `https://www.novuxops.com/blog/${selectedPost.slug}`,
+        },
+      });
+      return;
+    }
+
+    if (currentView === 'NOTICIAS') {
+      updatePageSeo({
+        title: isEn
+          ? 'Tech Radar & Architecture Dispatches | NOVUX'
+          : 'Radar Tecnológico y Despachos de Arquitectura | NOVUX',
+        description: isEn
+          ? 'Curated technical intelligence on AI infrastructure, cloud engineering, and enterprise automation by NOVUX.'
+          : 'Inteligencia técnica curada sobre infraestructura de IA, ingeniería cloud y automatización empresarial por NOVUX.',
+        path: '/noticias',
+        type: 'website',
+      });
+      return;
+    }
+
+    const activeService = getLocalizedServices(lang)[currentView as ServiceId];
+    if (activeService) {
+      updatePageSeo({
+        title: `${activeService.categoryTitle} | NOVUX`,
+        description: activeService.shortDescription || activeService.description,
+        path: `/servicios/${activeService.id}`,
+        type: 'website',
+        image: activeService.image || '/assets/novux-logo.png',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: activeService.categoryTitle,
+          description: activeService.shortDescription || activeService.description,
+          provider: {
+            '@type': 'Organization',
+            name: 'NOVUX',
+            url: 'https://www.novuxops.com/',
+          },
+          url: `https://www.novuxops.com/servicios/${activeService.id}`,
+        },
+      });
+    }
+  }, [currentView, selectedPost, lang]);
+
   const handleSelectService = (id: ServiceId) => {
     sfx.playWarp();
-    window.location.hash = `servicio-${id}`;
+    navigatePath(`/servicios/${id}`);
     setCurrentView(id);
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const handleOpenBlog = () => {
     sfx.playWarp();
-    window.location.hash = 'blog';
+    navigatePath('/blog');
     setCurrentView('BLOG');
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const handleOpenNoticias = () => {
     sfx.playWarp();
-    window.location.hash = 'noticias';
+    navigatePath('/noticias');
     setCurrentView('NOTICIAS');
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const handleSelectPost = (post: BlogPost) => {
     sfx.playSelect();
-    setSelectedPost(post);
-    window.location.hash = `blog?id=${post.id}`;
+    setSelectedPostId(post.id);
+    navigatePath(`/blog/${post.slug}`);
     setCurrentView('BLOG_POST');
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const handleSelectNewsItem = (item: TechNewsItem) => {
     sfx.playSelect();
-    window.location.hash = `noticias?id=${item.id}`;
+    navigatePath(`/noticias?id=${encodeURIComponent(item.id)}`);
     setCurrentView('NOTICIAS');
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
@@ -112,24 +298,14 @@ export default function App() {
   const handleBackToHome = () => {
     sfx.playBack();
     setCurrentView('HOME');
-    if (window.location.hash) {
-      try {
-        window.history.pushState(null, '', window.location.pathname + window.location.search);
-      } catch {
-        window.location.hash = '';
-      }
-    }
+    navigatePath('/');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleBackToBlog = () => {
     sfx.playBack();
     setCurrentView('BLOG');
-    try {
-      window.location.hash = 'blog';
-    } catch {
-      // fallback
-    }
+    navigatePath('/blog');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -138,90 +314,100 @@ export default function App() {
       <MatrixRain />
       <AudioPlayer videoId="Dy080SqIEMU" />
       <div className="relative z-10 w-full min-h-screen overflow-y-auto overflow-x-hidden">
-        <AnimatePresence mode="wait">
-          {currentView === 'HOME' && (
-            <motion.div
-              key="home"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="w-full"
-            >
-              <Home 
-                onSelectService={handleSelectService}
-                onOpenBlog={handleOpenBlog}
-                onOpenNoticias={handleOpenNoticias}
-                onSelectBlogPost={handleSelectPost}
-                onSelectNewsItem={handleSelectNewsItem}
-              />
-            </motion.div>
-          )}
+        <Suspense fallback={<ViewFallback />}>
+          <AnimatePresence mode="wait">
+            {currentView === 'HOME' && (
+              <motion.div
+                key="home"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                className="w-full"
+              >
+                <Home
+                  onSelectService={handleSelectService}
+                  onOpenBlog={handleOpenBlog}
+                  onOpenNoticias={handleOpenNoticias}
+                  onSelectBlogPost={handleSelectPost}
+                  onSelectNewsItem={handleSelectNewsItem}
+                />
+              </motion.div>
+            )}
 
-          {currentView === 'NOTICIAS' && (
-            <motion.div
-              key="noticias"
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -15 }}
-              className="w-full"
-            >
-              <Noticias onBackToHome={handleBackToHome} />
-            </motion.div>
-          )}
+            {currentView === 'NOTICIAS' && (
+              <motion.div
+                key="noticias"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -15 }}
+                className="w-full"
+              >
+                <Noticias onBackToHome={handleBackToHome} />
+              </motion.div>
+            )}
 
-          {currentView === 'BLOG' && (
-            <motion.div
-              key="blog-list"
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -15 }}
-              className="w-full"
-            >
-              <BlogList 
-                posts={getLocalizedBlogPosts(lang)}
-                onSelectPost={handleSelectPost}
-                onBackToHome={handleBackToHome}
-              />
-            </motion.div>
-          )}
+            {currentView === 'BLOG' && (
+              <motion.div
+                key="blog-list"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -15 }}
+                className="w-full"
+              >
+                <BlogList
+                  posts={localizedPosts}
+                  onSelectPost={handleSelectPost}
+                  onBackToHome={handleBackToHome}
+                />
+              </motion.div>
+            )}
 
-          {currentView === 'BLOG_POST' && selectedPost && (
-            <motion.div
-              key={`blog-post-${selectedPost.id}`}
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -15 }}
-              className="w-full"
-            >
-              <BlogPostView 
-                post={selectedPost}
-                onBack={handleBackToBlog}
-                onSelectTag={() => {
-                  setCurrentView('BLOG');
-                }}
-              />
-            </motion.div>
-          )}
+            {currentView === 'BLOG_POST' && selectedPost && (
+              <motion.div
+                key={`blog-post-${selectedPost.id}`}
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -15 }}
+                className="w-full"
+              >
+                <BlogPostView
+                  post={selectedPost}
+                  onBack={handleBackToBlog}
+                  onSelectTag={() => {
+                    handleOpenBlog();
+                  }}
+                />
+              </motion.div>
+            )}
 
-          {currentView !== 'HOME' && currentView !== 'BLOG' && currentView !== 'BLOG_POST' && currentView !== 'NOTICIAS' && (
-            <motion.div
-              key={currentView}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="w-full"
-            >
-              <ServiceDetail 
-                service={getLocalizedServices(lang)[currentView as ServiceId] || Object.values(getLocalizedServices(lang))[0]} 
-                onBack={handleBackToHome} 
-              />
-            </motion.div>
-          )}
-        </AnimatePresence>
+            {currentView !== 'HOME' &&
+              currentView !== 'BLOG' &&
+              currentView !== 'BLOG_POST' &&
+              currentView !== 'NOTICIAS' && (
+                <motion.div
+                  key={currentView}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  className="w-full"
+                >
+                  <ServiceDetail
+                    service={
+                      getLocalizedServices(lang)[currentView as ServiceId] ||
+                      Object.values(getLocalizedServices(lang))[0]
+                    }
+                    onBack={handleBackToHome}
+                  />
+                </motion.div>
+              )}
+          </AnimatePresence>
+        </Suspense>
       </div>
 
       {/* Disparador 3D Flotante de Telemetría Profesional & Hoja de Vida */}
-      <CurriculumTelemetryModal />
+      <Suspense fallback={null}>
+        <CurriculumTelemetryModal />
+      </Suspense>
 
       {/* Botón de Conversión Omnipresente WhatsApp B2B */}
       <FloatingWhatsApp />

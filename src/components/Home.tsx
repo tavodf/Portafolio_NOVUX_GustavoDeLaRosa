@@ -10,6 +10,7 @@ import { sfx } from '../utils/soundEffects';
 import { CredentialsCarousel } from './CredentialsCarousel';
 import { ServicesCarousel } from './ServicesCarousel';
 import { Novux3DLogo } from './Novux3DLogo';
+import { ConversionAndLegalSection } from './ConversionAndLegalSection';
 
 interface HomeProps {
   onSelectService: (id: ServiceId) => void;
@@ -103,8 +104,8 @@ export function Home({
             <a
               href={getWhatsAppUrl(
                 isEn
-                  ? 'Hello NOVUX S.A.S., I am reaching out from the official platform.'
-                  : 'Hola NOVUX S.A.S., me comunico desde la plataforma oficial.'
+                  ? 'Hello NOVUX, I am reaching out from the official platform.'
+                  : 'Hola NOVUX, me comunico desde la plataforma oficial.'
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -122,9 +123,13 @@ export function Home({
         {/* Cabecera Principal con Logo 3D */}
         <div className="text-center mb-6 sm:mb-8 flex flex-col items-center">
           <h1 className="flex justify-center items-center">
-            <span className="sr-only">NOVUX</span>
+            <span className="sr-only">
+              {isEn
+                ? 'NOVUX — B2B Software Factory, L7 Data Harvesting, Competitive Pricing Intelligence & Cloud Ops'
+                : 'NOVUX — Software Factory B2B, Web Scraping L7, Inteligencia Competitiva, Analítica de Datos y Cloud Ops'}
+            </span>
             <Novux3DLogo 
-              imageSrc="https://lh3.googleusercontent.com/d/14YSecawix_ogB7wJocutwLOwSXtztcKU=w1000?v=2"
+              imageSrc="/assets/novux-logo.png"
             />
           </h1>
           <p className="mt-4 text-xs sm:text-sm md:text-[15px] font-mono tracking-widest text-[#FFE066] uppercase font-bold">
@@ -353,6 +358,11 @@ export function Home({
             <span className="font-semibold tracking-wide">linkedin.com/in/tavodelarosaf</span>
           </a>
         </div>
+
+        {/* Bloque de Conversión Directa & Kit Legal Compliance (sin alterar estética) */}
+        <div id="contacto-radar" className="w-full flex justify-center px-2 sm:px-4">
+          <ConversionAndLegalSection />
+        </div>
       </div>
 
       {/* Footer info */}
@@ -376,8 +386,8 @@ export function Home({
           <a
             href={getWhatsAppUrl(
               isEn
-                ? 'Hello NOVUX S.A.S., I am reaching out from the official platform.'
-                : 'Hola NOVUX S.A.S., me comunico desde la plataforma oficial.'
+                ? 'Hello NOVUX, I am reaching out from the official platform.'
+                : 'Hola NOVUX, me comunico desde la plataforma oficial.'
             )}
             target="_blank"
             rel="noopener noreferrer"

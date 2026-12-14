@@ -214,8 +214,8 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
             <a
               href={getWhatsAppUrl(
                 lang === 'en'
-                  ? "Hello NOVUX S.A.S., I would like to inquire about the projects and simulators in the Research & Engineering Lab."
-                  : "Hola NOVUX S.A.S., deseo consultar sobre los proyectos y simuladores del Laboratorio e Investigación."
+                  ? "Hello NOVUX, I would like to inquire about the projects and simulators in the Research & Engineering Lab."
+                  : "Hola NOVUX, deseo consultar sobre los proyectos y simuladores del Laboratorio e Investigación."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -360,8 +360,8 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
             <a
               href={getWhatsAppUrl(
                 lang === 'en'
-                  ? "Hello NOVUX S.A.S., I would like to request a quote for specialized engineering or R&D with the Lab."
-                  : "Hola NOVUX S.A.S., deseo cotizar desarrollo especializado o investigación con el Laboratorio."
+                  ? "Hello NOVUX, I would like to request a quote for specialized engineering or R&D with the Lab."
+                  : "Hola NOVUX, deseo cotizar desarrollo especializado o investigación con el Laboratorio."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -465,8 +465,8 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
           <a
             href={getWhatsAppUrl(
               lang === 'en'
-                ? `Hello NOVUX S.A.S., I am reaching out from the detailed view of ${service.shortIdentifier || service.categoryTitle} to request an implementation quote.`
-                : `Hola NOVUX S.A.S., me comunico desde la vista detallada de ${service.shortIdentifier || service.categoryTitle} para cotizar implementación.`
+                ? `Hello NOVUX, I am reaching out from the detailed view of ${service.shortIdentifier || service.categoryTitle} to request an implementation quote.`
+                : `Hola NOVUX, me comunico desde la vista detallada de ${service.shortIdentifier || service.categoryTitle} para cotizar implementación.`
             )}
             target="_blank"
             rel="noopener noreferrer"
@@ -875,8 +875,8 @@ export function ServiceDetail({ service: initialService, onBack }: ServiceDetail
           <a
             href={getWhatsAppUrl(
               lang === 'en'
-                ? `Hello NOVUX S.A.S., I would like to request a quote and start a project based on ${service.shortIdentifier || service.categoryTitle}.`
-                : `Hola NOVUX S.A.S., deseo cotizar e iniciar proyecto sobre ${service.shortIdentifier || service.categoryTitle}.`
+                ? `Hello NOVUX, I would like to request a quote and start a project based on ${service.shortIdentifier || service.categoryTitle}.`
+                : `Hola NOVUX, deseo cotizar e iniciar proyecto sobre ${service.shortIdentifier || service.categoryTitle}.`
             )}
             target="_blank"
             rel="noopener noreferrer"

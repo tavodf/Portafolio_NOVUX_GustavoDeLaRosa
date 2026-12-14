@@ -12,12 +12,12 @@ interface Translations {
 export const UI_TRANSLATIONS: Translations = {
   // Top Header
   topStatus: {
-    es: 'NOVUX D&D // OPERACIONES EN PRODUCCIÓN',
-    en: 'NOVUX D&D // PRODUCTION OPERATIONS'
+    es: 'NOVUX · SOFTWARE, DATOS Y AUTOMATIZACIÓN B2B',
+    en: 'NOVUX · B2B SOFTWARE, DATA & AUTOMATION'
   },
   availableGlobal: {
-    es: 'DISPONIBLE // BOGOTÁ D.C. & REMOTO GLOBAL',
-    en: 'AVAILABLE // BOGOTA & REMOTE GLOBAL'
+    es: 'DISPONIBLE · BOGOTÁ D.C. & REMOTO GLOBAL',
+    en: 'AVAILABLE · BOGOTA & REMOTE GLOBAL'
   },
   linkedinLabel: {
     es: 'LINKEDIN',
@@ -28,186 +28,186 @@ export const UI_TRANSLATIONS: Translations = {
     en: 'WHATSAPP'
   },
   whatsappCorporate: {
-    es: 'ATENCIÓN WHATSAPP B2B',
-    en: 'B2B WHATSAPP DESK'
+    es: 'HABLAR POR WHATSAPP',
+    en: 'CHAT ON WHATSAPP'
   },
 
   // Hero Section
   heroTitleBadge: {
-    es: 'ARQUITECTURAS DESPLEGADAS • CASOS DE ÉXITO • MOTORES EN PRODUCCIÓN',
-    en: 'DEPLOYED ARCHITECTURES • CASE STUDIES • PRODUCTION ENGINES'
+    es: 'SOFTWARE A MEDIDA • AUTOMATIZACIÓN DE DATOS • RESULTADOS EN VIVO',
+    en: 'CUSTOM SOFTWARE • DATA AUTOMATION • LIVE RESULTS'
   },
   heroDescription: {
-    es: 'Ingeniería de software avanzada y plataformas de datos para empresas y entidades de gobierno. Convertimos operaciones complejas en sistemas automatizados de alto impacto que reducen costos y aceleran la toma de decisiones.',
-    en: 'Advanced software engineering and data platforms for corporations and institutions. We transform complex operational bottlenecks into automated, high-impact systems that cut costs and accelerate decisions.'
+    es: 'Ayudamos a empresas y entidades a eliminar trabajo manual, vigilar precios de su mercado y controlar sus operaciones en tiempo real con software hecho a la medida.',
+    en: 'We help companies and organizations eliminate manual work, track competitor pricing, and manage field operations in real time with custom software.'
   },
   heroBannerLeft: {
-    es: '// ARQUITECTURAS DESPLEGADAS & CASOS DE ÉXITO',
-    en: '// DEPLOYED ARCHITECTURES & CASE STUDIES'
+    es: 'SOLUCIONES FUNCIONANDO · CASOS REALES',
+    en: 'LIVE SOLUTIONS · REAL CASE STUDIES'
   },
   heroBannerRight: {
-    es: '[ SOLUCIONES DE SOFTWARE INDUSTRIAL // EN PRODUCCIÓN ]',
-    en: '[ INDUSTRIAL SOFTWARE SOLUTIONS // IN PRODUCTION ]'
+    es: 'PRUEBA LAS DEMOS EN VIVO',
+    en: 'TRY OUR LIVE DEMOS'
   },
 
   // Carousel & Cards
   caseBadge: {
-    es: 'CASO DE ÉXITO',
+    es: 'CASO REAL',
     en: 'CASE STUDY'
   },
   demoActiveBadge: {
-    es: '[DEMO ACTIVA ↗]',
+    es: '[DEMO EN VIVO ↗]',
     en: '[LIVE DEMO ↗]'
   },
   openAppHover: {
-    es: 'ABRIR APP ↗',
-    en: 'OPEN APP ↗'
+    es: 'VER DEMO ↗',
+    en: 'OPEN DEMO ↗'
   },
   caseCounterLabel: {
-    es: 'CASO',
-    en: 'CASE'
+    es: 'SOLUCIÓN',
+    en: 'SOLUTION'
   },
   businessValueTitle: {
-    es: 'VALOR PARA SU NEGOCIO & ROI:',
-    en: 'BUSINESS VALUE & ROI:'
+    es: 'RESULTADO PARA TU NEGOCIO:',
+    en: 'BUSINESS IMPACT:'
   },
   operationalBottleneckTitle: {
-    es: 'EL RETO OPERATIVO QUE ELIMINA:',
-    en: 'OPERATIONAL BOTTLENECK ELIMINATED:'
+    es: 'QUÉ PROBLEMA RESUELVE:',
+    en: 'PROBLEM IT SOLVES:'
   },
   provenMetricTitle: {
-    es: 'MÉTRICA COMPROBADA EN PRODUCCIÓN:',
-    en: 'PROVEN PRODUCTION METRIC:'
+    es: 'RESULTADO COMPROBADO:',
+    en: 'PROVEN RESULT:'
   },
   replicableInfraTitle: {
-    es: 'INFRAESTRUCTURA REPLICABLE A MEDIDA:',
-    en: 'REPLICABLE CUSTOM INFRASTRUCTURE:'
+    es: 'CÓMO LO ADAPTAMOS A TU EMPRESA:',
+    en: 'HOW WE ADAPT IT TO YOUR BUSINESS:'
   },
   tryLiveDemoBtn: {
-    es: 'PROBAR DEMO EN VIVO ↗',
+    es: 'VER DEMO EN VIVO ↗',
     en: 'TRY LIVE DEMO ↗'
   },
   requestCustomDevBtn: {
-    es: 'SOLICITAR DESARROLLO A MEDIDA',
-    en: 'REQUEST CUSTOM DEVELOPMENT'
+    es: 'QUIERO ESTO PARA MI EMPRESA',
+    en: 'I WANT THIS FOR MY COMPANY'
   },
   exploreFullCaseBtn: {
-    es: 'EXPLORAR CASO COMPLETO →',
-    en: 'EXPLORE FULL CASE →'
+    es: 'VER DETALLE DEL CASO →',
+    en: 'VIEW FULL CASE →'
   },
 
   // R&D Lab Section
   labBanner: {
-    es: '// R&D DIVISION • LABORATORIO E INVESTIGACIÓN',
-    en: '// R&D DIVISION • RESEARCH & DEVELOPMENT LAB'
+    es: 'LABORATORIO DE INNOVACIÓN E IA',
+    en: 'AI & INNOVATION LAB'
   },
   labTitle: {
     es: 'LABORATORIO E INVESTIGACIÓN',
-    en: 'RESEARCH & DEVELOPMENT LAB'
+    en: 'RESEARCH & INNOVATION LAB'
   },
   labDescription: {
-    es: 'investigación técnica y desarrollo de productos y conceptos.',
-    en: 'applied technical research, product engineering, and conceptual development.'
+    es: 'Exploramos nuevas tecnologías de inteligencia artificial y datos para crear las herramientas del futuro.',
+    en: 'We explore new AI and data technologies to build practical tools for tomorrow.'
   },
   labBadge: {
-    es: 'ESPACIO DE PROTOTIPADO Y CONCEPTUALIZACIÓN TÉCNICA',
-    en: 'RAPID PROTOTYPING & APPLIED ENGINEERING SPACE'
+    es: 'PROTOTIPOS, EXPERIMENTOS Y NUEVAS IDEAS EN IA',
+    en: 'PROTOTYPES, EXPERIMENTS & APPLIED AI IDEAS'
   },
   exploreLabBtn: {
     es: 'EXPLORAR LABORATORIO',
-    en: 'EXPLORE R&D LAB'
+    en: 'EXPLORE LAB'
   },
 
   // Engineering Standards & Credentials
   standardsBanner: {
-    es: '// ESTÁNDARES DE INGENIERÍA & ACREDITACIONES INSTITUCIONALES',
-    en: '// ENGINEERING STANDARDS & INSTITUTIONAL ACCREDITATIONS'
+    es: 'RESPALDO Y CERTIFICACIONES INTERNACIONALES',
+    en: 'INTERNATIONAL CERTIFICATIONS & CREDENTIALS'
   },
   standardsBadge: {
-    es: '[ CERTIFICACIONES INTERNACIONALES // IBM • COURSERA ]',
-    en: '[ INTERNATIONAL CERTIFICATIONS // IBM • COURSERA ]'
+    es: 'IBM • GOOGLE • ORACLE • COURSERA',
+    en: 'IBM • GOOGLE • ORACLE • COURSERA'
   },
   standardsDescription: {
-    es: 'Rigor técnico comprobado: nuestras arquitecturas de backend, modelos de analítica, ciberseguridad y metodologías de entrega están avaladas bajo estándares globales de la industria.',
-    en: 'Verified engineering rigor: our backend architectures, analytics pipelines, defensive cybersecurity, and delivery frameworks are certified under global industry benchmarks.'
+    es: 'Cada proyecto está respaldado por formación certificada en desarrollo, analítica de datos y seguridad de la información bajo estándares internacionales.',
+    en: 'Every project is backed by certified training in software development, data analytics, and information security under international standards.'
   },
 
   // Blog & News Highlights
   newInBlogBadge: {
-    es: 'NUEVO EN LA BITÁCORA',
-    en: 'NEW IN BLOG & LOGS'
+    es: 'ARTÍCULO DESTACADO',
+    en: 'FEATURED ARTICLE'
   },
   readEntryBtn: {
-    es: 'Leer Entrada',
+    es: 'Leer Artículo',
     en: 'Read Article'
   },
   newInNewsBadge: {
-    es: 'NUEVO EN NOTICIAS & RADAR TECH',
-    en: 'NEW IN TECH RADAR & NEWS'
+    es: 'NOVEDADES EN TECNOLOGÍA E IA',
+    en: 'LATEST IN TECH & AI'
   },
   exploreNewsBtn: {
-    es: 'Explorar',
-    en: 'Explore'
+    es: 'Ver Noticias',
+    en: 'Explore News'
   },
   newsSectionBtn: {
-    es: 'Noticias & Radar Tech',
-    en: 'Tech Radar & News'
+    es: 'Noticias de Tecnología',
+    en: 'Tech News'
   },
   blogSectionBtn: {
-    es: 'Bitácora & Ensayos',
-    en: 'Engineering Blog & Papers'
+    es: 'Artículos y Guías',
+    en: 'Articles & Guides'
   },
 
   // Footer
   footerRights: {
-    es: 'Gustavo De La Rosa. Todos los derechos reservados.',
-    en: 'Gustavo De La Rosa. All rights reserved.'
+    es: 'Gustavo De La Rosa · NOVUX. Todos los derechos reservados.',
+    en: 'Gustavo De La Rosa · NOVUX. All rights reserved.'
   },
   footerLocation: {
-    es: 'Arquitectura de Software & Datos • Bogotá D.C. & Remoto Global',
-    en: 'Software & Data Architecture • Bogota & Remote Global'
+    es: 'Software a Medida & Datos • Bogotá D.C. & Remoto Global',
+    en: 'Custom Software & Data • Bogota & Remote Global'
   },
 
-  // Floating CV Button & Telemetry Modal
+  // Floating CV Button & Resume Modal
   cvTooltip: {
-    es: 'CV // Hoja de Vida & Telemetría Laboral',
-    en: 'CV // Resume & Work Telemetry'
+    es: 'Hoja de Vida · Gustavo De La Rosa',
+    en: 'Resume / CV · Gustavo De La Rosa'
   },
   authorBadge: {
-    es: 'AUTOR & DESARROLLADOR PRINCIPAL',
-    en: 'LEAD AUTHOR & DEVELOPER'
+    es: 'FUNDADOR & DESARROLLADOR PRINCIPAL',
+    en: 'FOUNDER & LEAD DEVELOPER'
   },
   modalCadenceTitle: {
-    es: 'RITMO Y CAPACIDAD OPERATIVA REAL LOGUEADA',
-    en: 'VERIFIED WORK CADENCE & LOGGED OPERATING CAPACITY'
+    es: 'RESUMEN DE EXPERIENCIA Y CAPACIDAD DE ENTREGA',
+    en: 'EXPERIENCE SUMMARY & DELIVERY CAPACITY'
   },
   modalCompetenciesTitle: {
-    es: 'COMPETENCIAS DE INGENIERÍA CON MÉTRICAS AUDITABLES',
-    en: 'ENGINEERING COMPETENCIES WITH AUDITABLE METRICS'
+    es: 'LO QUE APORTO A TU EQUIPO (RESULTADOS COMPROBADOS)',
+    en: 'WHAT I BRING TO YOUR TEAM (PROVEN RESULTS)'
   },
   modalStackTitle: {
-    es: 'STACK TECNOLÓGICO DE PRODUCCIÓN (HERRAMIENTAS & ENTORNO)',
-    en: 'PRODUCTION TECH STACK (TOOLS & ENVIRONMENT)'
+    es: 'HERRAMIENTAS Y TECNOLOGÍAS QUE DOMINO',
+    en: 'CORE TOOLS & TECHNOLOGIES'
   },
   tabSkills: {
-    es: '1. SKILLS & RITMO',
-    en: '1. SKILLS & CADENCE'
+    es: '1. PERFIL Y RESUMEN',
+    en: '1. PROFILE & SUMMARY'
   },
   tabProjects: {
-    es: '2. DASHBOARD PROYECTOS',
-    en: '2. PROJECTS DASHBOARD'
+    es: '2. PROYECTOS REALES',
+    en: '2. REAL PROJECTS'
   },
   tabExperience: {
-    es: '3. EXP. SANTA FE',
-    en: '3. TERRITORIAL EXP.'
+    es: '3. EXPERIENCIA LABORAL',
+    en: '3. WORK EXPERIENCE'
   },
   tabCertifications: {
-    es: '4. CERTIFICACIONES',
-    en: '4. CERTIFICATIONS'
+    es: '4. FORMACIÓN (+920H)',
+    en: '4. CERTIFICATIONS (+920H)'
   },
   tabValuation: {
-    es: '5. VALORACIÓN ROI',
-    en: '5. ROI VALUATION'
+    es: '5. IMPACTO Y CONTACTO',
+    en: '5. IMPACT & CONTACT'
   },
 
   // Service Detail Navigation
@@ -216,12 +216,12 @@ export const UI_TRANSLATIONS: Translations = {
     en: 'BACK TO HOME'
   },
   flagshipArchitecture: {
-    es: '// PROGRAMA INSIGNIA DESPLEGADO POR NOVUX',
-    en: '// FLAGSHIP ARCHITECTURE DEPLOYED BY NOVUX'
+    es: 'SOLUCIÓN REAL DESARROLLADA POR NOVUX',
+    en: 'LIVE SOLUTION BUILT BY NOVUX'
   },
   keyMetricProduction: {
-    es: 'MÉTRICA CLAVE COMPROBADA EN PRODUCCIÓN:',
-    en: 'PROVEN PRODUCTION METRIC:'
+    es: 'RESULTADO COMPROBADO EN OPERACIÓN REAL:',
+    en: 'PROVEN RESULT IN LIVE OPERATION:'
   }
 };
 

@@ -183,8 +183,8 @@ export function ProofOfWorkSection() {
                     <a
                       href={getWhatsAppUrl(
                         lang === 'en'
-                          ? 'Hello NOVUX S.A.S., I would like to quote a structured dataset extraction with Novux ARES SCRAP.'
-                          : 'Hola NOVUX S.A.S., requiero cotizar la extracción de un dataset estructurado con Novux ARES SCRAP.'
+                          ? 'Hello NOVUX, I would like to quote a structured dataset extraction with Novux ARES SCRAP.'
+                          : 'Hola NOVUX, requiero cotizar la extracción de un dataset estructurado con Novux ARES SCRAP.'
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -244,8 +244,8 @@ export function ProofOfWorkSection() {
                   <a
                     href={getWhatsAppUrl(
                       lang === 'en'
-                        ? 'Hello NOVUX S.A.S., I saw the BI success case and would like to build a Data Warehouse / Executive Dashboard for my organization.'
-                        : 'Hola NOVUX S.A.S., vi el caso de éxito de BI y deseo estructurar un Data Warehouse / Tablero para mi compañía.'
+                        ? 'Hello NOVUX, I saw the BI success case and would like to build a Data Warehouse / Executive Dashboard for my organization.'
+                        : 'Hola NOVUX, vi el caso de éxito de BI y deseo estructurar un Data Warehouse / Tablero para mi compañía.'
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -332,8 +332,8 @@ export function ProofOfWorkSection() {
                     <a
                       href={getWhatsAppUrl(
                         lang === 'en'
-                          ? 'Hello NOVUX S.A.S., I am looking to automate operational workflows and report reconciliation with Python scripts (DataOps).'
-                          : 'Hola NOVUX S.A.S., busco automatizar procesos operativos y conciliación de reportes con scripts en Python (DataOps).'
+                          ? 'Hello NOVUX, I am looking to automate operational workflows and report reconciliation with Python scripts (DataOps).'
+                          : 'Hola NOVUX, busco automatizar procesos operativos y conciliación de reportes con scripts en Python (DataOps).'
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -429,8 +429,8 @@ export function ProofOfWorkSection() {
                     <a
                       href={getWhatsAppUrl(
                         lang === 'en'
-                          ? 'Hello NOVUX S.A.S., I am interested in quoting the Price Monitoring and Stockout Detection service (Novux PCD) for my business.'
-                          : 'Hola NOVUX S.A.S., me interesa cotizar el servicio de Monitoreo de Precios y Detección de Quiebres (Novux PCD) para mi e-commerce/empresa.'
+                          ? 'Hello NOVUX, I am interested in quoting the Price Monitoring and Stockout Detection service (Novux PCD) for my business.'
+                          : 'Hola NOVUX, me interesa cotizar el servicio de Monitoreo de Precios y Detección de Quiebres (Novux PCD) para mi e-commerce/empresa.'
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

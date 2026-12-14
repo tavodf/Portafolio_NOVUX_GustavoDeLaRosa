@@ -320,8 +320,8 @@ export function ServicesCarousel({ services, onSelectService }: ServicesCarousel
                   <a
                     href={getWhatsAppUrl(
                       lang === 'en'
-                        ? `Hello NOVUX S.A.S., I am interested in requesting custom development based on the ${service.shortIdentifier || service.categoryTitle} architecture.`
-                        : `Hola NOVUX S.A.S., me interesa solicitar desarrollo a la medida basado en la arquitectura de ${service.shortIdentifier || service.categoryTitle}.`
+                        ? `Hello NOVUX, I am interested in requesting custom development based on the ${service.shortIdentifier || service.categoryTitle} architecture.`
+                        : `Hola NOVUX, me interesa solicitar desarrollo a la medida basado en la arquitectura de ${service.shortIdentifier || service.categoryTitle}.`
                     )}
                     target="_blank"
                     rel="noopener noreferrer"

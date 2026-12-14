@@ -15,39 +15,39 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
 
   const quickOptions = [
     {
-      title: 'CASE-SANTAFE-BI',
-      desc: lang === 'en' ? 'Government Central Command (+131k interactions)' : 'Comando Central Bogotá (+131k interacciones)',
+      title: 'Monitoreo de Precios (NOVUX PCD)',
+      desc: lang === 'en' ? 'Track competitor prices automatically ($450 USD)' : 'Vigila precios de tu competencia a diario ($1.8M COP)',
       message: lang === 'en'
-        ? 'Hello NOVUX team, I am interested in quoting a Government Business Intelligence and Territorial Analytics platform based on CASE-SANTAFE-BI.'
-        : 'Hola NOVUX S.A.S., me interesa cotizar una plataforma de Business Intelligence Gubernamental y Analítica Territorial basada en CASE-SANTAFE-BI.'
+        ? 'Hello NOVUX, I want to know how NOVUX PCD can monitor my competitors’ prices automatically.'
+        : 'Hola NOVUX, quiero saber cómo NOVUX PCD puede monitorear los precios de mi competencia automáticamente.'
     },
     {
-      title: 'Novux ARES SCRAP',
-      desc: lang === 'en' ? 'Resilient L7 Data Harvesting & Lead Engine' : 'Resilient L7 Data Harvesting & Lead Engine',
+      title: 'Datos Web Automáticos (NOVUX ARES)',
+      desc: lang === 'en' ? 'Extract catalogs & web data ready in Excel' : 'Extrae catálogos, precios y bases de datos de internet',
       message: lang === 'en'
-        ? 'Hello NOVUX team, I require quoting Web Data Harvesting infrastructure and Data Lake pipelines with Novux ARES SCRAP.'
-        : 'Hola NOVUX S.A.S., requiero cotizar infraestructura de Web Data Harvesting y canalización a Data Lakes con Novux ARES SCRAP.'
+        ? 'Hello NOVUX, I need automated web data collection or a custom dataset with NOVUX ARES.'
+        : 'Hola NOVUX, necesito recolectar datos web automáticamente o una base de datos a la medida con NOVUX ARES.'
     },
     {
-      title: 'Novux COT',
-      desc: lang === 'en' ? '3D Digital Twins & C2 Telemetry (60 FPS)' : 'Gemelos Digitales 3D & Telemetría C2 (60 FPS)',
+      title: 'Control de Equipos en Calle (NOVUX COT)',
+      desc: lang === 'en' ? 'Real-time map & verified field photo evidence' : 'Mapa en vivo y evidencia fotográfica de tu personal',
       message: lang === 'en'
-        ? 'Hello NOVUX team, I would like to quote the Field Operational Control platform Novux COT (Tactical Digital Twin C2 // WebGL 2.0).'
-        : 'Hola NOVUX S.A.S., deseo cotizar la plataforma de Control Operativo en Territorio Novux COT (Tactical Digital Twin C2 // WebGL 2.0).'
+        ? 'Hello NOVUX, I would like a demo of NOVUX COT to control my field operations in real time.'
+        : 'Hola NOVUX, me gustaría ver una demo de NOVUX COT para controlar mis equipos en campo en tiempo real.'
     },
     {
-      title: 'Novux CPC',
-      desc: lang === 'en' ? '3D Hemicycle & Kahn DAG (45 Live Seats)' : 'Hemiciclo 3D & Kahn DAG (45 Curules en Vivo)',
+      title: 'Contratos SECOP II y Territorio (NOVUX CPC)',
+      desc: lang === 'en' ? 'Public procurement & territorial analytics' : 'Analiza contratación pública y territorio en minutos',
       message: lang === 'en'
-        ? 'Hello NOVUX team, I am looking to quote the Political Intelligence and Electoral Audit platform Novux CPC.'
-        : 'Hola NOVUX S.A.S., busco cotizar la plataforma de Inteligencia Política y Auditoría Electoral Novux CPC.'
+        ? 'Hello NOVUX, I am interested in NOVUX CPC for territorial intelligence and public contract analysis.'
+        : 'Hola NOVUX, me interesa NOVUX CPC para inteligencia territorial y análisis de contratación pública.'
     },
     {
-      title: lang === 'en' ? 'Custom Engineering // B2B Sprints' : 'Desarrollo a Medida // Sprints B2B',
-      desc: lang === 'en' ? '100% Code Assignment & Proprietary Control' : '100% Cesión de Código y Control Propietario',
+      title: lang === 'en' ? 'Custom Software for My Business' : 'Software a Medida para mi Empresa',
+      desc: lang === 'en' ? 'Automate manual tasks & Excel workflows' : 'Automatiza tareas manuales y procesos en Excel',
       message: lang === 'en'
-        ? 'Hello NOVUX team, I want to quote custom software development or data engineering for my enterprise.'
-        : 'Hola NOVUX S.A.S., deseo cotizar un desarrollo de software a medida o ingeniería de datos para mi empresa.'
+        ? 'Hello NOVUX, I have a project in mind and would like to talk about custom software for my company.'
+        : 'Hola NOVUX, tengo un proyecto en mente y me gustaría hablar sobre software a la medida para mi empresa.'
     }
   ];
 
@@ -93,7 +93,7 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
             </div>
 
             <p className="text-[11px] text-zinc-300 font-sans my-3 leading-snug">
-              {lang === 'en' ? 'Select the architecture or case study you want to adapt to your organization\'s operational needs:' : 'Seleccione la arquitectura o caso de éxito que desea adaptar a las necesidades operativas de su organización:'}
+              {lang === 'en' ? 'Choose what you want to solve in your company and let’s chat directly:' : 'Elige qué necesitas resolver en tu empresa y hablemos directamente:'}
             </p>
 
             {/* Opciones directas por anclaje <a> para evitar bloqueos de popup locales */}
@@ -124,7 +124,7 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
               ))}
 
               <a
-                href={getWhatsAppUrl('Hola NOVUX S.A.S., deseo una consulta técnica general sobre sus arquitecturas desplegadas y casos de éxito.')}
+                href={getWhatsAppUrl('Hola NOVUX, deseo una consulta técnica general sobre sus arquitecturas desplegadas y Packs B2B.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
@@ -150,9 +150,9 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
           title="Atención Directa WhatsApp B2B"
         >
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-[11px] font-mono text-zinc-300 group-hover:text-white">{lang === 'en' ? 'Immediate Support:' : 'Atención Inmediata:'}</span>
+          <span className="text-[11px] font-mono text-zinc-300 group-hover:text-white">{lang === 'en' ? 'Need help?' : '¿Hablamos?'}</span>
           <span className="text-xs font-mono font-bold text-[#FFE066] group-hover:text-emerald-400 transition-colors">
-            WHATSAPP B2B
+            WHATSAPP
           </span>
         </motion.div>
 

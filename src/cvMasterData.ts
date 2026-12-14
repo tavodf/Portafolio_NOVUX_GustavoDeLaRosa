@@ -75,7 +75,7 @@ export interface SpecializedCvProfile {
 
 export const MASTER_PROFILE_DATA = {
   name: 'GUSTAVO ALBERTO DE LA ROSA FLÓREZ',
-  headline: 'Coordinador de Operaciones · Especialista en Automatización & Datos · Desarrollador Python',
+  headline: 'Líder de Operaciones · Especialista en Datos y Automatización · Desarrollador Python',
   location: 'Bogotá D.C., Colombia',
   portfolioUrl: 'https://www.novuxops.com/',
   portfolioDisplay: 'novuxops.com',
@@ -87,16 +87,16 @@ export const MASTER_PROFILE_DATA = {
   linkedin: 'linkedin.com/in/tavodelarosaf',
   linkedinUrl: 'https://www.linkedin.com/in/tavodelarosaf',
 
-  profileSummary: `Soy desarrollador Python, analista de datos y coordinador operativo en Bogotá. Mi experiencia nació en el terreno real —desde operaciones aeroportuarias en Avianca Express hasta coordinar a 60 gestores en el centro de Bogotá—, donde aprendí a convertir procesos manuales pesados en software práctico. Diseño pipelines ETL en Python, APIs en FastAPI y tableros en Looker Studio que ya redujeron más de un 70% los tiempos de reporte sobre +131.000 registros reales. Respaldo cada habilidad con proyectos en vivo en novuxops.com y más de 920 horas de formación con IBM, Google, Oracle/Alura, MinTIC y la Cámara de Comercio de Bogotá.`,
+  profileSummary: `Combino experiencia real liderando equipos en terreno con la capacidad técnica de construir software que ahorra horas de trabajo manual. Empecé en operaciones aeroportuarias de alta exigencia en Avianca Express y luego coordiné a 60 personas en el centro de Bogotá. Al ver cuánto tiempo se perdía en hojas de cálculo repetitivas, creé herramientas en Python, SQL y Looker Studio que redujeron más de un 70% los tiempos de reporte sobre más de 131,000 registros reales. Todo lo que ofrezco está respaldado por proyectos funcionando en vivo en novuxops.com y más de 920 horas de formación certificada con IBM, Google, Oracle/Alura, MinTIC y la Cámara de Comercio de Bogotá.`,
 
   kpiStats: [
-    { label: 'TRAYECTORIA', value: '1 AÑO 11 MESES', detail: 'Operación Continua (2 Años)', color: '#00F0FF' },
-    { label: 'FORMACIÓN CERTIFICADA', value: '+920 HORAS', detail: 'IBM, Google, CCB, MinTIC', color: '#a855f7' },
-    { label: 'LIDERAZGO EN CAMPO', value: '60 GESTORES', detail: 'UPZ 91, 92, 93 (>1.2M pob.)', color: '#FFE066' },
-    { label: 'DATOS PROCESADOS', value: '+131K REG.', detail: 'Pipelines Python & PostGIS', color: '#38BDF8' },
-    { label: 'ESPACIO AUDITADO', value: '245.000 m²', detail: 'Recuperación territorial', color: '#10B981' },
-    { label: 'EFICIENCIA OPERATIVA', value: '>70%', detail: 'Reducción tiempos de reporte', color: '#34D399' },
-    { label: 'SEGURIDAD SMS / AVSEC', value: '100.00%', detail: 'Estándar Aeronáutico Avianca', color: '#F59E0B' },
+    { label: 'EXPERIENCIA', value: '2 AÑOS', detail: 'Operación Continua Real', color: '#00F0FF' },
+    { label: 'FORMACIÓN', value: '+920 HORAS', detail: 'IBM, Google, CCB, MinTIC', color: '#a855f7' },
+    { label: 'EQUIPO LIDERADO', value: '60 PERSONAS', detail: 'Operación Centro de Bogotá', color: '#FFE066' },
+    { label: 'DATOS GESTIONADOS', value: '+131,000', detail: 'Organizados en Python y SQL', color: '#38BDF8' },
+    { label: 'IMPACTO EN CAMPO', value: '245,000 m²', detail: 'Espacio público gestionado', color: '#10B981' },
+    { label: 'AHORRO DE TIEMPO', value: '>70%', detail: 'Menos tiempo en reportes', color: '#34D399' },
+    { label: 'ESTÁNDAR AVIANCA', value: '100%', detail: 'Seguridad y cumplimiento', color: '#F59E0B' },
   ],
 
   pillars: [

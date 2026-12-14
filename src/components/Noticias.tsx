@@ -700,8 +700,8 @@ export function Noticias({ onBackToHome }: NoticiasProps) {
             <a
               href={getWhatsAppUrl(
                 lang === 'en'
-                  ? 'Hello Gustavo / NOVUX S.A.S., I read your Tech Radar dispatches and would like to inquire about technology consulting.'
-                  : 'Hola Gustavo / NOVUX S.A.S., vi el radar de noticias y deseo contactar para consultoría tecnológica.'
+                  ? 'Hello Gustavo / NOVUX, I read your Tech Radar dispatches and would like to inquire about technology consulting.'
+                  : 'Hola Gustavo / NOVUX, vi el radar de noticias y deseo contactar para consultoría tecnológica.'
               )}
               target="_blank"
               rel="noopener noreferrer"

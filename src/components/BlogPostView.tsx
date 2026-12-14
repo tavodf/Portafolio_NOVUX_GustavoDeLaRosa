@@ -1508,8 +1508,68 @@ LIMIT 5;`;
           </div>
         </div>
 
-        {/* Pie de Página / Autor & Siguiente Acción */}
-        <footer className="mt-12 pt-8 border-t border-[#C5A059]/30">
+        {/* Pie de Página / Autor & CTA Contextual al Pack NOVUX */}
+        <footer className="mt-12 pt-8 border-t border-[#C5A059]/30 space-y-5">
+          {(() => {
+            const ctaBySlug: Record<string, { pack: string; titleEs: string; titleEn: string; descEs: string; descEn: string; path: string }> = {
+              'novux-eng-001-realidad-extraccion-datos-l7-web-scraping': {
+                pack: 'PACK A+ // NOVUX ARES',
+                titleEs: '¿Necesitas extraer datos masivos L7 sin bloqueos?',
+                titleEn: 'Need resilient L7 web data extraction at scale?',
+                descEs: 'Desplegamos pipelines de Web Data Harvesting o datasets limpios en 72h (DaaS) listos para BI o pricing competitivo.',
+                descEn: 'We deploy resilient L7 Web Data Harvesting pipelines or clean 72h DaaS datasets ready for BI and pricing.',
+                path: '/servicios/CASE-ARES-GRID',
+              },
+              'optimizacion-financiera-token-costos-ia': {
+                pack: 'PACK A // NOVUX PCD + AI OPS',
+                titleEs: 'Reduce costos de IA y automatiza inteligencia comercial',
+                titleEn: 'Cut AI token costs and automate commercial intelligence',
+                descEs: 'Diseñamos arquitecturas con enrutamiento de modelos, telemetría de costos y motores de monitoreo competitivo.',
+                descEn: 'We architect model routing, cost telemetry, and competitive monitoring engines built for B2B ROI.',
+                path: '/servicios/CASE-PCD-PRICING',
+              },
+              'desmitificando-sql-del-cubo-al-algebra-relacional': {
+                pack: 'PACK C // NOVUX CPC & BI',
+                titleEs: '¿Tus datos viven dispersos en Excels o sistemas lentos?',
+                titleEn: 'Are your enterprise datasets scattered across slow spreadsheets?',
+                descEs: 'Construimos modelos relacionales auditables, tableros ejecutivos e inteligencia territorial con SLA garantizado.',
+                descEn: 'We engineer auditable relational models, executive BI dashboards, and territorial intelligence with clear SLAs.',
+                path: '/servicios/CASE-CPC-PULSE',
+              },
+            };
+            const matchedCta = ctaBySlug[post.slug] || {
+              pack: 'PACKS B2B // NOVUX',
+              titleEs: 'Lleva esta arquitectura a producción en tu empresa',
+              titleEn: 'Take this architecture to production in your organization',
+              descEs: 'Implementación llave en mano con 100% cesión de código, Compliance-by-Design y entrega en 5 a 15 días hábiles.',
+              descEn: 'Turnkey implementation with 100% IP transfer, Compliance-by-Design, and 5 to 15 business day delivery.',
+              path: '/#contacto-radar',
+            };
+            return (
+              <div className="bg-[#0b0b12] border border-[#C5A059]/40 rounded-lg p-5 sm:p-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 shadow-[0_0_25px_rgba(197,160,89,0.12)]">
+                <div>
+                  <span className="text-[11px] font-mono text-[#FFE066] uppercase tracking-widest block mb-1">
+                    {matchedCta.pack}
+                  </span>
+                  <h4 className="text-base sm:text-lg font-serif font-bold text-white">
+                    {isEn ? matchedCta.titleEn : matchedCta.titleEs}
+                  </h4>
+                  <p className="text-xs text-zinc-400 font-sans mt-1 max-w-2xl">
+                    {isEn ? matchedCta.descEn : matchedCta.descEs}
+                  </p>
+                </div>
+                <a
+                  href={matchedCta.path}
+                  onClick={() => sfx.playPowerUp()}
+                  onMouseEnter={() => sfx.playHover()}
+                  className="w-full lg:w-auto shrink-0 inline-flex items-center justify-center border border-[#C5A059] bg-[#C5A059]/15 hover:bg-[#C5A059] text-[#FFE066] hover:text-black px-5 py-2.5 rounded-sm font-mono text-xs tracking-widest uppercase transition-all duration-300 font-bold"
+                >
+                  {isEn ? 'Explore Solution' : 'Ver Solución B2B'}
+                </a>
+              </div>
+            );
+          })()}
+
           <div className="bg-[#08080c] border border-zinc-800 rounded-lg p-6 flex flex-col lg:flex-row items-center justify-between gap-6">
             <div>
               <span className="text-xs font-mono text-[#C5A059] uppercase tracking-wider block mb-1">
@@ -1527,8 +1587,8 @@ LIMIT 5;`;
               <a
                 href={getWhatsAppUrl(
                   isEn
-                    ? `Hello Gustavo / NOVUX S.A.S., I read the article "${post.title}" and would like to inquire about its technical implementation.`
-                    : `Hola Gustavo / NOVUX S.A.S., leí el artículo "${post.title}" y deseo consultar sobre su implementación técnica.`
+                    ? `Hello Gustavo / NOVUX, I read the article "${post.title}" and would like to inquire about its technical implementation.`
+                    : `Hola Gustavo / NOVUX, leí el artículo "${post.title}" y deseo consultar sobre su implementación técnica.`
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1542,14 +1602,12 @@ LIMIT 5;`;
               </a>
 
               <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSfIf2E1nj-Q1fCWGq2xAQlVGhPRItPS2TjMIprrCq33PgweQw/viewform"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/#contacto-radar"
                 onClick={() => sfx.playPowerUp()}
                 onMouseEnter={() => sfx.playHover()}
                 className="w-full sm:w-auto inline-flex items-center justify-center border border-[#C5A059] bg-[#C5A059]/10 hover:bg-[#C5A059] text-[#FFE066] hover:text-black px-6 py-3 rounded-sm font-mono text-xs tracking-widest uppercase transition-all duration-300 shadow-md cursor-pointer font-bold"
               >
-                {isEn ? 'Start Project' : 'Iniciar Proyecto'}
+                {isEn ? 'Request B2B SOW' : 'Solicitar SOW B2B'}
               </a>
             </div>
           </div>
