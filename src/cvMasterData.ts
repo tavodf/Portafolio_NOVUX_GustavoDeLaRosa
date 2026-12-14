@@ -103,46 +103,46 @@ export const MASTER_PROFILE_DATA = {
     {
       id: 'OPERATIONS',
       title: 'Liderazgo y Coordinación en Campo',
-      subtitle: 'Operación Diaria, Inspección (IVC) y Trabajo Comunitario',
+      subtitle: 'Gestión de Equipos, Control Operativo y Servicio a la Comunidad',
       badge: 'PILAR 01',
       color: '#00F0FF',
-      metrics: '60 Gestores Coordinados · UPZ 91, 92, 93',
-      description: 'Experiencia coordinando equipos en calle en zonas de altísima exigencia del centro de Bogotá (más de 1.2M de población flotante diaria).',
+      metrics: '60 personas lideradas · Centro de Bogotá',
+      description: 'Experiencia coordinando equipos en campo en zonas de alta exigencia y flujo masivo diario en el centro de Bogotá.',
       bullets: [
-        'Inspección, Vigilancia y Control (IVC) de espacio público y orden urbano.',
-        'Diálogo preventivo en calle, mediación con comunidad y convivencia.',
-        'Trabajo articulado con entidades distritales y policía en territorio.',
-        'Elaboración de actas, respuestas técnicas y gestión documental bajo marco MIPG.'
+        'Coordinación diaria de personal en terreno, seguimiento de metas y control de espacio público.',
+        'Atención a ciudadanía, diálogo preventivo y mediación de situaciones complejas en calle.',
+        'Articulación interinstitucional con entidades distritales y autoridades locales.',
+        'Elaboración de informes ejecutivos, actas y gestión documental bajo estándares de calidad pública.'
       ]
     },
     {
       id: 'DATA_SOFTWARE',
       title: 'Desarrollo Python, Datos y Automatización',
-      subtitle: 'Python Backend, Web Scraping y Pipelines ETL',
+      subtitle: 'Automatización de Procesos, Analítica de Datos y Tableros',
       badge: 'PILAR 02',
       color: '#FFE066',
-      metrics: '+131.000 Registros · >70% Ahorro de Tiempo',
-      description: 'Creo herramientas claras y confiables para que los equipos dejen de perder horas cruzando archivos a mano y tomen decisiones con datos reales.',
+      metrics: '+131,000 registros · >70% ahorro de tiempo',
+      description: 'Creo herramientas prácticas y confiables para que los equipos dejen de perder horas cruzando archivos manualmente y decidan con datos reales.',
       bullets: [
-        'Backend y automatización en Python (FastAPI, Pandas, Regex, Asyncio).',
-        'Extracción web resiliente (ARES Scraper con 98.4% de efectividad y libxml2).',
-        'Bases de datos y mapas en PostgreSQL, PostGIS, SQLite y Looker Studio.',
-        'Aplicaciones funcionando en producción: ARES Scraper, NOVUX PCD y NOVUX COT.'
+        'Desarrollo y automatización de procesos en Python (FastAPI, Pandas y flujos de limpieza de datos).',
+        'Recolección automatizada de información web con más del 98% de efectividad.',
+        'Gestión de bases de datos SQL (PostgreSQL / SQLite) y tableros interactivos en Looker Studio.',
+        'Soluciones funcionando en vivo en novuxops.com: NOVUX PCD, NOVUX ARES y NOVUX COT.'
       ]
     },
     {
       id: 'GOVERNANCE_LEGAL',
       title: 'Resolución de Conflictos y Cumplimiento',
-      subtitle: 'Conciliación en Equidad, Seguridad SMS y Normativa',
+      subtitle: 'Conciliación, Seguridad Operacional y Rigor Normativo',
       badge: 'PILAR 03',
       color: '#10B981',
-      metrics: '120h Conciliación CCB · 100% Calificación SMS',
-      description: 'Criterio práctico para tratar con personas, respetar procedimientos críticos y cuidar la información, forjado en aviación comercial y mediación.',
+      metrics: '120h Conciliación CCB · 100% Estándar Avianca',
+      description: 'Criterio sólido para liderar personas, cumplir procedimientos críticos y proteger la información, forjado en aviación comercial y mediación.',
       bullets: [
-        'Diplomado en Conciliación en Equidad (120h) en la Cámara de Comercio de Bogotá.',
-        'Safety Management System (SMS) con nota perfecta (100.00%) en Avianca Express.',
-        'Seguridad aeroportuaria (AVSEC 100%) y cumplimiento ético anticorrupción (FCPA).',
-        'Buenas prácticas de contratos B2B, propiedad intelectual y protección de datos (Ley 1581).'
+        'Diplomado en Conciliación en Equidad (120h) certificado por la Cámara de Comercio de Bogotá.',
+        'Cumplimiento perfecto (100%) en seguridad operacional (SMS) en Avianca Express.',
+        'Seguridad aeroportuaria (AVSEC 100%) y ética corporativa bajo estándares internacionales.',
+        'Buenas prácticas de contratación B2B, confidencialidad y protección de datos personales (Ley 1581).'
       ]
     }
   ] as MasterPillar[],

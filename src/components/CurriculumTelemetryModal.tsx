@@ -1,4 +1,4 @@
-import { useState, useId } from 'react';
+import { useState, useId, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
   Activity, Award, Briefcase, Calculator, CheckCircle2, ChevronRight, 
@@ -364,9 +364,21 @@ const INVESTMENT_MODES_EN: InvestmentMode[] = [
   }
 ];
 
-export function CurriculumTelemetryModal() {
+interface CurriculumTelemetryModalProps {
+  forceOpen?: boolean;
+  onOpenChange?: (open: boolean) => void;
+}
+
+export function CurriculumTelemetryModal({
+  forceOpen = false,
+  onOpenChange,
+}: CurriculumTelemetryModalProps = {}) {
   const { lang, t } = useLanguage();
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(forceOpen);
+
+  useEffect(() => {
+    setIsOpen(forceOpen);
+  }, [forceOpen]);
   const [activeTab, setActiveTab] = useState<TabKey>('TELEMETRY');
   const [selectedProjectId, setSelectedProjectId] = useState<string>('COT');
   const [badgeFilter, setBadgeFilter] = useState<'ALL' | 'IBM' | 'COURSERA' | 'MINTIC' | 'GOOGLE'>('ALL');
@@ -413,11 +425,13 @@ export function CurriculumTelemetryModal() {
   const handleOpen = () => {
     sfx.playWarp();
     setIsOpen(true);
+    if (onOpenChange) onOpenChange(true);
   };
 
   const handleClose = () => {
     sfx.playBack();
     setIsOpen(false);
+    if (onOpenChange) onOpenChange(false);
   };
 
   const handleTabChange = (tab: TabKey) => {
@@ -753,15 +767,15 @@ export function CurriculumTelemetryModal() {
                           <div className="flex items-center gap-2">
                             <User size={15} className="text-[#00f0ff]" />
                             <h2 className="font-mono text-xs font-bold text-white uppercase tracking-wider">
-                              {lang === 'en' ? 'MASTER PROFESSIONAL PROFILE // MULTIDISCIPLINARY TRACK RECORD' : 'PERFIL PROFESIONAL MAESTRO // TRAYECTORIA MULTIDISCIPLINARIA'}
+                              {lang === 'en' ? 'PROFESSIONAL SUMMARY · MULTIDISCIPLINARY PROFILE' : 'RESUMEN PROFESIONAL · PERFIL MULTIDISCIPLINARIO'}
                             </h2>
                           </div>
                           <div className="flex flex-wrap items-center gap-2">
                             <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-950/70 border border-emerald-500/40 text-emerald-400 font-bold">
-                              {lang === 'en' ? '1 YEAR & 11 MONTHS OPERATIONAL (2 YEARS)' : '1 AÑO Y 11 MESES A NIVEL OPERATIVO (2 AÑOS)'}
+                              {lang === 'en' ? '2 YEARS CONTINUOUS EXPERIENCE' : '2 AÑOS DE EXPERIENCIA CONTINUA'}
                             </span>
                             <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#a855f7]/20 border border-[#a855f7]/50 text-[#a855f7] font-bold">
-                              {lang === 'en' ? '+920H CERTIFIED TRAINING' : '+920H FORMACIÓN CONTINUA'}
+                              {lang === 'en' ? '+920H CERTIFIED TRAINING' : '+920H FORMACIÓN CERTIFICADA'}
                             </span>
                           </div>
                         </div>
@@ -818,7 +832,7 @@ export function CurriculumTelemetryModal() {
                                       backgroundColor: `${activeProfile.primaryColor}15`
                                     }}
                                   >
-                                    {lang === 'en' ? `SPECIALIZED PROFILE 0${activeProfile.number} // ATS (1 PAGE)` : `PERFIL ESPECIALIZADO 0${activeProfile.number} // ATS (1 PÁGINA)`}
+                                    {lang === 'en' ? `ROLE 0${activeProfile.number} · 1-PAGE RESUME (ATS)` : `ROL 0${activeProfile.number} · HOJA DE VIDA (1 PÁGINA)`}
                                   </span>
                                   <span className="text-[10.5px] font-mono text-zinc-400">
                                     {activeProfile.targetRole}
@@ -1088,45 +1102,45 @@ export function CurriculumTelemetryModal() {
                         {/* Semanal */}
                         <div className="p-3.5 rounded-lg bg-[#0a0d18] border border-[#00f0ff]/40">
                           <span className="text-[9.5px] text-zinc-400 uppercase block mb-1">
-                            {lang === 'en' ? 'SUSTAINED WEEKLY CADENCE:' : 'RITMO SEMANAL SOSTENIDO:'}
+                            {lang === 'en' ? 'WEEKLY DEDICATION:' : 'DEDICACIÓN SEMANAL:'}
                           </span>
                           <div className="text-2xl font-bold text-[#00f0ff]">
                             44h – 48h <span className="text-xs text-zinc-400 font-normal">/ {lang === 'en' ? 'wk' : 'sem'}</span>
                           </div>
                           <p className="text-[11px] text-zinc-300 font-sans mt-1.5 leading-snug">
                             {lang === 'en'
-                              ? 'Intensive engineering of ETL pipelines, backend architecture, automated scripting, and field telemetry.'
-                              : 'Desarrollo intensivo de pipelines ETL, lógica de backend, scripting automatizado y monitoreo de campo.'}
+                              ? 'Python development, report automation, data analysis, and operational coordination.'
+                              : 'Desarrollo en Python, automatización de reportes, análisis de datos y coordinación operativa.'}
                           </p>
                         </div>
 
                         {/* Mensual */}
                         <div className="p-3.5 rounded-lg bg-[#0a0d18] border border-[#FFE066]/40">
                           <span className="text-[9.5px] text-zinc-400 uppercase block mb-1">
-                            {lang === 'en' ? 'MONTHLY TECHNICAL OUTPUT:' : 'PRODUCCIÓN TÉCNICA MENSUAL:'}
+                            {lang === 'en' ? 'MONTHLY DELIVERY:' : 'ENTREGA MENSUAL:'}
                           </span>
                           <div className="text-2xl font-bold text-[#FFE066]">
                             ~180h – 195h <span className="text-xs text-zinc-400 font-normal">/ {lang === 'en' ? 'mo' : 'mes'}</span>
                           </div>
                           <p className="text-[11px] text-zinc-300 font-sans mt-1.5 leading-snug">
                             {lang === 'en'
-                              ? 'Delivery of critical features, database incident resolution, and continuous solution deployment.'
-                              : 'Entrega de features críticas, resolución de incidencias en bases de datos y despliegue de soluciones.'}
+                              ? 'Delivery of key improvements, database support, and measurable operational results.'
+                              : 'Implementación de mejoras clave, soporte sobre bases de datos y entrega continua de resultados.'}
                           </p>
                         </div>
 
                         {/* Anual */}
                         <div className="p-3.5 rounded-lg bg-[#0a0d18] border border-[#10b981]/40">
                           <span className="text-[9.5px] text-zinc-400 uppercase block mb-1">
-                            {lang === 'en' ? 'ANNUAL OPERATING VOLUME:' : 'CAPACIDAD OPERATIVA ANUAL:'}
+                            {lang === 'en' ? 'ANNUAL TRACK RECORD:' : 'COMPROMISO ANUAL:'}
                           </span>
                           <div className="text-2xl font-bold text-[#10b981]">
                             +2,160h <span className="text-xs text-zinc-400 font-normal">/ {lang === 'en' ? 'yr' : 'año'}</span>
                           </div>
                           <p className="text-[11px] text-zinc-300 font-sans mt-1.5 leading-snug">
                             {lang === 'en'
-                              ? 'Demonstrable contractual track record in the public sector and ongoing proprietary software development.'
-                              : 'Trayectoria contractual demostrable en el sector público (Santa Fe) y desarrollo continuo de software propio.'}
+                              ? 'Proven track record in public operations, aviation standards, and custom software.'
+                              : 'Experiencia continua comprobable en sector público, operaciones aeronáuticas y desarrollo de software.'}
                           </p>
                         </div>
                       </div>
@@ -1135,12 +1149,12 @@ export function CurriculumTelemetryModal() {
                       <div className="mt-3 p-2.5 rounded bg-emerald-950/20 border border-emerald-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs font-mono">
                         <span className="text-zinc-300 flex items-center gap-1.5">
                           <Zap size={13} className="text-emerald-400" />
-                          <span>{lang === 'en' ? 'PROCESS EFFICIENCY IMPACT:' : 'IMPACTO EN EFICIENCIA DE PROCESOS:'}</span>
+                          <span>{lang === 'en' ? 'MEASURABLE IMPACT:' : 'IMPACTO COMPROBADO:'}</span>
                         </span>
                         <span className="text-emerald-400 font-bold">
                           {lang === 'en'
-                            ? '>70% Reduction in report consolidation time through automated Python pipelines'
-                            : '>70% Reducción en tiempos de reporte manual mediante scripts en Python'}
+                            ? 'Over 70% time saved on manual reporting through Python automation'
+                            : 'Más del 70% de ahorro en tiempos de reporte gracias a la automatización de datos'}
                         </span>
                       </div>
                     </div>
@@ -1840,8 +1854,8 @@ export function CurriculumTelemetryModal() {
                           <Award size={16} className="text-[#a855f7]" />
                           <h3 className="text-xs font-mono font-bold text-white uppercase tracking-wider">
                             {lang === 'en'
-                              ? 'MASTER INVENTORY OF CERTIFICATIONS & CONTINUOUS EDUCATION'
-                              : 'INVENTARIO MAESTRO DE CERTIFICACIONES Y FORMACIÓN CONTINUA'}
+                              ? 'CERTIFICATIONS & CONTINUOUS TRAINING INVENTORY'
+                              : 'INVENTARIO DE CERTIFICACIONES Y FORMACIÓN CONTINUA'}
                           </h3>
                           <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-950/70 border border-emerald-500/40 text-emerald-400 font-bold">
                             {lang === 'en' ? '+920 TOTAL HOURS' : '+920 HORAS TOTALES'}
@@ -1869,6 +1883,195 @@ export function CurriculumTelemetryModal() {
                         </a>
                       </div>
                     </div>
+
+                    {/* GRÁFICA TOTAL DE CONOCIMIENTO + ÍNDICE DE APRENDIZAJE + TABLA ESTADÍSTICA COMPACTA */}
+                    {(() => {
+                      const knowledgeDomains = [
+                        {
+                          area: lang === 'en' ? 'Data Analytics & AI' : 'Datos, Analítica e IA',
+                          courses: 7,
+                          hours: 220,
+                          pct: 24.6,
+                          orgs: 'IBM · Google · MinTIC',
+                          color: '#00F0FF',
+                        },
+                        {
+                          area: lang === 'en' ? 'Visual & Communication' : 'Visual y Fotografía',
+                          courses: 4,
+                          hours: 216,
+                          pct: 24.2,
+                          orgs: 'Zona Cinco · Politécnico',
+                          color: '#EC4899',
+                        },
+                        {
+                          area: lang === 'en' ? 'Python & Software Dev' : 'Desarrollo Python y Web',
+                          courses: 5,
+                          hours: 185,
+                          pct: 20.7,
+                          orgs: 'Oracle / Alura · IBM',
+                          color: '#FFE066',
+                        },
+                        {
+                          area: lang === 'en' ? 'Mediation & Leadership' : 'Conciliación y Liderazgo',
+                          courses: 3,
+                          hours: 132,
+                          pct: 14.8,
+                          orgs: 'Cámara de Comercio de Bogotá',
+                          color: '#38BDF8',
+                        },
+                        {
+                          area: lang === 'en' ? 'Digital Business & E-Commerce' : 'Negocios Digitales y E-Commerce',
+                          courses: 4,
+                          hours: 90,
+                          pct: 10.1,
+                          orgs: 'Google · CCB',
+                          color: '#10B981',
+                        },
+                        {
+                          area: lang === 'en' ? 'Agile & Cybersecurity' : 'Agilidad y Ciberseguridad',
+                          courses: 3,
+                          hours: 50,
+                          pct: 5.6,
+                          orgs: 'IBM SkillsBuild · Coursera',
+                          color: '#a855f7',
+                        },
+                        {
+                          area: lang === 'en' ? 'Aviation Safety (SMS / AVSEC)' : 'Seguridad Aeronáutica (SMS / AVSEC)',
+                          courses: 5,
+                          hours: 0,
+                          hoursLabel: '100% Nota',
+                          pct: 100,
+                          orgs: 'Avianca Express',
+                          color: '#F59E0B',
+                        },
+                      ];
+
+                      const totalCertHours = 920;
+                      const totalPracticeHours = totalCoreProjectsHours;
+                      const totalCombinedHours = totalCertHours + totalPracticeHours;
+                      const practiceRatio = (totalPracticeHours / totalCertHours).toFixed(2);
+
+                      return (
+                        <div className="p-4 rounded-lg bg-[#070912] border border-zinc-800 space-y-4">
+                          {/* Índice de Aprendizaje Continuo (3 indicadores auditables) */}
+                          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800 pb-2.5">
+                            <span className="font-mono text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1.5">
+                              <BarChart3 size={14} className="text-[#a855f7]" />
+                              <span>
+                                {lang === 'en'
+                                  ? 'KNOWLEDGE CHART'
+                                  : 'GRÁFICA DE CONOCIMIENTO'}
+                              </span>
+                            </span>
+                            <span className="text-[10px] font-mono text-emerald-400 font-bold bg-emerald-950/70 border border-emerald-500/40 px-2 py-0.5 rounded w-fit">
+                              {lang === 'en' ? 'VERIFIED DATA · 0 ESTIMATIONS' : 'DATOS REALES VERIFICABLES'}
+                            </span>
+                          </div>
+
+                          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 font-mono">
+                            <div className="p-3 rounded bg-black/70 border border-[#00F0FF]/35">
+                              <span className="text-[9.5px] text-zinc-400 uppercase block">
+                                {lang === 'en' ? 'TOTAL KNOWLEDGE INVESTED' : 'CONOCIMIENTO TOTAL ACUMULADO'}
+                              </span>
+                              <strong className="text-[#00F0FF] text-lg font-bold block mt-0.5">
+                                +{totalCombinedHours.toLocaleString()} h
+                              </strong>
+                              <span className="text-[10px] text-zinc-400 font-sans">
+                                {lang === 'en'
+                                  ? `${totalCertHours}h certified study + ${totalPracticeHours}h real projects`
+                                  : `${totalCertHours}h de formación + ${totalPracticeHours}h en proyectos reales`}
+                              </span>
+                            </div>
+
+                            <div className="p-3 rounded bg-black/70 border border-[#a855f7]/40">
+                              <span className="text-[9.5px] text-zinc-400 uppercase block">
+                                {lang === 'en' ? 'LEARNING PACE' : 'RITMO DE APRENDIZAJE'}
+                              </span>
+                              <strong className="text-[#a855f7] text-lg font-bold block mt-0.5">
+                                ~38 h / {lang === 'en' ? 'month' : 'mes'}
+                              </strong>
+                              <span className="text-[10px] text-zinc-400 font-sans">
+                                {lang === 'en'
+                                  ? '31 verified certifications over 2 continuous years'
+                                  : '31 certificaciones verificables en 2 años continuos'}
+                              </span>
+                            </div>
+
+                            <div className="p-3 rounded bg-black/70 border border-emerald-500/40">
+                              <span className="text-[9.5px] text-zinc-400 uppercase block">
+                                {lang === 'en' ? 'PRACTICE-TO-THEORY INDEX' : 'ÍNDICE PRÁCTICA VS. TEORÍA'}
+                              </span>
+                              <strong className="text-emerald-400 text-lg font-bold block mt-0.5">
+                                {practiceRatio}x
+                              </strong>
+                              <span className="text-[10px] text-zinc-400 font-sans">
+                                {lang === 'en'
+                                  ? 'More hours building real software than studying'
+                                  : 'Más horas construyendo software real que solo estudiando'}
+                              </span>
+                            </div>
+                          </div>
+
+                          {/* Gráfica Visual + Tabla Estadística Compacta (7 filas) */}
+                          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+                            {/* Gráfica de Barras Horizontales */}
+                            <div className="p-3.5 rounded bg-black/60 border border-zinc-800/90 space-y-2.5">
+                              <span className="text-[10.5px] font-mono font-bold text-zinc-300 uppercase block">
+                                {lang === 'en' ? 'Hours by Knowledge Area' : 'Distribución visual por área'}
+                              </span>
+                              {knowledgeDomains.filter((d) => d.hours > 0).map((d) => (
+                                <div key={d.area} className="space-y-1">
+                                  <div className="flex items-center justify-between text-[11px] font-sans">
+                                    <span className="text-zinc-200 font-medium">{d.area}</span>
+                                    <span className="font-mono text-[10.5px] font-bold" style={{ color: d.color }}>
+                                      {d.hours}h ({d.pct}%)
+                                    </span>
+                                  </div>
+                                  <div className="w-full h-2.5 bg-zinc-900 rounded-full overflow-hidden border border-zinc-800">
+                                    <div
+                                      className="h-full rounded-full transition-all duration-500"
+                                      style={{
+                                        width: `${Math.min(100, (d.hours / 220) * 100)}%`,
+                                        backgroundColor: d.color,
+                                      }}
+                                    />
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+
+                            {/* Tabla Estadística Ejecutiva (7 áreas) */}
+                            <div className="overflow-x-auto rounded bg-black/60 border border-zinc-800/90">
+                              <table className="w-full text-left text-[11px]">
+                                <thead className="bg-zinc-950/90 border-b border-zinc-800 font-mono text-[9.5px] text-zinc-400 uppercase">
+                                  <tr>
+                                    <th className="py-2 px-2.5">{lang === 'en' ? 'Area' : 'Área'}</th>
+                                    <th className="py-2 px-2 text-center">{lang === 'en' ? 'Courses' : 'Cursos'}</th>
+                                    <th className="py-2 px-2 text-right">{lang === 'en' ? 'Hours' : 'Horas'}</th>
+                                    <th className="py-2 px-2.5">{lang === 'en' ? 'Institutions' : 'Entidades'}</th>
+                                  </tr>
+                                </thead>
+                                <tbody className="divide-y divide-zinc-800/60 font-sans">
+                                  {knowledgeDomains.map((d) => (
+                                    <tr key={d.area} className="hover:bg-white/[0.02]">
+                                      <td className="py-1.5 px-2.5 font-medium text-zinc-200 flex items-center gap-1.5">
+                                        <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: d.color }} />
+                                        <span>{d.area}</span>
+                                      </td>
+                                      <td className="py-1.5 px-2 text-center font-mono text-zinc-300">{d.courses}</td>
+                                      <td className="py-1.5 px-2 text-right font-mono font-bold" style={{ color: d.color }}>
+                                        {d.hoursLabel || `${d.hours}h`}
+                                      </td>
+                                      <td className="py-1.5 px-2.5 text-zinc-400 text-[10.5px]">{d.orgs}</td>
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })()}
 
                     {/* Botones de Dominio + Filtro Unificado (sin redundancia) */}
                     <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2 font-mono text-center">

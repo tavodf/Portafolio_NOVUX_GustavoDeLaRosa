@@ -51,6 +51,7 @@ export default function App() {
   const { lang } = useLanguage();
   const [currentView, setCurrentView] = useState<ViewMode>('HOME');
   const [selectedPostId, setSelectedPostId] = useState<string>(blogPosts[0]?.id || '4');
+  const [isCvOpen, setIsCvOpen] = useState<boolean>(false);
 
   const localizedPosts = getLocalizedBlogPosts(lang);
   const selectedPost: BlogPost | null =
@@ -110,6 +111,17 @@ export default function App() {
       }
 
       // 2. Rutas limpias canónicas
+      if (pathname === '/cv' || pathname === '/hoja-de-vida' || pathname === '/resume') {
+        if (pathname !== '/cv') {
+          navigatePath('/cv', true);
+        }
+        setCurrentView('HOME');
+        setIsCvOpen(true);
+        return;
+      }
+
+      setIsCvOpen(false);
+
       if (pathname === '/' || pathname === '/home') {
         setCurrentView('HOME');
         return;
@@ -160,6 +172,41 @@ export default function App() {
   // SEO Dinámico: title, description, canonical, OpenGraph y JSON-LD por vista
   useEffect(() => {
     const isEn = lang === 'en';
+
+    if (isCvOpen) {
+      updatePageSeo({
+        title: isEn
+          ? 'Resume / CV | Gustavo Alberto De La Rosa Flórez — Python, Data & Operations'
+          : 'Hoja de Vida | Gustavo Alberto De La Rosa Flórez — Python, Datos y Operaciones',
+        description: isEn
+          ? 'Verified resume of Gustavo Alberto De La Rosa Flórez: Operations leader (60+ staff), Python developer, Data Analytics (+131k records), +920h certified training (IBM, Google, Avianca, CCB).'
+          : 'Hoja de Vida verificada de Gustavo Alberto De La Rosa Flórez: liderazgo de equipos (60 personas), desarrollo Python, analítica de datos (+131,000 registros) y +920h de formación certificada.',
+        path: '/cv',
+        type: 'website',
+        image: '/assets/gustavo-congreso.jpg',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'ProfilePage',
+          url: 'https://www.novuxops.com/cv',
+          mainEntity: {
+            '@type': 'Person',
+            name: 'Gustavo Alberto De La Rosa Flórez',
+            jobTitle: isEn
+              ? 'Operations Leader, Data & Automation Specialist & Python Developer'
+              : 'Líder de Operaciones, Especialista en Datos y Automatización & Desarrollador Python',
+            url: 'https://www.novuxops.com/cv',
+            image: 'https://www.novuxops.com/assets/gustavo-congreso.jpg',
+            email: 'mailto:Gustavodlr53@gmail.com',
+            telephone: '+57-319-6300410',
+            sameAs: [
+              'https://www.linkedin.com/in/tavodelarosaf/',
+              'https://github.com/tavodf',
+            ],
+          },
+        },
+      });
+      return;
+    }
 
     if (currentView === 'HOME') {
       updatePageSeo({
@@ -257,7 +304,16 @@ export default function App() {
         },
       });
     }
-  }, [currentView, selectedPost, lang]);
+  }, [currentView, selectedPost, lang, isCvOpen]);
+
+  const handleCvOpenChange = (open: boolean) => {
+    setIsCvOpen(open);
+    if (open) {
+      navigatePath('/cv');
+    } else if (window.location.pathname === '/cv') {
+      navigatePath('/');
+    }
+  };
 
   const handleSelectService = (id: ServiceId) => {
     sfx.playWarp();
@@ -404,9 +460,12 @@ export default function App() {
         </Suspense>
       </div>
 
-      {/* Disparador 3D Flotante de Telemetría Profesional & Hoja de Vida */}
+      {/* Disparador 3D Flotante de Hoja de Vida sincronizado con /cv */}
       <Suspense fallback={null}>
-        <CurriculumTelemetryModal />
+        <CurriculumTelemetryModal
+          forceOpen={isCvOpen}
+          onOpenChange={handleCvOpenChange}
+        />
       </Suspense>
 
       {/* Botón de Conversión Omnipresente WhatsApp B2B */}
