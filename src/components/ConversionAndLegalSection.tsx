@@ -10,32 +10,36 @@ export function ConversionAndLegalSection() {
   const { lang } = useLanguage();
   const [companyName, setCompanyName] = useState('');
   const [email, setEmail] = useState('');
-  const [serviceChoice, setServiceChoice] = useState('PACK_A');
+  const [serviceChoice, setServiceChoice] = useState('NVX-CAT-01');
   const [habeasDataAccepted, setHabeasDataAccepted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [crmSynced, setCrmSynced] = useState(false);
 
   const packLabels: Record<string, { es: string; en: string }> = {
-    PACK_A: {
-      es: 'Monitoreo de Precios de la Competencia — NOVUX PCD ($450 USD / $1.8M COP)',
-      en: 'Competitor Price Monitoring — NOVUX PCD ($450 USD)',
+    'NVX-CAT-01': {
+      es: 'NVX-CAT-01 · Radar de Datos 72h — ARES ($750k COP / $290 USD)',
+      en: 'NVX-CAT-01 · 72h Data Radar — ARES ($290 USD / $750k COP)',
     },
-    PACK_A_PLUS: {
-      es: 'Recolección Automática de Datos Web — NOVUX ARES ($500 USD / Datos en 72h $220 USD)',
-      en: 'Automated Web Data Collection — NOVUX ARES ($500 USD / 72h Dataset $220 USD)',
+    'NVX-CAT-02': {
+      es: 'NVX-CAT-02 · Pipeline de Extracción a Medida — ARES ($2.2M COP / $950 USD)',
+      en: 'NVX-CAT-02 · Custom Extraction Pipeline — ARES ($950 USD / $2.2M COP)',
     },
-    PACK_B: {
-      es: 'Control en Tiempo Real de Equipos en Calle — NOVUX COT ($950 USD / $3.8M COP)',
-      en: 'Real-Time Field Team Control — NOVUX COT ($950 USD)',
+    'NVX-CAT-03': {
+      es: 'NVX-CAT-03 · Ordenamiento & Estructuración de Datos — ETL/BI ($2.4M COP / $1,200 USD)',
+      en: 'NVX-CAT-03 · Data Structuring & Cleaning — ETL/BI ($1,200 USD / $2.4M COP)',
     },
-    PACK_C: {
-      es: 'Inteligencia Territorial y Contratos SECOP II — NOVUX CPC ($1,875 USD / $7.5M COP)',
-      en: 'Territorial & Public Contracts Intelligence — NOVUX CPC ($1,875 USD)',
+    'NVX-CAT-04': {
+      es: 'NVX-CAT-04 · Inteligencia de Mercado & Precios — PCD ($2.2M COP / $1,100 USD)',
+      en: 'NVX-CAT-04 · Market & Pricing Intelligence — PCD ($1,100 USD / $2.2M COP)',
     },
-    CUSTOM: {
-      es: 'Software a Medida o Automatización para mi Empresa',
-      en: 'Custom Software or Automation for My Business',
+    'NVX-CAT-05': {
+      es: 'NVX-CAT-05 · Inteligencia Territorial & SECOP II — CPC ($1.5M Dossier / $7.5M Plataforma / $2,500 USD)',
+      en: 'NVX-CAT-05 · Territorial & SECOP II Intelligence — CPC ($2,500 USD)',
+    },
+    'NVX-CAT-06': {
+      es: 'NVX-CAT-06 · Control Operativo Territorial 3D — COT ($3.8M COP / $1,650 USD)',
+      en: 'NVX-CAT-06 · 3D Territorial Operations Control — COT ($1,650 USD / $3.8M COP)',
     },
   };
 
@@ -154,20 +158,23 @@ export function ConversionAndLegalSection() {
                 onChange={(e) => setServiceChoice(e.target.value)}
                 className="w-full bg-black/80 border border-zinc-800 focus:border-[#C5A059] text-zinc-100 rounded px-3 py-2.5 outline-none transition-colors"
               >
-                <option value="PACK_A">
-                  {packLabels.PACK_A[lang === 'en' ? 'en' : 'es']}
+                <option value="NVX-CAT-01">
+                  {packLabels['NVX-CAT-01'][lang === 'en' ? 'en' : 'es']}
                 </option>
-                <option value="PACK_A_PLUS">
-                  {packLabels.PACK_A_PLUS[lang === 'en' ? 'en' : 'es']}
+                <option value="NVX-CAT-02">
+                  {packLabels['NVX-CAT-02'][lang === 'en' ? 'en' : 'es']}
                 </option>
-                <option value="PACK_B">
-                  {packLabels.PACK_B[lang === 'en' ? 'en' : 'es']}
+                <option value="NVX-CAT-03">
+                  {packLabels['NVX-CAT-03'][lang === 'en' ? 'en' : 'es']}
                 </option>
-                <option value="PACK_C">
-                  {packLabels.PACK_C[lang === 'en' ? 'en' : 'es']}
+                <option value="NVX-CAT-04">
+                  {packLabels['NVX-CAT-04'][lang === 'en' ? 'en' : 'es']}
                 </option>
-                <option value="CUSTOM">
-                  {packLabels.CUSTOM[lang === 'en' ? 'en' : 'es']}
+                <option value="NVX-CAT-05">
+                  {packLabels['NVX-CAT-05'][lang === 'en' ? 'en' : 'es']}
+                </option>
+                <option value="NVX-CAT-06">
+                  {packLabels['NVX-CAT-06'][lang === 'en' ? 'en' : 'es']}
                 </option>
               </select>
             </div>

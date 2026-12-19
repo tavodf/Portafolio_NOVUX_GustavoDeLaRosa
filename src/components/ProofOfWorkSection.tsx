@@ -6,7 +6,7 @@ import {
   Terminal, Sparkles, LineChart
 } from 'lucide-react';
 import { sfx } from '../utils/soundEffects';
-import { getWhatsAppUrl } from '../data';
+import { getWhatsAppUrl, ARES_VIDEO_URL } from '../data';
 import { useLanguage } from '../context/LanguageContext';
 
 export function ProofOfWorkSection() {
@@ -190,7 +190,7 @@ export function ProofOfWorkSection() {
                       rel="noopener noreferrer"
                       className="px-4 py-2.5 bg-[#C5A059] hover:bg-[#FFE066] text-black font-mono font-bold text-xs rounded transition-all cursor-pointer flex items-center gap-2 shadow-[0_0_15px_rgba(197,160,89,0.3)]"
                     >
-                      <span>{lang === 'en' ? 'Quote Ares Dataset ($500 USD)' : 'Cotizar Dataset Ares ($500 USD)'}</span>
+                      <span>{lang === 'en' ? 'Quote 72h Ares Radar ($290 USD)' : 'Cotizar Radar Ares 72h ($750k COP)'}</span>
                       <ArrowUpRight size={14} />
                     </a>
                   </div>
@@ -199,7 +199,7 @@ export function ProofOfWorkSection() {
                 {/* Video Demo Embebido */}
                 <div className="relative rounded-lg overflow-hidden border border-zinc-800 bg-black aspect-video shadow-2xl flex items-center justify-center">
                   <video
-                    src="/AresGrid.mp4"
+                    src={ARES_VIDEO_URL}
                     controls
                     playsInline
                     className="w-full h-full object-cover"

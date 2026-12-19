@@ -1,7 +1,8 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
-import { ArrowLeft, Calendar, Clock, Tag, BookOpen, ChevronRight, Search, X, MessageCircle, Linkedin } from 'lucide-react';
+import { ArrowLeft, Calendar, Clock, Tag, BookOpen, ChevronRight, Search, X, MessageCircle, Linkedin, BookMarked, ExternalLink } from 'lucide-react';
 import { BlogPost } from '../types';
+import { getLocalizedGlossaryTerms } from '../glossaryData';
 import { useLanguage } from '../context/LanguageContext';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { sfx } from '../utils/soundEffects';
@@ -12,12 +13,76 @@ interface BlogListProps {
   onSelectPost: (post: BlogPost) => void;
   onBackToHome: () => void;
   initialTag?: string | null;
+  initialTab?: 'articulos' | 'glosario';
+  initialGlossaryTermId?: string | null;
+  onTabChange?: (tab: 'articulos' | 'glosario') => void;
 }
 
-export function BlogList({ posts, onSelectPost, onBackToHome, initialTag = null }: BlogListProps) {
+export function BlogList({
+  posts,
+  onSelectPost,
+  onBackToHome,
+  initialTag = null,
+  initialTab = 'articulos',
+  initialGlossaryTermId = null,
+  onTabChange
+}: BlogListProps) {
   const { lang } = useLanguage();
+  const isEn = lang === 'en';
+  const [activeTab, setActiveTab] = useState<'articulos' | 'glosario'>(initialTab);
   const [selectedTag, setSelectedTag] = useState<string | null>(initialTag);
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
+  const [glossaryQuery, setGlossaryQuery] = useState('');
+  const [highlightedTermId, setHighlightedTermId] = useState<string | null>(initialGlossaryTermId);
+
+  const glossaryTerms = getLocalizedGlossaryTerms(lang);
+  const glossaryCategories = Array.from(new Set(glossaryTerms.map((t) => t.category)));
+
+  const categoryLabelsEn: Record<string, string> = {
+    'Datos & Extracción': 'Data & Extraction',
+    'IA & Costos': 'AI & Costs',
+    'Bases de Datos & BI': 'Databases & BI',
+    'Seguridad & Gobierno': 'Security & Governance'
+  };
+
+  useEffect(() => {
+    setActiveTab(initialTab);
+  }, [initialTab]);
+
+  useEffect(() => {
+    if (initialGlossaryTermId) {
+      setActiveTab('glosario');
+      setHighlightedTermId(initialGlossaryTermId);
+      setGlossaryQuery('');
+      setSelectedCategory(null);
+      const timer = window.setTimeout(() => {
+        const el = document.getElementById(`glosario-${initialGlossaryTermId}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 150);
+      return () => window.clearTimeout(timer);
+    }
+  }, [initialGlossaryTermId]);
+
+  const handleSwitchTab = (tab: 'articulos' | 'glosario') => {
+    sfx.playSelect();
+    setActiveTab(tab);
+    if (onTabChange) onTabChange(tab);
+  };
+
+  const filteredGlossary = glossaryTerms.filter((item) => {
+    const matchesCat = selectedCategory ? item.category === selectedCategory : true;
+    const q = glossaryQuery.trim().toLowerCase();
+    const matchesQuery =
+      q === '' ||
+      item.term.toLowerCase().includes(q) ||
+      (item.acronym || '').toLowerCase().includes(q) ||
+      item.shortDefinition.toLowerCase().includes(q) ||
+      item.plainExample.toLowerCase().includes(q);
+    return matchesCat && matchesQuery;
+  });
 
   // Extraer todos los tags únicos
   const allTags = Array.from(
@@ -90,16 +155,52 @@ export function BlogList({ posts, onSelectPost, onBackToHome, initialTag = null 
           <span>{lang === 'en' ? 'TECHNICAL RADAR & PAPERS' : 'RADAR TÉCNICO & DISPATCHES'}</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">
-          {lang === 'en' ? 'Engineering Log & Technical Papers' : 'Bitácora & Artículos'}
+          {activeTab === 'glosario'
+            ? isEn ? 'Technical Glossary (Data & AI)' : 'Glosario Técnico (Datos e IA)'
+            : isEn ? 'Engineering Log & Technical Papers' : 'Bitácora & Artículos'}
         </h1>
         <p className="text-sm sm:text-base text-zinc-400 font-light">
-          {lang === 'en'
-            ? 'Essays on software engineering, data architecture, linear algebra, and systems deconstruction.'
-            : 'Reflexiones sobre ingeniería de software, arquitectura de datos, álgebra lineal y deconstrucción de sistemas.'}
+          {activeTab === 'glosario'
+            ? isEn
+              ? '12 core concepts explained in plain English—each linked directly to real NOVUX data tools and open demos.'
+              : '12 conceptos clave explicados en lenguaje claro, cada uno conectado a nuestras herramientas y apps abiertas.'
+            : isEn
+              ? 'Essays on data engineering, AI token economics, SQL relational modeling, and L7 web extraction.'
+              : 'Guías prácticas sobre ingeniería de datos, costos de IA, SQL, extracción L7 y gobierno operativo.'}
         </p>
+
+        {/* Selector de Pestañas: Artículos vs Glosario Técnico */}
+        <div className="mt-6 inline-flex items-center p-1 rounded-lg bg-[#0e0e14] border border-zinc-800 gap-1">
+          <button
+            type="button"
+            onClick={() => handleSwitchTab('articulos')}
+            className={`inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-mono font-bold uppercase tracking-wider transition-all cursor-pointer ${
+              activeTab === 'articulos'
+                ? 'bg-[#C5A059] text-black shadow-[0_0_15px_rgba(197,160,89,0.4)]'
+                : 'text-zinc-400 hover:text-white'
+            }`}
+          >
+            <BookOpen size={13} />
+            <span>{isEn ? `Articles (${posts.length})` : `Artículos (${posts.length})`}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => handleSwitchTab('glosario')}
+            className={`inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-mono font-bold uppercase tracking-wider transition-all cursor-pointer ${
+              activeTab === 'glosario'
+                ? 'bg-[#C5A059] text-black shadow-[0_0_15px_rgba(197,160,89,0.4)]'
+                : 'text-zinc-400 hover:text-white'
+            }`}
+          >
+            <BookMarked size={13} />
+            <span>{isEn ? `Glossary (${glossaryTerms.length})` : `Glosario Técnico (${glossaryTerms.length})`}</span>
+          </button>
+        </div>
       </div>
 
-      {/* Barra de Búsqueda y Filtros de Tags */}
+      {activeTab === 'articulos' ? (
+        <>
+          {/* Barra de Búsqueda y Filtros de Tags */}
       <div className="mb-10 space-y-4 bg-[#0e0e14]/90 border border-zinc-800 p-5 sm:p-6 rounded-xl backdrop-blur-md shadow-2xl">
         <form
           onSubmit={(e) => {
@@ -283,6 +384,167 @@ export function BlogList({ posts, onSelectPost, onBackToHome, initialTag = null 
           ))
         )}
       </div>
+        </>
+      ) : (
+        <div className="space-y-6">
+          {/* Búsqueda y filtros del Glosario Técnico */}
+          <div className="space-y-4 bg-[#0e0e14]/90 border border-zinc-800 p-5 sm:p-6 rounded-xl backdrop-blur-md shadow-2xl">
+            <div className="relative flex-1">
+              <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[#C5A059]" />
+              <input
+                type="text"
+                placeholder={
+                  isEn
+                    ? 'Search glossary term (e.g., L7, Token, ETL, SQL, WAF, HITL)...'
+                    : 'Buscar término en el glosario (ej: L7, Token, ETL, SQL, WAF, HITL)...'
+                }
+                value={glossaryQuery}
+                onChange={(e) => setGlossaryQuery(e.target.value)}
+                className="w-full bg-black/85 border border-zinc-800 focus:border-[#C5A059] text-zinc-100 text-xs sm:text-sm font-mono rounded-lg pl-10 pr-10 py-3 outline-none transition-all placeholder:text-zinc-500"
+              />
+              {glossaryQuery && (
+                <button
+                  type="button"
+                  onClick={() => setGlossaryQuery('')}
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-white p-1 cursor-pointer"
+                  aria-label={isEn ? 'Clear search' : 'Limpiar búsqueda'}
+                >
+                  <X size={15} />
+                </button>
+              )}
+            </div>
+
+            <div className="pt-3 border-t border-zinc-800/80 flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => {
+                  sfx.playClick();
+                  setSelectedCategory(null);
+                }}
+                className={`px-3 py-1 rounded text-xs font-mono transition-all cursor-pointer font-bold ${
+                  selectedCategory === null
+                    ? 'bg-[#C5A059] text-black'
+                    : 'bg-zinc-900/90 text-zinc-400 hover:text-white border border-zinc-800'
+                }`}
+              >
+                {isEn ? `All (${glossaryTerms.length})` : `Todos (${glossaryTerms.length})`}
+              </button>
+              {glossaryCategories.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => {
+                    sfx.playClick();
+                    setSelectedCategory(selectedCategory === cat ? null : cat);
+                  }}
+                  className={`px-2.5 py-1 rounded text-xs font-mono transition-all cursor-pointer ${
+                    selectedCategory === cat
+                      ? 'bg-[#C5A059] text-black font-bold'
+                      : 'bg-zinc-900/80 text-zinc-400 hover:text-[#FFE066] border border-zinc-800'
+                  }`}
+                >
+                  {isEn ? (categoryLabelsEn[cat] || cat) : cat}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Tarjetas del Glosario (cada término = definición clara + CTA comercial/app) */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {filteredGlossary.length === 0 ? (
+              <div className="md:col-span-2 text-center py-12 text-zinc-500 font-mono text-sm border border-zinc-900 rounded-lg">
+                {isEn ? 'No glossary terms match your filter.' : 'No se encontraron términos con ese filtro.'}
+              </div>
+            ) : (
+              filteredGlossary.map((item) => {
+                const isHighlighted = highlightedTermId === item.id;
+                const relatedPost = item.relatedArticleSlug
+                  ? posts.find((p) => p.slug === item.relatedArticleSlug)
+                  : undefined;
+                return (
+                  <article
+                    key={item.id}
+                    id={`glosario-${item.id}`}
+                    className={`rounded-lg p-5 flex flex-col justify-between gap-4 border transition-all ${
+                      isHighlighted
+                        ? 'bg-[#14121b] border-[#FFE066] shadow-[0_0_28px_rgba(255,224,102,0.28)]'
+                        : 'bg-[#0e0e13]/90 border-zinc-800 hover:border-[#C5A059]/60'
+                    }`}
+                  >
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-[10px] font-mono font-bold text-[#FFE066] bg-[#C5A059]/15 border border-[#C5A059]/40 px-2 py-0.5 rounded uppercase">
+                          {item.acronym || item.id.toUpperCase()}
+                        </span>
+                        <span className="text-[10px] font-mono text-zinc-400">
+                          {isEn ? (categoryLabelsEn[item.category] || item.category) : item.category}
+                        </span>
+                      </div>
+
+                      <h2 className="text-lg font-bold text-white leading-snug">
+                        {item.term}
+                      </h2>
+
+                      <p className="text-xs sm:text-sm text-zinc-200 leading-relaxed">
+                        {item.shortDefinition}
+                      </p>
+
+                      <div className="bg-black/60 border-l-2 border-[#C5A059]/70 px-3 py-2 rounded-r text-xs text-zinc-300 leading-relaxed">
+                        <span className="font-mono text-[10px] uppercase text-[#C5A059] block mb-0.5 font-bold">
+                          {isEn ? 'Plain-English Example' : 'Ejemplo en lenguaje claro'}
+                        </span>
+                        {item.plainExample}
+                      </div>
+
+                      <p className="text-xs text-emerald-300/90 leading-relaxed">
+                        <strong className="font-mono text-[10px] uppercase text-emerald-400 mr-1">
+                          {isEn ? 'Business Impact:' : 'Para tu negocio:'}
+                        </strong>
+                        {item.businessImpact}
+                      </p>
+
+                      {relatedPost && (
+                        <button
+                          type="button"
+                          onClick={() => handlePostClick(relatedPost)}
+                          className="text-left text-[11px] font-mono text-[#C5A059] hover:text-[#FFE066] hover:underline inline-flex items-center gap-1 cursor-pointer"
+                        >
+                          <BookOpen size={11} />
+                          <span>{isEn ? 'Read article:' : 'Profundizar:'} {item.relatedArticleLabel || relatedPost.title}</span>
+                        </button>
+                      )}
+                    </div>
+
+                    <div className="pt-3 border-t border-zinc-800/80 flex flex-wrap items-center gap-2">
+                      <a
+                        href={item.ctaUrl}
+                        target={item.isExternal ? '_blank' : undefined}
+                        rel={item.isExternal ? 'noopener noreferrer' : undefined}
+                        onClick={() => sfx.playSelect()}
+                        className="flex-1 min-w-[140px] inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-[#C5A059]/15 hover:bg-[#C5A059] border border-[#C5A059]/60 text-[#FFE066] hover:text-black font-mono text-[11px] font-bold uppercase tracking-wider transition-colors"
+                      >
+                        <span>{item.ctaLabel}</span>
+                        {item.isExternal && <ExternalLink size={11} />}
+                      </a>
+                      <a
+                        href={getWhatsAppUrl(item.whatsappPrompt)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => sfx.playSelect()}
+                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm border border-zinc-700 hover:border-emerald-400 text-zinc-200 hover:text-emerald-300 font-mono text-[11px] font-bold uppercase tracking-wider transition-colors"
+                        title={isEn ? 'Ask via WhatsApp' : 'Consultar por WhatsApp'}
+                      >
+                        <MessageCircle size={12} />
+                        <span>{item.ctaLineId}</span>
+                      </a>
+                    </div>
+                  </article>
+                );
+              })
+            )}
+          </div>
+        </div>
+      )}
 
       {/* Barra de Contacto Directo WhatsApp Oficial en Bitácora */}
       <div className="mt-12 pt-6 border-t border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-zinc-400">

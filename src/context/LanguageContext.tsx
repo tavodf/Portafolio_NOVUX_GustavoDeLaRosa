@@ -12,8 +12,8 @@ interface Translations {
 export const UI_TRANSLATIONS: Translations = {
   // Top Header
   topStatus: {
-    es: 'NOVUX · SOFTWARE, DATOS Y AUTOMATIZACIÓN B2B',
-    en: 'NOVUX · B2B SOFTWARE, DATA & AUTOMATION'
+    es: 'NOVUX · AGENCIA DIGITAL DE DATOS',
+    en: 'NOVUX · DIGITAL DATA AGENCY'
   },
   availableGlobal: {
     es: 'DISPONIBLE · BOGOTÁ D.C. & REMOTO GLOBAL',
@@ -34,12 +34,12 @@ export const UI_TRANSLATIONS: Translations = {
 
   // Hero Section
   heroTitleBadge: {
-    es: 'SOFTWARE A MEDIDA • AUTOMATIZACIÓN DE DATOS • RESULTADOS EN VIVO',
-    en: 'CUSTOM SOFTWARE • DATA AUTOMATION • LIVE RESULTS'
+    es: 'ANÁLISIS DE MERCADO • ESTRUCTURACIÓN DE DATOS • DESCARGA Y OBTENCIÓN',
+    en: 'MARKET ANALYSIS • DATA STRUCTURING • DATA ACQUISITION'
   },
   heroDescription: {
-    es: 'Ayudamos a empresas y entidades a eliminar trabajo manual, vigilar precios de su mercado y controlar sus operaciones en tiempo real con software hecho a la medida.',
-    en: 'We help companies and organizations eliminate manual work, track competitor pricing, and manage field operations in real time with custom software.'
+    es: 'Agencia Digital de Datos B2B: convertimos fuentes dispersas y mercados complejos en bases limpias, análisis accionables y aplicaciones abiertas listas para operar.',
+    en: 'B2B Digital Data Agency: we turn scattered sources and complex markets into clean databases, actionable intelligence, and open interactive apps ready to operate.'
   },
   heroBannerLeft: {
     es: 'SOLUCIONES FUNCIONANDO · CASOS REALES',
@@ -164,8 +164,8 @@ export const UI_TRANSLATIONS: Translations = {
     en: 'Gustavo De La Rosa · NOVUX. All rights reserved.'
   },
   footerLocation: {
-    es: 'Software a Medida & Datos • Bogotá D.C. & Remoto Global',
-    en: 'Custom Software & Data • Bogota & Remote Global'
+    es: 'Agencia Digital de Datos • Bogotá D.C. & Remoto Global',
+    en: 'Digital Data Agency • Bogota & Remote Global'
   },
 
   // Floating CV Button & Resume Modal

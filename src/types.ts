@@ -67,6 +67,68 @@ export interface Service {
   ctaText?: string;
   secondaryCtaText?: string;
   isLab?: boolean;
+  catalogLineId?: string;
+  pillar?: string;
+  pricingBadge?: string;
+  slaBadge?: string;
+}
+
+export interface DataPillar {
+  id: string;
+  title: string;
+  description: string;
+  linesCount: string;
+}
+
+export interface CatalogLineV2 {
+  lineId: string;
+  name: string;
+  pillar: string;
+  engineLabel: string;
+  summary: string;
+  priceCop: string;
+  priceUsd: string;
+  mrrLabel?: string;
+  slaLabel: string;
+  appUrl?: string;
+  ctaLabel: string;
+  isNew?: boolean;
+  linkedServiceId?: ServiceId;
+}
+
+export interface DigitalAreaSummary {
+  areaId: string;
+  name: string;
+  coordinator: string;
+  focus: string;
+  hitlRequired?: boolean;
+}
+
+export interface FounderSummary {
+  name: string;
+  role: string;
+  legalNote?: string;
+  bio: string;
+  image: string;
+  highlights: { label: string; value: string; detail?: string }[];
+  cvCtaLabel: string;
+}
+
+export interface GlossaryTerm {
+  id: string;
+  term: string;
+  acronym?: string;
+  category: 'Datos & Extracción' | 'IA & Costos' | 'Bases de Datos & BI' | 'Seguridad & Gobierno';
+  shortDefinition: string;
+  plainExample: string;
+  businessImpact: string;
+  relatedArticleSlug?: string;
+  relatedArticleLabel?: string;
+  ctaLineId: string;
+  ctaLabel: string;
+  ctaUrl: string;
+  isExternal?: boolean;
+  whatsappPrompt: string;
 }
 
 export interface BlogPost {

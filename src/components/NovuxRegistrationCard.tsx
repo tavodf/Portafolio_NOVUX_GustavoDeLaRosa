@@ -131,10 +131,26 @@ export function NovuxRegistrationCard() {
       email: cleanEmail,
       company: cleanCompany || (lang === 'en' ? 'Independent' : 'Independiente'),
       interest,
+      honeypot,
+      lang,
       origen: 'Bitácora L7 - novuxops.com',
     };
 
-    if (webhookUrl && webhookUrl.startsWith('http')) {
+    // Enrutamiento seguro vía /api/lead (usa GOOGLE_SHEETS_WEBHOOK_URL en entorno Vercel)
+    let apiCaptured = false;
+    try {
+      const apiRes = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      apiCaptured = apiRes.ok;
+    } catch {
+      apiCaptured = false;
+    }
+
+    // Fallback opcional únicamente si el operador configuró una URL local personalizada
+    if (!apiCaptured && webhookUrl && webhookUrl.startsWith('https://')) {
       try {
         await fetch(webhookUrl, {
           method: 'POST',

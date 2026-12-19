@@ -14,7 +14,9 @@ export const blogPosts: BlogPost[] = [
       name: 'Gustavo Alberto de la Rosa Flórez',
       role: 'Lead Architect • NOVUX D&D (Developer & Data)'
     },
-    content: `### 1. Desglose de Primeros Principios: La Física del Token
+    content: `> **En lenguaje claro:** Antes de pagar una factura mensual de inteligencia artificial, conviene entender qué es un [Token](/glosario#token) (la unidad por la que cobran los [LLMs](/glosario#llm)), por qué las [APIs](/glosario#api) cobran distinto en español que en inglés y cómo la limpieza previa de datos con supervisión [HITL](/glosario#hitl) protege tu presupuesto.
+
+### 1. Desglose de Primeros Principios: La Física del Token
 
 En computación cognitiva, una red neuronal profunda jamás procesa palabras, frases o conceptos humanos. A nivel de silicio, una GPU es una máquina de cálculo masivo que ejecuta multiplicaciones matriciales de números de punto flotante (\`float16\`, \`bfloat16\`, \`float32\`).
 
@@ -150,6 +152,12 @@ class TokenCostAuditor:
 * **Estrategia ante la Asimetría Lingüística:** El diseño de soluciones locales en español exige auditoría continua de los tokenizadores para evitar pagar sobrecostos invisibles derivados de modelos con sesgos de entrenamiento anglosajón.
 * **Eficiencia en Capa de Aplicación:** Reducir un 30% los tokens enviados mediante limpieza previa del dato equivale directamente a un 30% de reducción en costos de API y una reducción cuadrática en la latencia de respuesta del sistema.
 
+---
+
+### 7. Siguiente Paso Práctico
+
+¿Tu equipo paga sobrecostos de [API](/glosario#api) o alimenta modelos [LLM](/glosario#llm) con textos sin limpiar? Revisa los conceptos en el [Glosario Técnico](/glosario#token), prueba el monitoreo de precios en vivo en [NOVUX PCD](https://pricing.novuxops.com/) (\`NVX-CAT-04\`) o consulta la línea de [Ordenamiento & Estructuración de Datos](/#catalogo-datos) (\`NVX-CAT-03\`).
+
 #Tokenization #BPE #LLMEconomics #EnterpriseAI #LatentSpace #Python #MachineLearning #NLP #ArtificialIntelligence #CostOptimization #NovuxOps #EngineeringPaper
 `
   },
@@ -167,10 +175,12 @@ class TokenCostAuditor:
       name: 'Gustavo Alberto de la Rosa Flórez',
       role: 'Lead Architect • NOVUX D&D (Developer & Data)'
     },
-    content: `**Entorno Operativo:** NOVUX D&D (Developer & Data)  
+    content: `**Entorno Operativo:** NOVUX — Agencia Digital de Datos  
 **ID Documento:** NOVUX-ENG-001  
 **Autor:** Gustavo Alberto de la Rosa Flórez  
 **Clasificación:** Paper Técnico / Bitácora de Ingeniería  
+
+> **En lenguaje claro:** Este documento explica qué ocurre cuando extraemos información pública en [Capa 7 (L7)](/glosario#l7), qué es el [Web Scraping](/glosario#web-scraping) profesional, cómo respetar los límites de un [WAF](/glosario#waf) y cómo un pipeline [ETL](/glosario#etl) convierte páginas web en una entrega [DaaS](/glosario#daas) lista para usar en Excel o SQL.
 
 ---
 
@@ -394,6 +404,12 @@ Para complementar este desglose de primeros principios sobre la epistemología d
 
 *Agradecimiento y crédito especial a **El Pingüino de Mario** por el análisis técnico y divulgación audiovisual de ingeniería.*
 
+---
+
+### 7. Siguiente Paso Práctico
+
+¿Necesitas un catálogo de precios o una base B2B verificada sin construir infraestructura propia? Explora la app abierta de [NOVUX ARES](https://ares.novuxops.com/) (\`NVX-CAT-01\` Radar de Datos 72h / \`NVX-CAT-02\` Pipeline a Medida) o repasa los términos clave en el [Glosario Técnico](/glosario#l7).
+
 #WebScraping #DataEngineering #OSIModel #Layer7 #MinHash #LSH #MachineLearning #LLMTraining #Python #libxml2 #Pydantic #NovuxOps #EngineeringPaper
 `
   },
@@ -408,9 +424,11 @@ Para complementar este desglose de primeros principios sobre la epistemología d
     image: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=1200&auto=format&fit=crop',
     author: {
       name: 'Gustavo De La Rosa',
-      role: 'Software Factory & Data Analytics • Bogotá, Colombia'
+      role: 'Agencia Digital de Datos • Bogotá, Colombia'
     },
-    content: `A menudo se enseña SQL como si fuera simplemente memorizar comandos (\`SELECT\`, \`FROM\`, \`WHERE\`). Sin embargo, para dominar el análisis de datos hay que entender que SQL es un **lenguaje declarativo** fundamentado en la teoría de conjuntos y el álgebra relacional.
+    content: `> **En lenguaje claro:** Si tu empresa todavía consolida reportes en decenas de hojas de Excel, entender [SQL](/glosario#sql), el [Álgebra Relacional](/glosario#algebra-relacional) y el flujo [ETL](/glosario#etl) te muestra cómo pasar a tableros de [Business Intelligence (BI)](/glosario#bi) confiables que responden en milisegundos.
+
+A menudo se enseña SQL como si fuera simplemente memorizar comandos (\`SELECT\`, \`FROM\`, \`WHERE\`). Sin embargo, para dominar el análisis de datos hay que entender que SQL es un **lenguaje declarativo** fundamentado en la teoría de conjuntos y el álgebra relacional.
 
 Hoy formalizamos el modelo mental detrás de las consultas SQL, conectando la intuición cotidiana con la base matemática y técnica rigurosa.
 
@@ -461,6 +479,12 @@ Gracias a esto, el resultado de una consulta no es un punto muerto: queda listo 
 | \`ORDER BY\` | Ordena las tuplas finales de forma ascendente o descendente. | **La clasificación:** Ordena las tuplas de mayor a menor o por orden alfabético estricto. | \`ORDER BY fecha DESC\` |
 | \`LIMIT\` | Restringe el número total de filas devueltas al cliente. | **La muestra:** Toma únicamente las primeras $N$ filas de la consulta. | \`LIMIT 10\` |
 
+---
+
+### 4. Siguiente Paso Práctico
+
+Cuando un negocio crece, los Excel sueltos dejan de cuadrar. Con nuestra línea \`NVX-CAT-03\` (**Ordenamiento & Estructuración de Datos**) modelamos tus tablas en SQL/PostgreSQL y desplegamos un tablero ejecutivo [BI](/glosario#bi) como [Santa Fe BI](/servicios/CASE-SANTAFE-BI) (+131,000 registros auditados). Explora también cada concepto en el [Glosario Técnico](/glosario#sql).
+
 #SQL #DataAnalytics #DataEngineering #RelationalAlgebra #Database #Novux #DataScience #LearningInPublic
 `
   },
@@ -475,9 +499,11 @@ Gracias a esto, el resultado de una consulta no es un punto muerto: queda listo 
     image: 'https://lh3.googleusercontent.com/d/1M4t3zE5LWhMIzptZDXzS-FU4ea3vKLzS=w1200',
     author: {
       name: 'Gustavo De La Rosa',
-      role: 'Software Factory & Data Analytics • Bogotá, Colombia'
+      role: 'Agencia Digital de Datos • Bogotá, Colombia'
     },
-    content: `Python se cruzó en mi camino allá por 2023. Me impactó como un lenguaje que venía a cambiar paradigmas —y así fue: transformó la industria hasta convertirse en el pilar fundamental de la inteligencia artificial moderna.
+    content: `> **En lenguaje claro:** Esta nota narra el método mental detrás de nuestra ingeniería: descomponer problemas complejos como matrices y flujos ordenados, la misma base con la que construimos pipelines [ETL](/glosario#etl), consultas [SQL](/glosario#sql), sistemas con [LLMs](/glosario#llm) y tableros [BI](/glosario#bi).
+
+Python se cruzó en mi camino allá por 2023. Me impactó como un lenguaje que venía a cambiar paradigmas —y así fue: transformó la industria hasta convertirse en el pilar fundamental de la inteligencia artificial moderna.
 
 Tenía bases de programación por mis estudios de ingeniería; una etapa que dejó una puerta permanentemente abierta en mi método analítico. Después de todo, no hay nada que disfrute más que pasar horas frente al teclado. El teclado se siente como un piano: cada pulsación genera una cadencia estructurada, un compás rítmico de ingeniería. Me recuerda a mi madre frente a su máquina de escribir redactando ensayos universitarios; me recuerda a mi padre con sus giros creativos y palabras meticulosamente buscadas, a las que hoy admiro con método.
 
@@ -530,6 +556,12 @@ def proyeccion_espacio_semantico():
 Esto_es_vida = f"{proyeccion_espacio_semantico()}"
 print(Esto_es_vida)
 \`\`\`
+
+---
+
+### Siguiente Paso Práctico
+
+¿Quieres ver esa lógica aplicada a problemas reales de datos? Explora las 6 líneas abiertas en el [Catálogo Comercial NOVUX](/#catalogo-datos) o consulta los fundamentos en el [Glosario Técnico](/glosario#etl).
 `
   }
 ];
@@ -548,7 +580,9 @@ export const blogPostsEn: BlogPost[] = [
       name: 'Gustavo Alberto de la Rosa Flórez',
       role: 'Lead Architect • NOVUX D&D (Developer & Data)'
     },
-    content: `### 1. First-Principles Breakdown: The Physics of the Token
+    content: `> **In plain English:** Before paying a monthly AI bill, understand what a [Token](/glosario#token) is (the billing unit of [LLMs](/glosario#llm)), why [APIs](/glosario#api) charge differently in Spanish vs. English, and how cleaning data upstream with [HITL](/glosario#hitl) review protects your margin.
+
+### 1. First-Principles Breakdown: The Physics of the Token
 
 In cognitive computing, a deep neural network never processes human words, phrases, or abstract concepts directly. At the silicon level, a GPU is a massive arithmetic engine executing matrix multiplications over floating-point numbers (\`float16\`, \`bfloat16\`, \`float32\`).
 
@@ -684,6 +718,12 @@ class TokenCostAuditor:
 * **Strategy Against Linguistic Asymmetry:** Designing localized solutions in Spanish requires continuous tokenizer auditing to avoid paying invisible surcharges caused by English-biased training corpora.
 * **Application-Layer Efficiency:** Reducing outbound tokens by 30% through pre-inference data sanitization translates directly to a 30% reduction in API billing and a quadratic reduction in system response latency.
 
+---
+
+### 7. Practical Next Step
+
+Paying too much on [API](/glosario#api) calls or feeding noisy HTML into [LLMs](/glosario#llm)? Review the core definitions in our [Technical Glossary](/glosario#token), explore live competitive pricing in [NOVUX PCD](https://pricing.novuxops.com/) (\`NVX-CAT-04\`), or check [Data Structuring & ETL](/#catalogo-datos) (\`NVX-CAT-03\`).
+
 #Tokenization #BPE #LLMEconomics #EnterpriseAI #LatentSpace #Python #MachineLearning #NLP #ArtificialIntelligence #CostOptimization #NovuxOps #EngineeringPaper
 `
   },
@@ -701,10 +741,12 @@ class TokenCostAuditor:
       name: 'Gustavo Alberto de la Rosa Flórez',
       role: 'Lead Architect • NOVUX D&D (Developer & Data)'
     },
-    content: `**Operating Environment:** NOVUX D&D (Developer & Data)  
+    content: `**Operating Environment:** NOVUX — Digital Data Agency  
 **Document ID:** NOVUX-ENG-001  
 **Author:** Gustavo Alberto de la Rosa Flórez  
 **Classification:** Technical Paper / Engineering Log  
+
+> **In plain English:** This guide breaks down how public data extraction works on [Layer 7 (L7)](/glosario#l7), what professional [Web Scraping](/glosario#web-scraping) looks like, how responsible systems respect [WAF](/glosario#waf) boundaries, and how an [ETL](/glosario#etl) pipeline turns raw pages into a ready-to-use [DaaS](/glosario#daas) dataset.
 
 ---
 
@@ -928,6 +970,12 @@ To complement this first-principles breakdown on data epistemology, Layer 7 extr
 
 *Special credit and acknowledgment to **El Pingüino de Mario** for the technical analysis and engineering outreach.*
 
+---
+
+### 7. Practical Next Step
+
+Need verified pricing catalogs or a clean B2B dataset without maintaining scrapers yourself? Explore [NOVUX ARES](https://ares.novuxops.com/) (\`NVX-CAT-01\` 72h Data Radar / \`NVX-CAT-02\` Custom Pipeline) or browse the [Technical Glossary](/glosario#l7).
+
 #WebScraping #DataEngineering #OSIModel #Layer7 #MinHash #LSH #MachineLearning #LLMTraining #Python #libxml2 #Pydantic #NovuxOps #EngineeringPaper
 `
   },
@@ -942,9 +990,11 @@ To complement this first-principles breakdown on data epistemology, Layer 7 extr
     image: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=1200&auto=format&fit=crop',
     author: {
       name: 'Gustavo De La Rosa',
-      role: 'Software Factory & Data Analytics • Bogotá, Colombia'
+      role: 'Digital Data Agency • Bogotá, Colombia'
     },
-    content: `SQL is frequently taught as if it were merely a matter of memorizing commands (\`SELECT\`, \`FROM\`, \`WHERE\`). However, mastering data analytics requires understanding that SQL is a **declarative language** grounded in set theory and relational algebra.
+    content: `> **In plain English:** If your team still reconciles reports across dozens of Excel files, understanding [SQL](/glosario#sql), [Relational Algebra](/glosario#algebra-relacional), and [ETL](/glosario#etl) shows how to move into reliable [Business Intelligence (BI)](/glosario#bi) dashboards that answer in milliseconds.
+
+SQL is frequently taught as if it were merely a matter of memorizing commands (\`SELECT\`, \`FROM\`, \`WHERE\`). However, mastering data analytics requires understanding that SQL is a **declarative language** grounded in set theory and relational algebra.
 
 Today we formalize the mental model behind SQL queries, bridging everyday physical intuition with rigorous mathematical and technical foundations.
 
@@ -995,6 +1045,12 @@ Because of this property, a query result is never a dead end: it remains ready i
 | \`ORDER BY\` | Sorts final tuples in ascending or descending order. | **The Classifier:** Orders tuples from highest to lowest or in strict alphabetical sequence. | \`ORDER BY fecha DESC\` |
 | \`LIMIT\` | Restricts the total number of rows returned to the client. | **The Sample:** Extracts only the first $N$ rows of the query output. | \`LIMIT 10\` |
 
+---
+
+### 4. Practical Next Step
+
+As operations scale, scattered spreadsheets stop reconciling. With \`NVX-CAT-03\` (**Data Structuring & Cleaning**), we model clean SQL/PostgreSQL databases and deliver executive [BI](/glosario#bi) dashboards like [Santa Fe BI](/servicios/CASE-SANTAFE-BI) (+131,000 audited records). Browse every term in the [Technical Glossary](/glosario#sql).
+
 #SQL #DataAnalytics #DataEngineering #RelationalAlgebra #Database #Novux #DataScience #LearningInPublic
 `
   },
@@ -1009,9 +1065,11 @@ Because of this property, a query result is never a dead end: it remains ready i
     image: 'https://lh3.googleusercontent.com/d/1M4t3zE5LWhMIzptZDXzS-FU4ea3vKLzS=w1200',
     author: {
       name: 'Gustavo De La Rosa',
-      role: 'Software Factory & Data Analytics • Bogotá, Colombia'
+      role: 'Digital Data Agency • Bogotá, Colombia'
     },
-    content: `Python crossed my path back in 2023. It struck me immediately as a paradigm-shifting language—and indeed it transformed the industry to become the foundational pillar of modern artificial intelligence and data engineering.
+    content: `> **In plain English:** This essay captures the mental model behind our engineering work: decomposing messy real-world problems into matrices and structured pipelines—the same discipline powering our [ETL](/glosario#etl), [SQL](/glosario#sql), [LLM](/glosario#llm), and [BI](/glosario#bi) systems.
+
+Python crossed my path back in 2023. It struck me immediately as a paradigm-shifting language—and indeed it transformed the industry to become the foundational pillar of modern artificial intelligence and data engineering.
 
 I already had programming foundations from my engineering studies, a stage that left a permanent analytical framework in my mind. Above all, there is nothing I enjoy more than spending hours at the keyboard. The keyboard feels like a piano: every keystroke produces a structured cadence, an engineering rhythm. It reminds me of my mother at her typewriter drafting university essays, and of my father with his creative turns of phrase and meticulously chosen words, which I admire today with methodological rigor.
 
@@ -1064,6 +1122,12 @@ def proyeccion_espacio_semantico():
 Esto_es_vida = f"{proyeccion_espacio_semantico()}"
 print(Esto_es_vida)
 \`\`\`
+
+---
+
+### Practical Next Step
+
+Want to see this logic applied to real commercial data? Explore all 6 open lines in the [NOVUX Commercial Catalog](/#catalogo-datos) or browse definitions in the [Technical Glossary](/glosario#etl).
 `
   }
 ];

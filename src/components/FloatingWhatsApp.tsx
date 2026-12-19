@@ -15,39 +15,39 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
 
   const quickOptions = [
     {
-      title: 'Monitoreo de Precios (NOVUX PCD)',
-      desc: lang === 'en' ? 'Track competitor prices automatically ($450 USD)' : 'Vigila precios de tu competencia a diario ($1.8M COP)',
+      title: lang === 'en' ? '72h Data Radar (ARES)' : 'Radar de Datos 72h (NOVUX ARES)',
+      desc: lang === 'en' ? 'Fast B2B dataset or extract ($290 USD / $750k COP)' : 'Base B2B o extracción puntual ($750k COP / $290 USD)',
       message: lang === 'en'
-        ? 'Hello NOVUX, I want to know how NOVUX PCD can monitor my competitors’ prices automatically.'
-        : 'Hola NOVUX, quiero saber cómo NOVUX PCD puede monitorear los precios de mi competencia automáticamente.'
+        ? 'Hello NOVUX, I want to quote NVX-CAT-01 (72h Data Radar with NOVUX ARES).'
+        : 'Hola NOVUX, quiero cotizar NVX-CAT-01 (Radar de Datos 72h con NOVUX ARES).'
     },
     {
-      title: 'Datos Web Automáticos (NOVUX ARES)',
-      desc: lang === 'en' ? 'Extract catalogs & web data ready in Excel' : 'Extrae catálogos, precios y bases de datos de internet',
+      title: lang === 'en' ? 'Data Structuring & ETL (BI)' : 'Ordenamiento & Estructuración de Datos',
+      desc: lang === 'en' ? 'Clean Excel chaos into SQL & BI ($1,200 USD)' : 'Limpia Excel, modela SQL y tableros BI ($2.4M COP)',
       message: lang === 'en'
-        ? 'Hello NOVUX, I need automated web data collection or a custom dataset with NOVUX ARES.'
-        : 'Hola NOVUX, necesito recolectar datos web automáticamente o una base de datos a la medida con NOVUX ARES.'
+        ? 'Hello NOVUX, I need NVX-CAT-03 (Data Structuring & ETL/BI) for my company.'
+        : 'Hola NOVUX, necesito NVX-CAT-03 (Ordenamiento y Estructuración de Datos ETL/BI).'
     },
     {
-      title: 'Control de Equipos en Calle (NOVUX COT)',
-      desc: lang === 'en' ? 'Real-time map & verified field photo evidence' : 'Mapa en vivo y evidencia fotográfica de tu personal',
+      title: lang === 'en' ? 'Pricing Intelligence (PCD)' : 'Inteligencia de Precios (NOVUX PCD)',
+      desc: lang === 'en' ? 'Track competitor prices automatically ($1,100 USD)' : 'Monitorea competidores por unidad ($2.2M COP)',
       message: lang === 'en'
-        ? 'Hello NOVUX, I would like a demo of NOVUX COT to control my field operations in real time.'
-        : 'Hola NOVUX, me gustaría ver una demo de NOVUX COT para controlar mis equipos en campo en tiempo real.'
+        ? 'Hello NOVUX, I want to quote NVX-CAT-04 (NOVUX PCD Market & Pricing Intelligence).'
+        : 'Hola NOVUX, quiero cotizar NVX-CAT-04 (Inteligencia de Mercado y Precios NOVUX PCD).'
     },
     {
-      title: 'Contratos SECOP II y Territorio (NOVUX CPC)',
-      desc: lang === 'en' ? 'Public procurement & territorial analytics' : 'Analiza contratación pública y territorio en minutos',
+      title: lang === 'en' ? 'SECOP II & Territory (CPC)' : 'Contratos SECOP II y Territorio (CPC)',
+      desc: lang === 'en' ? 'Public procurement & territorial data ($2,500 USD)' : 'Dossier $1.5M COP / Plataforma $7.5M COP',
       message: lang === 'en'
-        ? 'Hello NOVUX, I am interested in NOVUX CPC for territorial intelligence and public contract analysis.'
-        : 'Hola NOVUX, me interesa NOVUX CPC para inteligencia territorial y análisis de contratación pública.'
+        ? 'Hello NOVUX, I am interested in NVX-CAT-05 (NOVUX CPC territorial & SECOP II intelligence).'
+        : 'Hola NOVUX, me interesa NVX-CAT-05 (NOVUX CPC inteligencia territorial y SECOP II).'
     },
     {
-      title: lang === 'en' ? 'Custom Software for My Business' : 'Software a Medida para mi Empresa',
-      desc: lang === 'en' ? 'Automate manual tasks & Excel workflows' : 'Automatiza tareas manuales y procesos en Excel',
+      title: lang === 'en' ? '3D Field Operations (COT)' : 'Control Operativo 3D (NOVUX COT)',
+      desc: lang === 'en' ? 'Real-time crew map & SHA-256 evidence ($1,650 USD)' : 'Mapa 3D en vivo y evidencia SHA-256 ($3.8M COP)',
       message: lang === 'en'
-        ? 'Hello NOVUX, I have a project in mind and would like to talk about custom software for my company.'
-        : 'Hola NOVUX, tengo un proyecto en mente y me gustaría hablar sobre software a la medida para mi empresa.'
+        ? 'Hello NOVUX, I would like to quote NVX-CAT-06 (NOVUX COT 3D operations control).'
+        : 'Hola NOVUX, quiero cotizar NVX-CAT-06 (Control Operativo Territorial 3D NOVUX COT).'
     }
   ];
 

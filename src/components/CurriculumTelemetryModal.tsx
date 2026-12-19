@@ -148,7 +148,7 @@ const PROJECTS_TELEMETRY_EN: ProjectTelemetryData[] = [
     id: 'COT',
     tag: 'COT',
     shortName: 'Novux COT',
-    fullName: 'Tactical Digital Twin C2 // WebGL 2.0 (demo-c2.novuxops.com)',
+    fullName: 'Tactical Digital Twin C2 // WebGL 2.0 (cot.novuxops.com)',
     primaryColor: '#00F0FF',
     secondaryColor: '#38BDF8',
     conceptHours: 68,

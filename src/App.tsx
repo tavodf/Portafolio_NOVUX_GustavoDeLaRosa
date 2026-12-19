@@ -51,6 +51,8 @@ export default function App() {
   const { lang } = useLanguage();
   const [currentView, setCurrentView] = useState<ViewMode>('HOME');
   const [selectedPostId, setSelectedPostId] = useState<string>(blogPosts[0]?.id || '4');
+  const [blogTab, setBlogTab] = useState<'articulos' | 'glosario'>('articulos');
+  const [glossaryTermId, setGlossaryTermId] = useState<string | null>(null);
   const [isCvOpen, setIsCvOpen] = useState<boolean>(false);
 
   const localizedPosts = getLocalizedBlogPosts(lang);
@@ -132,7 +134,17 @@ export default function App() {
         return;
       }
 
+      if (pathname === '/glosario') {
+        const termSlug = hash && hash !== '#' ? hash.replace(/^#/, '') : null;
+        setBlogTab('glosario');
+        setGlossaryTermId(termSlug);
+        setCurrentView('BLOG');
+        return;
+      }
+
       if (pathname === '/blog') {
+        setBlogTab('articulos');
+        setGlossaryTermId(null);
         setCurrentView('BLOG');
         return;
       }
@@ -211,11 +223,11 @@ export default function App() {
     if (currentView === 'HOME') {
       updatePageSeo({
         title: isEn
-          ? 'NOVUX | Software Factory, Data Analytics, L7 Scraping & Cloud Ops'
-          : 'NOVUX | Software Factory, Data Analytics, Scraping L7 & Cloud Ops',
+          ? 'NOVUX | Digital Data Agency — Market Analysis, Data Structuring & Acquisition'
+          : 'NOVUX | Agencia Digital de Datos — Análisis de Mercado, Estructuración y Obtención de Datos',
         description: isEn
-          ? 'NOVUX: Custom B2B software architecture, competitive pricing intelligence, L7 web data harvesting, and cloud operations with Compliance-by-Design.'
-          : 'NOVUX: Arquitectura de software a medida, analítica predictiva, scraping L7, automatización documental y operaciones cloud con enfoque Compliance-by-Design.',
+          ? 'NOVUX Digital Data Agency: market intelligence, data structuring (SQL/ETL/BI), L7 web data harvesting, and open interactive B2B data apps.'
+          : 'NOVUX es una Agencia Digital de Datos: análisis de mercado, estructuración de datos (SQL/ETL/BI), descarga y obtención de datos L7 y apps abiertas B2B.',
         path: '/',
         type: 'website',
       });
@@ -223,14 +235,19 @@ export default function App() {
     }
 
     if (currentView === 'BLOG') {
+      const isGlossary = blogTab === 'glosario';
       updatePageSeo({
-        title: isEn
-          ? 'Technical Engineering Log | NOVUX'
-          : 'Bitácora de Ingeniería y Arquitectura | NOVUX',
-        description: isEn
-          ? 'Deep-dive technical articles on AI token economics, L7 web scraping topologies, relational algebra, and B2B data engineering.'
-          : 'Artículos técnicos profundos sobre economía de tokens IA, topología de web scraping L7, álgebra relacional e ingeniería de datos B2B.',
-        path: '/blog',
+        title: isGlossary
+          ? isEn ? 'Technical Glossary (Data & AI) | NOVUX' : 'Glosario Técnico de Datos e IA | NOVUX'
+          : isEn ? 'Technical Engineering Log | NOVUX' : 'Bitácora de Ingeniería y Arquitectura | NOVUX',
+        description: isGlossary
+          ? isEn
+            ? '12 essential data and AI concepts explained in plain English (L7, Web Scraping, Token, LLM, ETL, SQL, DaaS, API, WAF, HITL, BI).'
+            : '12 conceptos esenciales de datos e IA explicados en lenguaje claro (L7, Web Scraping, Token, LLM, ETL, SQL, DaaS, API, WAF, HITL, BI).'
+          : isEn
+            ? 'Deep-dive technical articles on AI token economics, L7 web scraping topologies, relational algebra, and B2B data engineering.'
+            : 'Artículos técnicos profundos sobre economía de tokens IA, topología de web scraping L7, álgebra relacional e ingeniería de datos B2B.',
+        path: isGlossary ? '/glosario' : '/blog',
         type: 'website',
       });
       return;
@@ -304,7 +321,7 @@ export default function App() {
         },
       });
     }
-  }, [currentView, selectedPost, lang, isCvOpen]);
+  }, [currentView, selectedPost, lang, isCvOpen, blogTab]);
 
   const handleCvOpenChange = (open: boolean) => {
     setIsCvOpen(open);
@@ -324,9 +341,22 @@ export default function App() {
 
   const handleOpenBlog = () => {
     sfx.playWarp();
+    setBlogTab('articulos');
+    setGlossaryTermId(null);
     navigatePath('/blog');
     setCurrentView('BLOG');
     window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+
+  const handleOpenGlossary = (termId?: string) => {
+    sfx.playWarp();
+    setBlogTab('glosario');
+    setGlossaryTermId(termId || null);
+    navigatePath(termId ? `/glosario#${encodeURIComponent(termId)}` : '/glosario');
+    setCurrentView('BLOG');
+    if (!termId) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
   };
 
   const handleOpenNoticias = () => {
@@ -383,9 +413,11 @@ export default function App() {
                 <Home
                   onSelectService={handleSelectService}
                   onOpenBlog={handleOpenBlog}
+                  onOpenGlossary={() => handleOpenGlossary()}
                   onOpenNoticias={handleOpenNoticias}
                   onSelectBlogPost={handleSelectPost}
                   onSelectNewsItem={handleSelectNewsItem}
+                  onOpenCv={() => handleCvOpenChange(true)}
                 />
               </motion.div>
             )}
@@ -414,6 +446,17 @@ export default function App() {
                   posts={localizedPosts}
                   onSelectPost={handleSelectPost}
                   onBackToHome={handleBackToHome}
+                  initialTab={blogTab}
+                  initialGlossaryTermId={glossaryTermId}
+                  onTabChange={(tab) => {
+                    setBlogTab(tab);
+                    if (tab === 'glosario') {
+                      navigatePath('/glosario');
+                    } else {
+                      setGlossaryTermId(null);
+                      navigatePath('/blog');
+                    }
+                  }}
                 />
               </motion.div>
             )}
@@ -432,6 +475,7 @@ export default function App() {
                   onSelectTag={() => {
                     handleOpenBlog();
                   }}
+                  onOpenGlossary={handleOpenGlossary}
                 />
               </motion.div>
             )}

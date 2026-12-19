@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { BlogPost } from '../types';
 import { getLocalizedBlogPosts } from '../blogData';
+import { getLocalizedGlossaryTerms, GLOSSARY_TERMS_BY_ARTICLE_SLUG } from '../glossaryData';
 import { useLanguage } from '../context/LanguageContext';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { sfx } from '../utils/soundEffects';
@@ -26,9 +27,10 @@ interface BlogPostViewProps {
   post: BlogPost;
   onBack: () => void;
   onSelectTag?: (tag: string) => void;
+  onOpenGlossary?: (termId?: string) => void;
 }
 
-export function BlogPostView({ post: initialPost, onBack, onSelectTag }: BlogPostViewProps) {
+export function BlogPostView({ post: initialPost, onBack, onSelectTag, onOpenGlossary }: BlogPostViewProps) {
   const { lang } = useLanguage();
   const isEn = lang === 'en';
   const post = getLocalizedBlogPosts(lang).find((p) => p.id === initialPost.id) || initialPost;
@@ -788,6 +790,39 @@ LIMIT 5;`;
                     {children}
                   </ul>
                 ),
+                a: ({ href, children }) => {
+                  const targetHref = href || '#';
+                  const isGlossaryLink = targetHref.startsWith('/glosario');
+                  const isExternal = targetHref.startsWith('http://') || targetHref.startsWith('https://');
+                  if (isGlossaryLink && onOpenGlossary) {
+                    const hashIdx = targetHref.indexOf('#');
+                    const termId = hashIdx >= 0 ? targetHref.slice(hashIdx + 1) : undefined;
+                    return (
+                      <a
+                        href={targetHref}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          sfx.playSelect();
+                          onOpenGlossary(termId);
+                        }}
+                        className="text-[#FFE066] border-b border-dashed border-[#FFE066]/70 hover:text-white hover:border-white transition-colors font-medium"
+                        title={isEn ? 'View definition in Technical Glossary' : 'Ver definición en el Glosario Técnico'}
+                      >
+                        {children}
+                      </a>
+                    );
+                  }
+                  return (
+                    <a
+                      href={targetHref}
+                      target={isExternal ? '_blank' : undefined}
+                      rel={isExternal ? 'noopener noreferrer' : undefined}
+                      className="text-[#C5A059] hover:text-[#FFE066] underline decoration-[#C5A059]/60 transition-colors"
+                    >
+                      {children}
+                    </a>
+                  );
+                },
               }}
             >
               {post.content}
@@ -1508,42 +1543,74 @@ LIMIT 5;`;
           </div>
         </div>
 
-        {/* Pie de Página / Autor & CTA Contextual al Pack NOVUX */}
-        <footer className="mt-12 pt-8 border-t border-[#C5A059]/30 space-y-5">
+        {/* Pills de Glosario Técnico vinculados a este artículo */}
+        {(() => {
+          const termIds = GLOSSARY_TERMS_BY_ARTICLE_SLUG[post.slug] || [];
+          const matchedTerms = getLocalizedGlossaryTerms(lang).filter((t) => termIds.includes(t.id));
+          if (matchedTerms.length === 0) return null;
+          return (
+            <div className="mt-8 bg-[#0b0b12] border border-[#C5A059]/30 rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <span className="text-[11px] font-mono uppercase tracking-widest text-[#C5A059] font-bold shrink-0">
+                {isEn ? 'Key Glossary Terms:' : 'Términos clave en Glosario:'}
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {matchedTerms.map((term) => (
+                  <a
+                    key={term.id}
+                    href={`/glosario#${term.id}`}
+                    onClick={(e) => {
+                      if (onOpenGlossary) {
+                        e.preventDefault();
+                        sfx.playSelect();
+                        onOpenGlossary(term.id);
+                      }
+                    }}
+                    className="px-2.5 py-1 rounded-sm bg-[#C5A059]/10 hover:bg-[#C5A059] border border-[#C5A059]/40 text-[#FFE066] hover:text-black font-mono text-[11px] font-bold transition-colors"
+                  >
+                    {term.acronym || term.id.toUpperCase()} · {term.term.split(' (')[0]}
+                  </a>
+                ))}
+              </div>
+            </div>
+          );
+        })()}
+
+        {/* Pie de Página / Autor & CTA Contextual al Catálogo NOVUX v2.0.0 */}
+        <footer className="mt-8 pt-8 border-t border-[#C5A059]/30 space-y-5">
           {(() => {
             const ctaBySlug: Record<string, { pack: string; titleEs: string; titleEn: string; descEs: string; descEn: string; path: string }> = {
               'novux-eng-001-realidad-extraccion-datos-l7-web-scraping': {
-                pack: 'PACK A+ // NOVUX ARES',
-                titleEs: '¿Necesitas extraer datos masivos L7 sin bloqueos?',
+                pack: 'NVX-CAT-01 / 02 // NOVUX ARES',
+                titleEs: '¿Necesitas extraer datos masivos L7 sin trabajo manual?',
                 titleEn: 'Need resilient L7 web data extraction at scale?',
-                descEs: 'Desplegamos pipelines de Web Data Harvesting o datasets limpios en 72h (DaaS) listos para BI o pricing competitivo.',
-                descEn: 'We deploy resilient L7 Web Data Harvesting pipelines or clean 72h DaaS datasets ready for BI and pricing.',
+                descEs: 'Desplegamos pipelines de obtención web o un Radar de Datos 72h ($750k COP / $290 USD) listo para BI o análisis de precios.',
+                descEn: 'We deploy resilient extraction pipelines or a 72h Data Radar ($290 USD) ready for BI or pricing intelligence.',
                 path: '/servicios/CASE-ARES-GRID',
               },
               'optimizacion-financiera-token-costos-ia': {
-                pack: 'PACK A // NOVUX PCD + AI OPS',
-                titleEs: 'Reduce costos de IA y automatiza inteligencia comercial',
-                titleEn: 'Cut AI token costs and automate commercial intelligence',
-                descEs: 'Diseñamos arquitecturas con enrutamiento de modelos, telemetría de costos y motores de monitoreo competitivo.',
-                descEn: 'We architect model routing, cost telemetry, and competitive monitoring engines built for B2B ROI.',
+                pack: 'NVX-CAT-04 // NOVUX PCD + DATA OPS',
+                titleEs: 'Reduce costos de IA y monitorea precios de tu mercado',
+                titleEn: 'Cut AI token costs and automate competitive pricing',
+                descEs: 'Estructuramos tus insumos antes de inferencia y automatizamos seguimiento competitivo ($2.2M COP / $1,100 USD setup).',
+                descEn: 'We sanitize inputs before inference and deploy automated competitor monitoring ($1,100 USD setup).',
                 path: '/servicios/CASE-PCD-PRICING',
               },
               'desmitificando-sql-del-cubo-al-algebra-relacional': {
-                pack: 'PACK C // NOVUX CPC & BI',
-                titleEs: '¿Tus datos viven dispersos en Excels o sistemas lentos?',
+                pack: 'NVX-CAT-03 // ORDENAMIENTO ETL & BI',
+                titleEs: '¿Tus datos viven dispersos en hojas de Excel lentas?',
                 titleEn: 'Are your enterprise datasets scattered across slow spreadsheets?',
-                descEs: 'Construimos modelos relacionales auditables, tableros ejecutivos e inteligencia territorial con SLA garantizado.',
-                descEn: 'We engineer auditable relational models, executive BI dashboards, and territorial intelligence with clear SLAs.',
-                path: '/servicios/CASE-CPC-PULSE',
+                descEs: 'Modelamos tus tablas en SQL/PostgreSQL y desplegamos tableros ejecutivos BI ($2.4M COP / $1,200 USD · SLA 6d).',
+                descEn: 'We engineer auditable SQL/PostgreSQL models and executive BI dashboards ($1,200 USD · 6-day SLA).',
+                path: '/servicios/CASE-SANTAFE-BI',
               },
             };
             const matchedCta = ctaBySlug[post.slug] || {
-              pack: 'PACKS B2B // NOVUX',
-              titleEs: 'Lleva esta arquitectura a producción en tu empresa',
-              titleEn: 'Take this architecture to production in your organization',
-              descEs: 'Implementación llave en mano con 100% cesión de código, Compliance-by-Design y entrega en 5 a 15 días hábiles.',
-              descEn: 'Turnkey implementation with 100% IP transfer, Compliance-by-Design, and 5 to 15 business day delivery.',
-              path: '/#contacto-radar',
+              pack: 'CATÁLOGO v2.0 // AGENCIA DIGITAL DE DATOS',
+              titleEs: 'Lleva estas capacidades de datos a producción',
+              titleEn: 'Take these data capabilities into production',
+              descEs: '6 líneas transparentes, apps 100% abiertas y entrega validada 50% anticipo / 50% contra entrega (SLA 3 a 15 días hábiles).',
+              descEn: '6 transparent lines, 100% open interactive apps, and 50/50 validated delivery (3 to 15 business day SLA).',
+              path: '/#catalogo-datos',
             };
             return (
               <div className="bg-[#0b0b12] border border-[#C5A059]/40 rounded-lg p-5 sm:p-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 shadow-[0_0_25px_rgba(197,160,89,0.12)]">
@@ -1579,7 +1646,7 @@ LIMIT 5;`;
                 {post.author?.name || 'Gustavo De La Rosa'}
               </h4>
               <p className="text-xs text-zinc-400 font-mono mt-0.5">
-                {post.author?.role || 'Software Factory & Data Analytics • Bogotá, Colombia'}
+                {post.author?.role || (isEn ? 'Digital Data Agency • Bogotá, Colombia' : 'Agencia Digital de Datos • Bogotá, Colombia')}
               </p>
             </div>
 

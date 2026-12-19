@@ -1,8 +1,16 @@
-import { Service } from './types';
+import { Service, DataPillar, CatalogLineV2, DigitalAreaSummary, FounderSummary } from './types';
+
+export const ARES_VIDEO_URL =
+  ((import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_ARES_VIDEO_URL)?.trim() ||
+  '/AresGrid.mp4';
 
 export const servicesEs: Record<string, Service> = {
   'CASE-SANTAFE-BI': {
     id: 'CASE-SANTAFE-BI',
+    catalogLineId: 'NVX-CAT-03',
+    pillar: 'Estructuración de datos',
+    pricingBadge: 'Desde $2.4M COP / $1,200 USD',
+    slaBadge: 'SLA 6d hábiles',
     categoryTitle: '[ SANTA FE BI ]',
     shortIdentifier: '[ SANTA FE BI ]',
     tag: '[ SANTA FE BI ]',
@@ -65,6 +73,10 @@ export const servicesEs: Record<string, Service> = {
 
   'CASE-ARES-GRID': {
     id: 'CASE-ARES-GRID',
+    catalogLineId: 'NVX-CAT-01 / 02',
+    pillar: 'Descarga y obtención de datos',
+    pricingBadge: 'Desde $750k COP / $290 USD',
+    slaBadge: 'SLA 3–5d hábiles',
     categoryTitle: '[ Novux ARES SCRAP ]',
     shortIdentifier: '[ Novux ARES SCRAP ]',
     tag: '[ Novux ARES SCRAP ]',
@@ -93,7 +105,7 @@ export const servicesEs: Record<string, Service> = {
       'Pipelines ETL Asíncronos Tipados en Pydantic y Pandas Core'
     ],
     image: '/thumbnails/thumbnail-ares.png',
-    videoSrc: '/AresGrid.mp4',
+    videoSrc: ARES_VIDEO_URL,
     videoDemoUrl: 'https://ares.novuxops.com/',
     externalLink: 'https://ares.novuxops.com/',
     demoUrl: 'https://ares.novuxops.com/',
@@ -128,6 +140,10 @@ export const servicesEs: Record<string, Service> = {
 
   'CASE-COT-OPS': {
     id: 'CASE-COT-OPS',
+    catalogLineId: 'NVX-CAT-06',
+    pillar: 'Estructuración de datos',
+    pricingBadge: '$3.8M COP / $1,650 USD',
+    slaBadge: 'SLA 8d hábiles',
     categoryTitle: '[ Novux COT ]',
     shortIdentifier: '[ Novux COT ]',
     tag: '[ Novux COT ]',
@@ -156,8 +172,8 @@ export const servicesEs: Record<string, Service> = {
       'Auditoría Forense de Campo con Cadena de Custodia Criptográfica'
     ],
     image: '/thumbnails/thumbnail-cot.png',
-    externalLink: 'https://demo-c2.novuxops.com/',
-    demoUrl: 'https://demo-c2.novuxops.com/',
+    externalLink: 'https://cot.novuxops.com/',
+    demoUrl: 'https://cot.novuxops.com/',
     ctaText: 'PROBAR DEMO EN VIVO ↗',
     secondaryCtaText: 'SOLICITAR DESARROLLO A MEDIDA',
     keyServices: [
@@ -193,6 +209,10 @@ export const servicesEs: Record<string, Service> = {
 
   'CASE-CPC-PULSE': {
     id: 'CASE-CPC-PULSE',
+    catalogLineId: 'NVX-CAT-05',
+    pillar: 'Análisis de mercado',
+    pricingBadge: '$1.5M Dossier / $7.5M Plataforma',
+    slaBadge: 'SLA 15d hábiles',
     categoryTitle: '[ Novux CPC ]',
     shortIdentifier: '[ Novux CPC ]',
     tag: '[ Novux CPC ]',
@@ -259,6 +279,10 @@ export const servicesEs: Record<string, Service> = {
 
   'CASE-PCD-PRICING': {
     id: 'CASE-PCD-PRICING',
+    catalogLineId: 'NVX-CAT-04',
+    pillar: 'Análisis de mercado',
+    pricingBadge: '$2.2M COP / $1,100 USD',
+    slaBadge: 'SLA 5d hábiles',
     categoryTitle: '[ Novux PCD ]',
     shortIdentifier: '[ Novux PCD ]',
     tag: '[ Novux PCD ]',
@@ -341,6 +365,10 @@ export const servicesEs: Record<string, Service> = {
 export const servicesEn: Record<string, Service> = {
   'CASE-SANTAFE-BI': {
     id: 'CASE-SANTAFE-BI',
+    catalogLineId: 'NVX-CAT-03',
+    pillar: 'Data Structuring',
+    pricingBadge: 'From $1,200 USD / $2.4M COP',
+    slaBadge: '6-day SLA',
     categoryTitle: '[ SANTA FE BI ]',
     shortIdentifier: '[ SANTA FE BI ]',
     tag: '[ SANTA FE BI ]',
@@ -403,6 +431,10 @@ export const servicesEn: Record<string, Service> = {
 
   'CASE-ARES-GRID': {
     id: 'CASE-ARES-GRID',
+    catalogLineId: 'NVX-CAT-01 / 02',
+    pillar: 'Data Acquisition & Harvesting',
+    pricingBadge: 'From $290 USD / $750k COP',
+    slaBadge: '3–5 day SLA',
     categoryTitle: '[ Novux ARES SCRAP ]',
     shortIdentifier: '[ Novux ARES SCRAP ]',
     tag: '[ Novux ARES SCRAP ]',
@@ -431,7 +463,7 @@ export const servicesEn: Record<string, Service> = {
       'Typed Async ETL Pipelines with Pydantic and Pandas Core'
     ],
     image: '/thumbnails/thumbnail-ares.png',
-    videoSrc: '/AresGrid.mp4',
+    videoSrc: ARES_VIDEO_URL,
     videoDemoUrl: 'https://ares.novuxops.com/',
     externalLink: 'https://ares.novuxops.com/',
     demoUrl: 'https://ares.novuxops.com/',
@@ -466,6 +498,10 @@ export const servicesEn: Record<string, Service> = {
 
   'CASE-COT-OPS': {
     id: 'CASE-COT-OPS',
+    catalogLineId: 'NVX-CAT-06',
+    pillar: 'Data Structuring',
+    pricingBadge: '$1,650 USD / $3.8M COP',
+    slaBadge: '8-day SLA',
     categoryTitle: '[ Novux COT ]',
     shortIdentifier: '[ Novux COT ]',
     tag: '[ Novux COT ]',
@@ -494,8 +530,8 @@ export const servicesEn: Record<string, Service> = {
       'Forensic Field Audits with Cryptographic Chain of Custody'
     ],
     image: '/thumbnails/thumbnail-cot.png',
-    externalLink: 'https://demo-c2.novuxops.com/',
-    demoUrl: 'https://demo-c2.novuxops.com/',
+    externalLink: 'https://cot.novuxops.com/',
+    demoUrl: 'https://cot.novuxops.com/',
     ctaText: 'TRY LIVE DEMO ↗',
     secondaryCtaText: 'REQUEST CUSTOM DEVELOPMENT',
     keyServices: [
@@ -531,6 +567,10 @@ export const servicesEn: Record<string, Service> = {
 
   'CASE-CPC-PULSE': {
     id: 'CASE-CPC-PULSE',
+    catalogLineId: 'NVX-CAT-05',
+    pillar: 'Market Analysis',
+    pricingBadge: '$2,500 USD / $1.5M–$7.5M COP',
+    slaBadge: '15-day SLA',
     categoryTitle: '[ Novux CPC ]',
     shortIdentifier: '[ Novux CPC ]',
     tag: '[ Novux CPC ]',
@@ -597,6 +637,10 @@ export const servicesEn: Record<string, Service> = {
 
   'CASE-PCD-PRICING': {
     id: 'CASE-PCD-PRICING',
+    catalogLineId: 'NVX-CAT-04',
+    pillar: 'Market Analysis',
+    pricingBadge: '$1,100 USD / $2.2M COP',
+    slaBadge: '5-day SLA',
     categoryTitle: '[ Novux PCD ]',
     shortIdentifier: '[ Novux PCD ]',
     tag: '[ Novux PCD ]',
@@ -726,3 +770,300 @@ export const getWhatsAppUrl = (message: string) => {
   const cleanNumber = WHATSAPP_CORPORATE_NUMBER.replace(/[^0-9]/g, '');
   return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
 };
+
+// =========================================================================
+// FUENTE DE VERDAD SINCRONIZADA CON ecosystem_manifest.json v2.0.0
+// NOVUX — Agencia Digital de Datos
+// =========================================================================
+
+export const DATA_PILLARS_ES: DataPillar[] = [
+  {
+    id: 'PILLAR-ANALYSIS',
+    title: 'Análisis de mercado',
+    description: 'Monitoreo continuo de precios, competidores, contratación pública (SECOP II) y señales territoriales para proteger margen y anticipar decisiones.',
+    linesCount: '2 líneas activas'
+  },
+  {
+    id: 'PILLAR-STRUCTURING',
+    title: 'Estructuración de datos',
+    description: 'Limpieza, normalización SQL/ETL, ordenamiento de bases Excel dispersas, tableros ejecutivos BI y gemelos operativos 3D en tiempo real.',
+    linesCount: '2 líneas activas'
+  },
+  {
+    id: 'PILLAR-HARVEST',
+    title: 'Descarga y obtención de datos',
+    description: 'Recolección web automatizada L7, catálogos comerciales, directorios B2B y pipelines de extracción a medida con entrega lista para operar.',
+    linesCount: '2 líneas activas'
+  }
+];
+
+export const DATA_PILLARS_EN: DataPillar[] = [
+  {
+    id: 'PILLAR-ANALYSIS',
+    title: 'Market Analysis',
+    description: 'Continuous competitor pricing tracking, public procurement (SECOP II) intelligence, and territorial signals to protect gross margins.',
+    linesCount: '2 active lines'
+  },
+  {
+    id: 'PILLAR-STRUCTURING',
+    title: 'Data Structuring',
+    description: 'Data cleaning, SQL/ETL normalization, consolidating scattered spreadsheets into executive BI dashboards and real-time 3D operational twins.',
+    linesCount: '2 active lines'
+  },
+  {
+    id: 'PILLAR-HARVEST',
+    title: 'Data Acquisition & Harvesting',
+    description: 'Automated L7 web data collection, commercial catalogs, B2B directories, and custom extraction pipelines delivered ready to use.',
+    linesCount: '2 active lines'
+  }
+];
+
+export const COMMERCIAL_CATALOG_V2_ES: CatalogLineV2[] = [
+  {
+    lineId: 'NVX-CAT-01',
+    name: 'Radar de Datos 72h (Entrada Rápida)',
+    pillar: 'Descarga y obtención de datos',
+    engineLabel: 'NOVUX ARES',
+    summary: 'Base B2B o extracción puntual verificada y lista en Excel/CSV/SQL para validar demanda o prospectar de inmediato.',
+    priceCop: '$750,000 COP',
+    priceUsd: '$290 USD',
+    mrrLabel: 'Recurrente opcional: $550k COP / $220 USD mes',
+    slaLabel: 'SLA 3 días hábiles',
+    appUrl: 'https://ares.novuxops.com/',
+    ctaLabel: 'Abrir ARES ↗',
+    linkedServiceId: 'CASE-ARES-GRID'
+  },
+  {
+    lineId: 'NVX-CAT-02',
+    name: 'Pipeline de Extracción a Medida',
+    pillar: 'Descarga y obtención de datos',
+    engineLabel: 'NOVUX ARES',
+    summary: 'Motor automatizado L7 para recolectar catálogos, directorios y precios con alta resiliencia y actualización programada.',
+    priceCop: '$2,200,000 COP',
+    priceUsd: '$950 USD',
+    mrrLabel: 'Recurrente opcional: $900k COP / $390 USD mes',
+    slaLabel: 'SLA 5 días hábiles',
+    appUrl: 'https://ares.novuxops.com/',
+    ctaLabel: 'Abrir ARES ↗',
+    linkedServiceId: 'CASE-ARES-GRID'
+  },
+  {
+    lineId: 'NVX-CAT-03',
+    name: 'Ordenamiento & Estructuración de Datos',
+    pillar: 'Estructuración de datos',
+    engineLabel: 'NOVUX DATA ETL',
+    summary: 'Depuración de hojas Excel dispersas, modelado relacional SQL/PostgreSQL, pipelines ETL y tablero ejecutivo BI listo para gerencia.',
+    priceCop: '$2,400,000 COP',
+    priceUsd: '$1,200 USD',
+    mrrLabel: 'Recurrente opcional: $1.1M COP / $450 USD mes',
+    slaLabel: 'SLA 6 días hábiles',
+    ctaLabel: 'Ver caso Santa Fe BI',
+    isNew: true,
+    linkedServiceId: 'CASE-SANTAFE-BI'
+  },
+  {
+    lineId: 'NVX-CAT-04',
+    name: 'Inteligencia de Mercado & Precios',
+    pillar: 'Análisis de mercado',
+    engineLabel: 'NOVUX PCD',
+    summary: 'Comparación automática hasta 5 competidores por gramo, mililitro o unidad con alertas de variación y sugerencia de margen.',
+    priceCop: '$2,200,000 COP',
+    priceUsd: '$1,100 USD',
+    mrrLabel: 'Recurrente opcional: $1.4M COP / $490 USD mes',
+    slaLabel: 'SLA 5 días hábiles',
+    appUrl: 'https://pricing.novuxops.com/',
+    ctaLabel: 'Abrir PCD ↗',
+    linkedServiceId: 'CASE-PCD-PRICING'
+  },
+  {
+    lineId: 'NVX-CAT-05',
+    name: 'Inteligencia Territorial & SECOP II',
+    pillar: 'Análisis de mercado',
+    engineLabel: 'NOVUX CPC',
+    summary: 'Monitoreo de contratación pública SECOP II, auditoría electoral y análisis legislativo en tiempo real con visualización interactiva.',
+    priceCop: '$1.5M Dossier / $7.5M Plataforma',
+    priceUsd: '$2,500 USD',
+    slaLabel: 'SLA 15 días hábiles',
+    appUrl: 'https://cpc.novuxops.com/',
+    ctaLabel: 'Abrir CPC ↗',
+    linkedServiceId: 'CASE-CPC-PULSE'
+  },
+  {
+    lineId: 'NVX-CAT-06',
+    name: 'Control Operativo Territorial 3D',
+    pillar: 'Estructuración de datos',
+    engineLabel: 'NOVUX COT',
+    summary: 'Gemelo digital 3D a 60 FPS para supervisión de cuadrillas, rutas y evidencia fotográfica con cadena de custodia criptográfica SHA-256.',
+    priceCop: '$3,800,000 COP',
+    priceUsd: '$1,650 USD',
+    mrrLabel: 'Recurrente opcional: $1.2M COP / $450 USD mes',
+    slaLabel: 'SLA 8 días hábiles',
+    appUrl: 'https://cot.novuxops.com/',
+    ctaLabel: 'Abrir COT ↗',
+    linkedServiceId: 'CASE-COT-OPS'
+  }
+];
+
+export const COMMERCIAL_CATALOG_V2_EN: CatalogLineV2[] = [
+  {
+    lineId: 'NVX-CAT-01',
+    name: '72h Data Radar (Fast Entry)',
+    pillar: 'Data Acquisition & Harvesting',
+    engineLabel: 'NOVUX ARES',
+    summary: 'Verified B2B dataset or targeted web extract delivered ready in Excel/CSV/SQL to validate demand or start outreach right away.',
+    priceCop: '$750,000 COP',
+    priceUsd: '$290 USD',
+    mrrLabel: 'Optional retainer: $220 USD / $550k COP mo',
+    slaLabel: '3 business days SLA',
+    appUrl: 'https://ares.novuxops.com/',
+    ctaLabel: 'Open ARES ↗',
+    linkedServiceId: 'CASE-ARES-GRID'
+  },
+  {
+    lineId: 'NVX-CAT-02',
+    name: 'Custom Extraction Pipeline',
+    pillar: 'Data Acquisition & Harvesting',
+    engineLabel: 'NOVUX ARES',
+    summary: 'Automated L7 harvesting engine for commercial catalogs, directories, and pricing with scheduled updates and resilient parsing.',
+    priceCop: '$2,200,000 COP',
+    priceUsd: '$950 USD',
+    mrrLabel: 'Optional retainer: $390 USD / $900k COP mo',
+    slaLabel: '5 business days SLA',
+    appUrl: 'https://ares.novuxops.com/',
+    ctaLabel: 'Open ARES ↗',
+    linkedServiceId: 'CASE-ARES-GRID'
+  },
+  {
+    lineId: 'NVX-CAT-03',
+    name: 'Data Structuring & Cleaning (ETL)',
+    pillar: 'Data Structuring',
+    engineLabel: 'NOVUX DATA ETL',
+    summary: 'Cleanup of scattered spreadsheets, relational SQL/PostgreSQL modeling, automated ETL pipelines, and executive BI dashboards.',
+    priceCop: '$2,400,000 COP',
+    priceUsd: '$1,200 USD',
+    mrrLabel: 'Optional retainer: $450 USD / $1.1M COP mo',
+    slaLabel: '6 business days SLA',
+    ctaLabel: 'View Santa Fe BI',
+    isNew: true,
+    linkedServiceId: 'CASE-SANTAFE-BI'
+  },
+  {
+    lineId: 'NVX-CAT-04',
+    name: 'Market & Pricing Intelligence',
+    pillar: 'Market Analysis',
+    engineLabel: 'NOVUX PCD',
+    summary: 'Automated tracking of up to 5 competitors normalized per gram, milliliter, or unit with margin protection alerts.',
+    priceCop: '$2,200,000 COP',
+    priceUsd: '$1,100 USD',
+    mrrLabel: 'Optional retainer: $490 USD / $1.4M COP mo',
+    slaLabel: '5 business days SLA',
+    appUrl: 'https://pricing.novuxops.com/',
+    ctaLabel: 'Open PCD ↗',
+    linkedServiceId: 'CASE-PCD-PRICING'
+  },
+  {
+    lineId: 'NVX-CAT-05',
+    name: 'Territorial & SECOP II Intelligence',
+    pillar: 'Market Analysis',
+    engineLabel: 'NOVUX CPC',
+    summary: 'Public procurement tracking (SECOP II), electoral verification, and real-time legislative analytics with interactive 3D visualization.',
+    priceCop: '$1.5M Dossier / $7.5M Platform',
+    priceUsd: '$2,500 USD',
+    slaLabel: '15 business days SLA',
+    appUrl: 'https://cpc.novuxops.com/',
+    ctaLabel: 'Open CPC ↗',
+    linkedServiceId: 'CASE-CPC-PULSE'
+  },
+  {
+    lineId: 'NVX-CAT-06',
+    name: '3D Territorial Operations Control',
+    pillar: 'Data Structuring',
+    engineLabel: 'NOVUX COT',
+    summary: 'Real-time 60 FPS 3D digital twin for field crew supervision, routing, and SHA-256 tamper-evident photographic custody.',
+    priceCop: '$3,800,000 COP',
+    priceUsd: '$1,650 USD',
+    mrrLabel: 'Optional retainer: $450 USD / $1.2M COP mo',
+    slaLabel: '8 business days SLA',
+    appUrl: 'https://cot.novuxops.com/',
+    ctaLabel: 'Open COT ↗',
+    linkedServiceId: 'CASE-COT-OPS'
+  }
+];
+
+export const DIGITAL_COMPANY_AREAS_ES: DigitalAreaSummary[] = [
+  { areaId: 'GOV', name: 'Dirección y Estrategia', coordinator: 'COORD-GOV', focus: 'Definimos prioridades, tiempos y metas claras contigo.' },
+  { areaId: 'DATA', name: 'Ingeniería de Datos', coordinator: 'COORD-DATA', focus: 'Recolección, ordenamiento, bases de datos y tableros.' },
+  { areaId: 'SALES', name: 'Atención Comercial', coordinator: 'COORD-SALES', focus: 'Escuchamos tu necesidad, cotizamos y acompañamos el cierre.', hitlRequired: true },
+  { areaId: 'MKT', name: 'Contenidos y Divulgación', coordinator: 'COORD-MKT', focus: 'Guías en lenguaje claro, glosario y artículos aplicados.' },
+  { areaId: 'FIN', name: 'Finanzas y Respaldo Legal', coordinator: 'COORD-FIN-LEG', focus: 'Acuerdos transparentes, Ley 1581 y cuidado de tu información.', hitlRequired: true }
+];
+
+export const DIGITAL_COMPANY_AREAS_EN: DigitalAreaSummary[] = [
+  { areaId: 'GOV', name: 'Direction & Strategy', coordinator: 'COORD-GOV', focus: 'Clear priorities, timelines, and goals aligned with you.' },
+  { areaId: 'DATA', name: 'Data Engineering', coordinator: 'COORD-DATA', focus: 'Collection, cleaning, databases, and live dashboards.' },
+  { areaId: 'SALES', name: 'Client Advisory', coordinator: 'COORD-SALES', focus: 'Discovery, transparent proposals, and direct follow-through.', hitlRequired: true },
+  { areaId: 'MKT', name: 'Content & Guides', coordinator: 'COORD-MKT', focus: 'Plain-language guides, glossary, and applied articles.' },
+  { areaId: 'FIN', name: 'Finance & Legal Care', coordinator: 'COORD-FIN-LEG', focus: 'Clear agreements, data privacy, and security.' , hitlRequired: true }
+];
+
+export const FOUNDER_SUMMARY_ES: FounderSummary = {
+  name: 'Gustavo Alberto De La Rosa Flórez',
+  role: 'Dirección Técnica & Fundador · NOVUX',
+  bio: 'Líder de operaciones en campo e ingeniero de datos y automatización en Python. Supervisa directamente cada entrega, arquitectura y acuerdo comercial de NOVUX bajo control humano estricto en ventas, contratos y seguridad.',
+  image: '/assets/gustavo-congreso.jpg',
+  highlights: [
+    {
+      label: 'EXPERIENCIA CON DATOS REALES',
+      value: 'Más de 131 mil registros organizados',
+      detail: 'Información real transformada en decisiones claras'
+    },
+    {
+      label: 'LIDERAZGO DE PERSONAS',
+      value: 'Equipos de más de 60 colaboradores',
+      detail: 'Coordinación diaria en terreno con resultados medibles'
+    },
+    {
+      label: 'RESPALDO Y FORMACIÓN',
+      value: 'Más de 920 horas certificadas',
+      detail: 'Estándares internacionales de IBM, Google, Oracle y Coursera'
+    }
+  ],
+  cvCtaLabel: 'Ver Trayectoria y CV Completo (/cv)'
+};
+
+export const FOUNDER_SUMMARY_EN: FounderSummary = {
+  name: 'Gustavo Alberto De La Rosa Flórez',
+  role: 'Technical Director & Founder · NOVUX',
+  bio: 'Field operations leader and Python data & automation engineer. Directly oversees every delivery, architecture, and commercial agreement at NOVUX with strict human oversight over sales, contracts, and security.',
+  image: '/assets/gustavo-congreso.jpg',
+  highlights: [
+    {
+      label: 'REAL-WORLD DATA TRACK RECORD',
+      value: 'Over 131,000 records organized',
+      detail: 'Operational data turned into clear executive decisions'
+    },
+    {
+      label: 'PEOPLE LEADERSHIP',
+      value: 'Teams of 60+ collaborators',
+      detail: 'Daily field coordination with measurable accountability'
+    },
+    {
+      label: 'VERIFIED TRAINING',
+      value: 'Over 920 certified hours',
+      detail: 'International credentials from IBM, Google, Oracle & Coursera'
+    }
+  ],
+  cvCtaLabel: 'View Full Track Record & CV (/cv)'
+};
+
+export const getLocalizedPillars = (lang: 'es' | 'en' = 'es'): DataPillar[] =>
+  lang === 'en' ? DATA_PILLARS_EN : DATA_PILLARS_ES;
+
+export const getLocalizedCatalogV2 = (lang: 'es' | 'en' = 'es'): CatalogLineV2[] =>
+  lang === 'en' ? COMMERCIAL_CATALOG_V2_EN : COMMERCIAL_CATALOG_V2_ES;
+
+export const getLocalizedCompanyAreas = (lang: 'es' | 'en' = 'es'): DigitalAreaSummary[] =>
+  lang === 'en' ? DIGITAL_COMPANY_AREAS_EN : DIGITAL_COMPANY_AREAS_ES;
+
+export const getLocalizedFounderSummary = (lang: 'es' | 'en' = 'es'): FounderSummary =>
+  lang === 'en' ? FOUNDER_SUMMARY_EN : FOUNDER_SUMMARY_ES;
