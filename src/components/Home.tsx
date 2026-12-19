@@ -202,6 +202,54 @@ export function Home({
               );
             })}
           </div>
+
+          {/* Accesos Editoriales SEO de Alta Visibilidad (Noticias, Artículos y Glosario Técnico) */}
+          <nav
+            aria-label={isEn ? 'Editorial & SEO Knowledge Hub' : 'Centro Editorial y Conocimiento SEO'}
+            className="mt-5 flex flex-wrap justify-center items-center gap-3 sm:gap-4"
+          >
+            <a
+              href="/noticias"
+              onClick={(e) => {
+                e.preventDefault();
+                handleOpenNoticias();
+              }}
+              onMouseEnter={() => sfx.playHover()}
+              className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-zinc-700 hover:border-[#C5A059] bg-[#0e0e11]/90 hover:bg-[#C5A059]/15 backdrop-blur-md text-zinc-200 hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(197,160,89,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
+            >
+              <Radio className="w-4 h-4 text-[#C5A059] group-hover:text-[#FFE066] transition-colors" />
+              <span>{t('newsSectionBtn')}</span>
+            </a>
+
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleOpenBlog();
+              }}
+              onMouseEnter={() => sfx.playHover()}
+              className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-zinc-700 hover:border-[#C5A059] bg-[#0e0e11]/90 hover:bg-[#C5A059]/15 backdrop-blur-md text-zinc-200 hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(197,160,89,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
+            >
+              <BookOpen className="w-4 h-4 text-[#C5A059] group-hover:text-[#FFE066] transition-colors" />
+              <span>{t('blogSectionBtn')}</span>
+            </a>
+
+            <a
+              href="/glosario"
+              onClick={(e) => {
+                if (onOpenGlossary) {
+                  e.preventDefault();
+                  sfx.playWarp();
+                  onOpenGlossary();
+                }
+              }}
+              onMouseEnter={() => sfx.playHover()}
+              className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-[#C5A059]/50 hover:border-[#FFE066] bg-[#C5A059]/10 hover:bg-[#C5A059]/20 backdrop-blur-md text-[#FFE066] hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(197,160,89,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
+            >
+              <BookMarked className="w-4 h-4 text-[#FFE066] transition-colors" />
+              <span>{isEn ? 'Technical Glossary' : 'Glosario Técnico'}</span>
+            </a>
+          </nav>
         </div>
 
         {/* Marcador Principal Estilo Terminal */}
@@ -608,42 +656,8 @@ export function Home({
           )}
         </div>
 
-        {/* Acciones principales: Noticias, Bitácora y GitHub (Sin resplandor permanente) */}
+        {/* Perfiles Externos Oficiales: GitHub y LinkedIn */}
         <div className="flex flex-wrap justify-center items-center gap-4 my-6">
-          <button
-            onClick={handleOpenNoticias}
-            onMouseEnter={() => sfx.playHover()}
-            className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-zinc-700 hover:border-[#C5A059] bg-[#0e0e11]/85 hover:bg-[#C5A059]/15 backdrop-blur-md text-zinc-200 hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(197,160,89,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
-          >
-            <Radio className="w-4 h-4 text-[#C5A059] group-hover:text-[#FFE066] transition-colors" />
-            <span>{t('newsSectionBtn')}</span>
-          </button>
-
-          <button
-            onClick={handleOpenBlog}
-            onMouseEnter={() => sfx.playHover()}
-            className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-zinc-700 hover:border-[#C5A059] bg-[#0e0e11]/85 hover:bg-[#C5A059]/15 backdrop-blur-md text-zinc-200 hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(197,160,89,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
-          >
-            <BookOpen className="w-4 h-4 text-[#C5A059] group-hover:text-[#FFE066] transition-colors" />
-            <span>{t('blogSectionBtn')}</span>
-          </button>
-
-          <a
-            href="/glosario"
-            onClick={(e) => {
-              if (onOpenGlossary) {
-                e.preventDefault();
-                sfx.playWarp();
-                onOpenGlossary();
-              }
-            }}
-            onMouseEnter={() => sfx.playHover()}
-            className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-[#C5A059]/50 hover:border-[#FFE066] bg-[#C5A059]/10 hover:bg-[#C5A059]/20 backdrop-blur-md text-[#FFE066] hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(197,160,89,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
-          >
-            <BookMarked className="w-4 h-4 text-[#FFE066] transition-colors" />
-            <span>{isEn ? 'Technical Glossary' : 'Glosario Técnico'}</span>
-          </a>
-
           <a
             href="https://github.com/tavodf"
             target="_blank"
