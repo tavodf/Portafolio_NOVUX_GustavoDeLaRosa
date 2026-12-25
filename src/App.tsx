@@ -28,9 +28,9 @@ const BlogPostView = lazy(() =>
 const Noticias = lazy(() =>
   import('./components/Noticias').then((m) => ({ default: m.Noticias }))
 );
-const CurriculumTelemetryModal = lazy(() =>
-  import('./components/CurriculumTelemetryModal').then((m) => ({
-    default: m.CurriculumTelemetryModal,
+const FounderCapabilitiesView = lazy(() =>
+  import('./components/FounderCapabilitiesView').then((m) => ({
+    default: m.FounderCapabilitiesView,
   }))
 );
 const DataPortfolioView = lazy(() =>
@@ -519,7 +519,8 @@ export default function App() {
             {currentView !== 'HOME' &&
               currentView !== 'BLOG' &&
               currentView !== 'BLOG_POST' &&
-              currentView !== 'NOTICIAS' && (
+              currentView !== 'NOTICIAS' &&
+              currentView !== 'PORTAFOLIO_DATOS' && (
                 <motion.div
                   key={currentView}
                   initial={{ opacity: 0 }}
@@ -540,11 +541,23 @@ export default function App() {
         </Suspense>
       </div>
 
-      {/* Disparador 3D Flotante de Hoja de Vida sincronizado con /cv */}
+      {/* Dossier Ejecutivo de Dirección Técnica y Capacidades sincronizado con /cv */}
       <Suspense fallback={null}>
-        <CurriculumTelemetryModal
-          forceOpen={isCvOpen}
-          onOpenChange={handleCvOpenChange}
+        <FounderCapabilitiesView
+          isOpen={isCvOpen}
+          onClose={() => handleCvOpenChange(false)}
+          onOpenDataPortfolio={() => {
+            setIsCvOpen(false);
+            handleOpenDataPortfolio();
+          }}
+          onGoToPricing={() => {
+            setIsCvOpen(false);
+            setCurrentView('HOME');
+            navigatePath('/');
+            setTimeout(() => {
+              document.getElementById('catalogo-datos')?.scrollIntoView({ behavior: 'smooth' });
+            }, 120);
+          }}
         />
       </Suspense>
 
