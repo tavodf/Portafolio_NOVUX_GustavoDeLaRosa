@@ -33,8 +33,13 @@ const CurriculumTelemetryModal = lazy(() =>
     default: m.CurriculumTelemetryModal,
   }))
 );
+const DataPortfolioView = lazy(() =>
+  import('./components/DataPortfolioView').then((m) => ({
+    default: m.DataPortfolioView,
+  }))
+);
 
-type ViewMode = 'HOME' | 'BLOG' | 'BLOG_POST' | 'NOTICIAS' | ServiceId;
+type ViewMode = 'HOME' | 'BLOG' | 'BLOG_POST' | 'NOTICIAS' | 'PORTAFOLIO_DATOS' | ServiceId;
 
 function ViewFallback() {
   return (
@@ -131,6 +136,14 @@ export default function App() {
 
       if (pathname === '/noticias') {
         setCurrentView('NOTICIAS');
+        return;
+      }
+
+      if (pathname === '/portafolio-datos' || pathname === '/data-portfolio') {
+        if (pathname !== '/portafolio-datos') {
+          navigatePath('/portafolio-datos', true);
+        }
+        setCurrentView('PORTAFOLIO_DATOS');
         return;
       }
 
@@ -366,6 +379,13 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
+  const handleOpenDataPortfolio = () => {
+    sfx.playWarp();
+    navigatePath('/portafolio-datos');
+    setCurrentView('PORTAFOLIO_DATOS');
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+
   const handleSelectPost = (post: BlogPost) => {
     sfx.playSelect();
     setSelectedPostId(post.id);
@@ -415,8 +435,24 @@ export default function App() {
                   onOpenBlog={handleOpenBlog}
                   onOpenGlossary={() => handleOpenGlossary()}
                   onOpenNoticias={handleOpenNoticias}
+                  onOpenDataPortfolio={handleOpenDataPortfolio}
                   onSelectBlogPost={handleSelectPost}
                   onSelectNewsItem={handleSelectNewsItem}
+                  onOpenCv={() => handleCvOpenChange(true)}
+                />
+              </motion.div>
+            )}
+
+            {currentView === 'PORTAFOLIO_DATOS' && (
+              <motion.div
+                key="portafolio-datos"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -15 }}
+                className="w-full"
+              >
+                <DataPortfolioView
+                  onBackToHome={handleBackToHome}
                   onOpenCv={() => handleCvOpenChange(true)}
                 />
               </motion.div>

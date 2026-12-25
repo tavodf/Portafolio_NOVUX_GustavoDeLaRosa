@@ -43,6 +43,7 @@ interface HomeProps {
   onOpenBlog?: () => void;
   onOpenGlossary?: () => void;
   onOpenNoticias?: () => void;
+  onOpenDataPortfolio?: () => void;
   onSelectBlogPost?: (post: BlogPost) => void;
   onSelectNewsItem?: (item: TechNewsItem) => void;
   onOpenCv?: () => void;
@@ -53,6 +54,7 @@ export function Home({
   onOpenBlog, 
   onOpenGlossary,
   onOpenNoticias, 
+  onOpenDataPortfolio,
   onSelectBlogPost,
   onSelectNewsItem,
   onOpenCv
@@ -249,6 +251,22 @@ export function Home({
               <BookMarked className="w-4 h-4 text-[#FFE066] transition-colors" />
               <span>{isEn ? 'Technical Glossary' : 'Glosario Técnico'}</span>
             </a>
+
+            <a
+              href="/portafolio-datos"
+              onClick={(e) => {
+                if (onOpenDataPortfolio) {
+                  e.preventDefault();
+                  sfx.playWarp();
+                  onOpenDataPortfolio();
+                }
+              }}
+              onMouseEnter={() => sfx.playHover()}
+              className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-sm border border-emerald-500/60 hover:border-emerald-300 bg-emerald-950/40 hover:bg-emerald-500/20 backdrop-blur-md text-emerald-300 hover:text-white shadow-[0_4px_24px_rgba(0,0,0,0.7)] hover:shadow-[0_0_20px_rgba(16,185,129,0.3)] transition-all duration-300 text-xs font-mono uppercase tracking-widest cursor-pointer font-semibold"
+            >
+              <Database className="w-4 h-4 text-emerald-400 transition-colors" />
+              <span>{isEn ? 'Data Portfolio' : 'Portafolio de Datos'}</span>
+            </a>
           </nav>
         </div>
 
@@ -357,7 +375,11 @@ export function Home({
                       <button
                         type="button"
                         onClick={() => {
-                          if (line.linkedServiceId) handleCardClick(line.linkedServiceId);
+                          if (line.lineId === 'NVX-CAT-03' && onOpenDataPortfolio) {
+                            onOpenDataPortfolio();
+                          } else if (line.linkedServiceId) {
+                            handleCardClick(line.linkedServiceId);
+                          }
                         }}
                         className="flex-1 min-w-[120px] inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-sm bg-[#C5A059]/15 hover:bg-[#C5A059] border border-[#C5A059]/60 text-[#FFE066] hover:text-black font-mono text-[11px] font-bold uppercase tracking-wider transition-colors cursor-pointer"
                       >

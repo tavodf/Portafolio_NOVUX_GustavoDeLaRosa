@@ -36,9 +36,9 @@ const ORGANIZATION_PUBLISHER = {
 const ROUTES = [
   {
     route: '/cv',
-    title: 'Hoja de Vida | Gustavo Alberto De La Rosa Flórez — Python, Datos y Operaciones',
+    title: 'Capacidades Técnicas & Dirección | Gustavo De La Rosa — Fundador de NOVUX',
     description:
-      'Perfil profesional verificado de Gustavo Alberto De La Rosa Flórez: Director Técnico y Fundador de NOVUX, liderazgo operativo (60+ personas), Python, analítica (+131,000 registros) y +920h certificadas.',
+      'Perfil de capacidades técnicas del Fundador de NOVUX: ingeniería de datos (Python/SQL/ETL), liderazgo operativo (60+ personas), >70% ahorro en reportes sobre 131,000+ registros y +920h certificadas.',
     type: 'website',
     image: `${SITE_URL}/assets/gustavo-congreso.jpg`,
     jsonLd: {
@@ -58,6 +58,22 @@ const ROUTES = [
           'https://github.com/tavodf',
         ],
       },
+    },
+  },
+  {
+    route: '/portafolio-datos',
+    title: 'Portafolio Digital de Datos | Consultoría BI, ETL y Outsourcing — NOVUX',
+    description:
+      '4 casos ejecutivos verificados de Consultoría de Datos, Automatización ETL Star-Schema (131k+ registros), Inteligencia de Precios (NOVUX PCD) y Auditoría SECOP II (NOVUX CPC) + Outsourcing mensual.',
+    type: 'website',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Portafolio Digital de Datos — NOVUX',
+      url: `${SITE_URL}/portafolio-datos`,
+      description:
+        'Casos reales de consultoría de datos, pipelines ETL, inteligencia de precios y outsourcing de analítica por NOVUX.',
+      publisher: ORGANIZATION_PUBLISHER,
     },
   },
   {

@@ -857,7 +857,7 @@ export const COMMERCIAL_CATALOG_V2_ES: CatalogLineV2[] = [
     priceUsd: '$1,200 USD',
     mrrLabel: 'Recurrente opcional: $1.1M COP / $450 USD mes',
     slaLabel: 'SLA 6 días hábiles',
-    ctaLabel: 'Ver caso Santa Fe BI',
+    ctaLabel: 'Ver Portafolio de Datos',
     isNew: true,
     linkedServiceId: 'CASE-SANTAFE-BI'
   },
@@ -943,7 +943,7 @@ export const COMMERCIAL_CATALOG_V2_EN: CatalogLineV2[] = [
     priceUsd: '$1,200 USD',
     mrrLabel: 'Optional retainer: $450 USD / $1.1M COP mo',
     slaLabel: '6 business days SLA',
-    ctaLabel: 'View Santa Fe BI',
+    ctaLabel: 'View Data Portfolio',
     isNew: true,
     linkedServiceId: 'CASE-SANTAFE-BI'
   },

@@ -75,11 +75,11 @@ export interface SpecializedCvProfile {
 
 export const MASTER_PROFILE_DATA = {
   name: 'GUSTAVO ALBERTO DE LA ROSA FLÓREZ',
-  headline: 'Líder de Operaciones · Especialista en Datos y Automatización · Desarrollador Python',
-  location: 'Bogotá D.C., Colombia',
+  headline: 'Fundador & Director de Ingeniería de Datos — NOVUX (Python · SQL · ETL · BI · Automatización)',
+  location: 'Bogotá D.C., Colombia (Operación LATAM / EE. UU. — Zona EST)',
   portfolioUrl: 'https://www.novuxops.com/',
   portfolioDisplay: 'novuxops.com',
-  email: 'Gustavodlr53@gmail.com',
+  email: 'contact@novuxops.com',
   phone: '+57 319 6300410',
   phoneClean: '573196300410',
   github: 'github.com/tavodf',
@@ -87,7 +87,7 @@ export const MASTER_PROFILE_DATA = {
   linkedin: 'linkedin.com/in/tavodelarosaf',
   linkedinUrl: 'https://www.linkedin.com/in/tavodelarosaf',
 
-  profileSummary: `Combino experiencia real liderando equipos en terreno con la capacidad técnica de construir software que ahorra horas de trabajo manual. Empecé en operaciones aeroportuarias de alta exigencia en Avianca Express y luego coordiné a 60 personas en el centro de Bogotá. Al ver cuánto tiempo se perdía en hojas de cálculo repetitivas, creé herramientas en Python, SQL y Looker Studio que redujeron más de un 70% los tiempos de reporte sobre más de 131,000 registros reales. Todo lo que ofrezco está respaldado por proyectos funcionando en vivo en novuxops.com y más de 920 horas de formación certificada con IBM, Google, Oracle/Alura, MinTIC y la Cámara de Comercio de Bogotá.`,
+  profileSummary: `En NOVUX construimos infraestructura de datos, pipelines ETL y automatización que opera en producción real. Como Fundador y Director Técnico, combino ingeniería de datos (Python, SQL, FastAPI, React) con experiencia comprobada liderando operaciones críticas de 60 personas, cumplimiento aeronáutico SMS/AVSEC (100%) y 8 semestres de Derecho para entregar soluciones sólidas y legalmente blindadas. Nuestros pipelines han procesado más de 131,000 registros reales reduciendo en más de un 70% los tiempos operativos de reporte, respaldados por 4 plataformas en vivo en novuxops.com y más de 920 horas certificadas con IBM, Google, Oracle/Alura, MinTIC y la Cámara de Comercio de Bogotá.`,
 
   kpiStats: [
     { label: 'EXPERIENCIA', value: '2 AÑOS', detail: 'Operación Continua Real', color: '#00F0FF' },
