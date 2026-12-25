@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import { sfx } from '../utils/soundEffects';
 import { useLanguage } from '../context/LanguageContext';
+import { trackEvent } from '../utils/analytics';
 
 const DEFAULT_WEBHOOK_URL = (import.meta as any).env?.VITE_GOOGLE_SHEETS_WEBHOOK_URL || '';
 
@@ -172,6 +173,7 @@ export function NovuxRegistrationCard() {
     setTimeout(() => {
       setIsSubmitting(false);
       setSubmitted(true);
+      trackEvent('submit_lead_form', { interest, lang });
       sfx.playPowerUp();
     }, 500);
   };
