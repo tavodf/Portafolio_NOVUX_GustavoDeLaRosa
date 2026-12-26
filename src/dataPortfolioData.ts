@@ -16,43 +16,45 @@ export interface DataPortfolioCase {
 
 export const DATA_PORTFOLIO_CASES: DataPortfolioCase[] = [
   {
-    id: 'retail-pricing-benchmark',
-    code: 'CASE-01 · RETAIL PRICING',
+    id: 'novux-ares-data-harvesting',
+    code: 'CASE-01 · NOVUX ARES L7',
     industry: {
-      es: 'Retail & Electrodomésticos (3 Marcas Líderes Anonimizadas)',
-      en: 'Consumer Goods Retail (3 Leading Appliance Brands — Anonymized)',
+      es: 'Mayoristas, E-commerce, Directorios B2B & Equipos Comerciales',
+      en: 'Wholesalers, E-commerce, B2B Directories & Commercial Teams',
     },
     modality: {
-      es: 'Consultoría de Datos & Análisis de Mercado',
-      en: 'Data Consulting & Market Intelligence',
+      es: 'Obtención de Datos (DaaS) & Extracción Web L7',
+      en: 'Data Harvesting (DaaS) & Automated Web Extraction',
     },
     title: {
-      es: 'Inteligencia Competitiva de Precios, Descuentos y Segmentación Retail',
-      en: 'Competitive Retail Pricing, Discount & Segmentation Analytics',
+      es: 'Motor de Extracción Web L7 y Radar de Datos 72h (NOVUX ARES)',
+      en: 'Automated L7 Web Data Harvesting & 72h Data Radar Engine (NOVUX ARES)',
     },
     challenge: {
-      es: 'Revisar manualmente precios y promociones de 3 competidores en e-commerce consumía días en Excel, ocultaba la dispersión real por gama y generaba descuentos a ciegas que erosionaban el margen bruto.',
-      en: 'Manually tracking competitor prices and promotions across 3 e-commerce brands took days in Excel, hiding true price dispersion and causing blind discounting that eroded gross margin.',
+      es: 'Recolectar manualmente catálogos, directorios B2B y precios públicos en internet consume días de trabajo repetitivo, sufre bloqueos constantes y entrega hojas de cálculo sucias e incompletas.',
+      en: 'Manually collecting public catalogs, B2B directories, and pricing feeds takes days of repetitive work, breaks on anti-bot checks, and produces messy, incomplete spreadsheets.',
     },
     architecture: [
-      'Catálogos Públicos (3 Marcas)',
-      'Extracción & Limpieza Python',
-      'Normalización de Precios y Descuentos',
-      '11+ Gráficas Ejecutivas (Boxplots / Segmentación)',
+      'Fuentes Web Públicas Objetivo',
+      'Motor Asíncrono Playwright / Python',
+      'Normalización & Deduplicación L7',
+      'Entrega Limpia Excel / CSV / PostgreSQL',
     ],
-    stack: ['Python', 'Pandas', 'Estadística Descriptiva', 'Boxplots & Histogramas', 'Segmentación'],
+    stack: ['Python', 'Playwright', 'Asyncio', 'ETL', 'PostgreSQL', 'DaaS 72h'],
     metrics: [
-      { label: { es: 'Visualizaciones', en: 'Executive Charts' }, value: '11+' },
-      { label: { es: 'Competidores', en: 'Benchmarked Brands' }, value: '3 Marcas' },
+      { label: { es: 'Efectividad L7', en: 'Extraction Rate' }, value: '98.4%' },
       { label: { es: 'Entrega Radar', en: 'Radar Turnaround' }, value: '72 Horas' },
+      { label: { es: 'Formato Salida', en: 'Clean Delivery' }, value: 'SQL / CSV / BI' },
     ],
     impact: {
-      es: 'Visibilidad inmediata de brechas de precio por banda (Entrada / Medio / Premium) y agresividad promocional real para proteger margen.',
-      en: 'Immediate visibility into price-tier gaps (Entry / Mid / Premium) and real promotional aggressiveness to protect gross margins.',
+      es: 'Elimina horas de captura manual y entrega bases B2B o catálogos estructurados listos para análisis comercial o alimentación automática de CRM/BI.',
+      en: 'Eliminates hours of manual data collection and delivers structured B2B datasets or product catalogs ready for immediate BI and CRM ingestion.',
     },
+    liveDemoUrl: 'https://ares.novuxops.com',
+    liveDemoLabel: { es: 'Abrir NOVUX ARES en Vivo', en: 'Launch Live NOVUX ARES' },
     whatsappPrompt: {
-      es: 'Hola NOVUX, vi el Caso 01 del Portafolio de Datos (Precios Retail) y quiero cotizar un Radar de Datos 72h para mi sector.',
-      en: 'Hi NOVUX, I saw Case 01 in your Data Portfolio (Retail Pricing) and would like a quote for a 72h Competitor Data Radar.',
+      es: 'Hola NOVUX, vi el Caso 01 (NOVUX ARES) en el Portafolio de Datos y quiero cotizar un Radar de Datos 72h.',
+      en: 'Hi NOVUX, I saw Case 01 (NOVUX ARES) in your Data Portfolio and would like a quote for a 72h Data Radar.',
     },
   },
   {
