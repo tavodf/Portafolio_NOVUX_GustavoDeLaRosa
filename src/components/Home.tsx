@@ -271,6 +271,9 @@ export function Home({
           </nav>
         </div>
 
+        {/* Vitrina Vertical 9:16 de 3 Reels de Producto (PCD · CPC · ARES) */}
+        <ProductReelsSection />
+
         {/* Marcador Principal Estilo Terminal */}
         <div className="w-full max-w-[1560px] 2xl:max-w-[1680px] px-3 sm:px-6 mt-2 -mb-1 flex items-center justify-between">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-sm bg-[#0e0e13]/90 border border-[#C5A059]/40 text-[#C5A059] font-mono text-xs tracking-widest uppercase shadow-[0_0_15px_rgba(197,160,89,0.15)]">
@@ -408,9 +411,6 @@ export function Home({
             ))}
           </div>
         </section>
-
-        {/* Vitrina Vertical 9:16 de 3 Reels de Producto (PCD · CPC · ARES) */}
-        <ProductReelsSection />
 
         {/* Sección Independiente Centrada: LABORATORIO E INVESTIGACIÓN (Abajo en la mitad aparte de los servicios) */}
         {labService && (
