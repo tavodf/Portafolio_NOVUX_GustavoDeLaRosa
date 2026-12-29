@@ -29,6 +29,7 @@ import {
 } from '../data';
 import { useLanguage } from '../context/LanguageContext';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { ProductReelsSection } from './ProductReelsSection';
 import { getLocalizedBlogPosts } from '../blogData';
 import { getLocalizedTechNews } from '../newsData';
 import { ServiceId, BlogPost, TechNewsItem } from '../types';
@@ -407,6 +408,9 @@ export function Home({
             ))}
           </div>
         </section>
+
+        {/* Vitrina Vertical 9:16 de 3 Reels de Producto (PCD · CPC · ARES) */}
+        <ProductReelsSection />
 
         {/* Sección Independiente Centrada: LABORATORIO E INVESTIGACIÓN (Abajo en la mitad aparte de los servicios) */}
         {labService && (
