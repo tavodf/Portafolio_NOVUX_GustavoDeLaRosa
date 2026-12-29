@@ -111,7 +111,7 @@ export function Home({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="min-h-screen bg-gradient-to-b from-black/50 via-transparent to-black/70 text-white py-12 px-3 sm:px-6 md:px-8 xl:px-10 font-sans flex flex-col items-center justify-between"
+      className="min-h-screen bg-gradient-to-b from-black/50 via-transparent to-black/70 text-white pt-16 sm:pt-20 pb-24 px-3 sm:px-6 md:px-8 xl:px-10 font-sans flex flex-col items-center justify-between"
     >
       <div className="w-full max-w-[1560px] 2xl:max-w-[1680px] flex flex-col items-center">
         {/* Barra Superior Táctica de Enlaces Oficiales */}
@@ -188,12 +188,12 @@ export function Home({
                   key={pillar.id}
                   className="bg-[#0b0b12]/90 border border-[#C5A059]/30 rounded-sm p-4 sm:p-5 backdrop-blur-md flex flex-col gap-2 shadow-[0_8px_28px_rgba(0,0,0,0.65)]"
                 >
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-start justify-between gap-2">
                     <div className="inline-flex items-center gap-2 text-[#FFE066] font-mono text-xs font-bold uppercase tracking-wider">
-                      <Icon size={15} className="text-[#C5A059]" />
+                      <Icon size={15} className="text-[#C5A059] shrink-0" />
                       <span>{pillar.title}</span>
                     </div>
-                    <span className="text-[10px] font-mono text-zinc-400 bg-black/70 border border-zinc-800 px-2 py-0.5 rounded">
+                    <span className="text-[10px] font-mono text-zinc-400 bg-black/70 border border-zinc-800 px-2 py-0.5 rounded whitespace-nowrap shrink-0">
                       {pillar.linesCount}
                     </span>
                   </div>

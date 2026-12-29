@@ -142,11 +142,11 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
       </AnimatePresence>
 
       {/* Botón Principal Flotante */}
-      <div className="flex items-center gap-2">
+      <div className="group/wa flex items-center gap-2">
         <motion.div
           onClick={handleToggle}
           whileHover={{ scale: 1.02 }}
-          className="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#0a0a14]/95 border border-[#C5A059]/60 hover:border-[#FFE066] shadow-[0_4px_25px_rgba(0,0,0,0.85)] backdrop-blur-md cursor-pointer transition-all group"
+          className="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#0a0a14]/95 border border-[#C5A059]/60 hover:border-[#FFE066] shadow-[0_4px_25px_rgba(0,0,0,0.85)] backdrop-blur-md cursor-pointer transition-all duration-200 opacity-0 translate-x-2 pointer-events-none group-hover/wa:opacity-100 group-hover/wa:translate-x-0 group-hover/wa:pointer-events-auto group"
           title="Atención Directa WhatsApp B2B"
         >
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
