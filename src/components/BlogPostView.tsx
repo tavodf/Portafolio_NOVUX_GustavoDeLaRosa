@@ -255,6 +255,28 @@ LIMIT 5;`;
         
         {/* Cabecera del Artículo */}
         <header className="mb-10 border-b border-[#C5A059]/20 pb-8">
+          {/* Masthead Editorial NOVUX */}
+          <div className="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-[#C5A059]/15">
+            <div className="inline-flex items-center gap-2.5">
+              <img
+                src="/assets/novux-isotipo.svg"
+                alt="NOVUX"
+                className="h-7 w-auto drop-shadow-[0_0_10px_rgba(212,175,55,0.35)] select-none"
+              />
+              <div className="flex flex-col leading-none">
+                <span className="text-[11px] font-mono font-bold tracking-[0.22em] text-[#FFE066] uppercase">
+                  NOVUX EDITORIAL
+                </span>
+                <span className="text-[10px] font-mono text-zinc-500 tracking-wider uppercase mt-0.5">
+                  {isEn ? 'Engineering & Data Paper' : 'Despacho de Ingeniería & Datos'}
+                </span>
+              </div>
+            </div>
+            <span className="hidden sm:inline-block text-[10px] font-mono tracking-widest uppercase text-[#C5A059]/80 border border-[#C5A059]/25 bg-[#C5A059]/5 px-2.5 py-1 rounded-sm">
+              novuxops.com
+            </span>
+          </div>
+
           <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-400 mb-4">
             <div className="flex items-center gap-1.5 text-[#C5A059]">
               <Calendar size={13} />

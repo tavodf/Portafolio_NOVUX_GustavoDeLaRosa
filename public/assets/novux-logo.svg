@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" width="2000" height="2000">
+
+  <defs>
+    <!-- Champagne-Antique Satin Metallic Gold Gradient (Isotipo, Unified Space) -->
+    <linearGradient id="goldGrad" x1="360" y1="320" x2="1640" y2="1260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#B89034"/>
+      <stop offset="16%"  stop-color="#F2DF9F"/>
+      <stop offset="32%"  stop-color="#CCA441"/>
+      <stop offset="50%"  stop-color="#9A7524"/>
+      <stop offset="68%"  stop-color="#EFE0A4"/>
+      <stop offset="84%"  stop-color="#C49A38"/>
+      <stop offset="100%" stop-color="#8C681C"/>
+    </linearGradient>
+
+    <!-- Continuous Brushed Metallic Gold Gradient across Entire Wordmark -->
+    <linearGradient id="goldTextGrad" x1="250" y1="1280" x2="1750" y2="1680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#B68E32"/>
+      <stop offset="18%"  stop-color="#F3E2A6"/>
+      <stop offset="36%"  stop-color="#CFA744"/>
+      <stop offset="52%"  stop-color="#9E7826"/>
+      <stop offset="72%"  stop-color="#F1DFA0"/>
+      <stop offset="88%"  stop-color="#C19736"/>
+      <stop offset="100%" stop-color="#8E6A1E"/>
+    </linearGradient>
+
+    <!-- Sculpted Micro-Bevel Rim -->
+    <linearGradient id="goldRim" x1="300" y1="300" x2="1700" y2="1700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#FFF5D1" stop-opacity="0.65"/>
+      <stop offset="50%"  stop-color="#7D5C18" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#573E0E" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Canonical NOVUX Obsidiana Canvas with Subtle Warm Ambient Depth -->
+    <radialGradient id="obsidianGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%"   stop-color="#17130A" stop-opacity="0.95"/>
+      <stop offset="46%"  stop-color="#0A0E17" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Crisp Studio Elevation Shadow -->
+    <filter id="metalDepth" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.40"/>
+    </filter>
+  </defs>
+  <!-- ISOTIPO NOVUX: 180-degree Rotationally Symmetric Double-Ribbon N & Circuitry -->
+  <g id="novux-isotipo" filter="url(#metalDepth)">
+    <g id="isotipo-half-a">
+      <path id="ribbon-upper" d="M 608.0,594.0 C 672.0,466.0 738.0,382.0 824.0,382.0 C 926.0,382.0 990.0,488.0 1068.0,668.0 C 1138.0,828.0 1192.0,974.0 1268.0,974.0 C 1332.0,974.0 1390.0,902.0 1448.0,774.0 L 1510.0,638.0 A 21,21 0 0,1 1548.0,655.0 L 1486.0,792.0 C 1420.0,938.0 1348.0,1020.0 1268.0,1020.0 C 1162.0,1020.0 1096.0,858.0 1024.0,686.0 C 950.0,514.0 896.0,426.0 824.0,426.0 C 756.0,426.0 704.0,494.0 656.0,562.0 Q 636,584 608.0,594.0 Z" fill="url(#goldGrad)" stroke="url(#goldRim)" stroke-width="2.0" stroke-linejoin="round"/>
+      <path id="bar-inner-right" d="M 1370.3,413.9 A 19.5,19.5 0 0,1 1405.7,430.1 L 1239.9,794.1 Q 1215.1,813.5 1189.9,821.8 L 1190.3,808.8 Z" fill="url(#goldGrad)" stroke="url(#goldRim)" stroke-width="2.0" stroke-linejoin="round"/>
+      <g id="circuits-upper-right">
+      <path d="M 1563.2,618.7 L 1551.1,635.9 L 1530.2,634.1 L 1521.4,615.1 L 1533.4,597.8 L 1554.3,599.7 Z" fill="none" stroke="url(#goldGrad)" stroke-width="8.5" stroke-linejoin="round"/>
+      <circle cx="1563.2" cy="575.9" r="18" fill="none" stroke="url(#goldGrad)" stroke-width="8"/>
+      <circle cx="1600.6" cy="522.6" r="13" fill="none" stroke="url(#goldGrad)" stroke-width="6.5" opacity="0.92"/>
+      <circle cx="1302.8" cy="782.6" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1311.7" y1="763.1" x2="1331.6" y2="719.4" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1340.7" cy="699.4" r="9.0" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1349.8" y1="679.3" x2="1364.8" y2="646.6" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1372.7" cy="629.3" r="6.0" fill="url(#goldGrad)"/>
+      <line x1="1380.5" y1="612.0" x2="1402.9" y2="562.9" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1411.8" cy="543.3" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1420.8" y1="523.7" x2="1438.2" y2="485.5" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1445.4" cy="469.6" r="5.5" fill="url(#goldGrad)"/>
+      <circle cx="1321.4" cy="833.4" r="6.0" fill="url(#goldGrad)"/>
+      <line x1="1329.3" y1="816.1" x2="1347.5" y2="776.1" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1356.8" cy="755.6" r="9.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1366.2" y1="735.1" x2="1389.4" y2="684.2" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1398.3" cy="664.6" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1407.2" y1="645.1" x2="1423.8" y2="608.7" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1431.9" cy="590.9" r="6.5" fill="url(#goldGrad)"/>
+      <line x1="1440.0" y1="573.2" x2="1465.7" y2="516.8" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1475.0" cy="496.3" r="9.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1484.4" y1="475.8" x2="1505.9" y2="428.5" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1514.8" cy="408.9" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1360.1" y1="840.1" x2="1376.7" y2="803.7" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1385.6" cy="784.1" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1394.5" y1="764.6" x2="1416.9" y2="715.4" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1425.0" cy="697.7" r="6.5" fill="url(#goldGrad)"/>
+      <line x1="1433.1" y1="679.9" x2="1452.2" y2="638.1" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1461.5" cy="617.6" r="9.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1470.8" y1="597.1" x2="1495.7" y2="542.5" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1504.6" cy="523.0" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1513.6" y1="503.4" x2="1535.9" y2="454.3" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1545.1" cy="434.2" r="9.0" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1554.2" y1="414.2" x2="1568.3" y2="383.3" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1576.4" cy="365.5" r="7.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      </g>
+    </g>
+    <g id="isotipo-half-b" transform="rotate(180 1000.0 790.0)">
+      <path id="ribbon-lower" d="M 608.0,594.0 C 672.0,466.0 738.0,382.0 824.0,382.0 C 926.0,382.0 990.0,488.0 1068.0,668.0 C 1138.0,828.0 1192.0,974.0 1268.0,974.0 C 1332.0,974.0 1390.0,902.0 1448.0,774.0 L 1510.0,638.0 A 21,21 0 0,1 1548.0,655.0 L 1486.0,792.0 C 1420.0,938.0 1348.0,1020.0 1268.0,1020.0 C 1162.0,1020.0 1096.0,858.0 1024.0,686.0 C 950.0,514.0 896.0,426.0 824.0,426.0 C 756.0,426.0 704.0,494.0 656.0,562.0 Q 636,584 608.0,594.0 Z" fill="url(#goldGrad)" stroke="url(#goldRim)" stroke-width="2.0" stroke-linejoin="round"/>
+      <path id="bar-inner-left" d="M 1370.3,413.9 A 19.5,19.5 0 0,1 1405.7,430.1 L 1239.9,794.1 Q 1215.1,813.5 1189.9,821.8 L 1190.3,808.8 Z" fill="url(#goldGrad)" stroke="url(#goldRim)" stroke-width="2.0" stroke-linejoin="round"/>
+      <g id="circuits-lower-left">
+      <path d="M 1563.2,618.7 L 1551.1,635.9 L 1530.2,634.1 L 1521.4,615.1 L 1533.4,597.8 L 1554.3,599.7 Z" fill="none" stroke="url(#goldGrad)" stroke-width="8.5" stroke-linejoin="round"/>
+      <circle cx="1563.2" cy="575.9" r="18" fill="none" stroke="url(#goldGrad)" stroke-width="8"/>
+      <circle cx="1600.6" cy="522.6" r="13" fill="none" stroke="url(#goldGrad)" stroke-width="6.5" opacity="0.92"/>
+      <circle cx="1302.8" cy="782.6" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1311.7" y1="763.1" x2="1331.6" y2="719.4" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1340.7" cy="699.4" r="9.0" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1349.8" y1="679.3" x2="1364.8" y2="646.6" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1372.7" cy="629.3" r="6.0" fill="url(#goldGrad)"/>
+      <line x1="1380.5" y1="612.0" x2="1402.9" y2="562.9" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1411.8" cy="543.3" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1420.8" y1="523.7" x2="1438.2" y2="485.5" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1445.4" cy="469.6" r="5.5" fill="url(#goldGrad)"/>
+      <circle cx="1321.4" cy="833.4" r="6.0" fill="url(#goldGrad)"/>
+      <line x1="1329.3" y1="816.1" x2="1347.5" y2="776.1" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1356.8" cy="755.6" r="9.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1366.2" y1="735.1" x2="1389.4" y2="684.2" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1398.3" cy="664.6" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1407.2" y1="645.1" x2="1423.8" y2="608.7" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1431.9" cy="590.9" r="6.5" fill="url(#goldGrad)"/>
+      <line x1="1440.0" y1="573.2" x2="1465.7" y2="516.8" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1475.0" cy="496.3" r="9.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1484.4" y1="475.8" x2="1505.9" y2="428.5" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1514.8" cy="408.9" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1360.1" y1="840.1" x2="1376.7" y2="803.7" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1385.6" cy="784.1" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1394.5" y1="764.6" x2="1416.9" y2="715.4" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1425.0" cy="697.7" r="6.5" fill="url(#goldGrad)"/>
+      <line x1="1433.1" y1="679.9" x2="1452.2" y2="638.1" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1461.5" cy="617.6" r="9.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1470.8" y1="597.1" x2="1495.7" y2="542.5" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1504.6" cy="523.0" r="8.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1513.6" y1="503.4" x2="1535.9" y2="454.3" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1545.1" cy="434.2" r="9.0" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      <line x1="1554.2" y1="414.2" x2="1568.3" y2="383.3" stroke="url(#goldGrad)" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="1576.4" cy="365.5" r="7.5" fill="none" stroke="url(#goldGrad)" stroke-width="6.5"/>
+      </g>
+    </g>
+  </g>
+  <!-- LOGOTIPO NOVUX: Pure Vectorized Roman Serif Outlines (No Font Dependency) -->
+  <g id="novux-wordmark" fill="url(#goldTextGrad)" stroke="url(#goldRim)" stroke-width="2.0" stroke-linejoin="round" filter="url(#metalDepth)">
+      <path id="glyph-N" d="M-27 1356H341L1170 339V1121Q1170 1246 1142 1277Q1105 1319 1025 1319H978V1356H1450V1319H1402Q1316 1319 1280 1267Q1258 1235 1258 1121V-22H1222L328 1070V235Q328 110 355 79Q393 37 472 37H520V0H48V37H95Q182 37 218 89Q240 121 240 235V1178Q181 1247 150.5 1269.0Q120 1291 61 1310Q32 1319 -27 1319Z" transform="translate(107.15,1652.00) scale(0.288867,-0.249023)"/>
+      <path id="glyph-o" d="M512 943Q720 943 846 785Q953 650 953 475Q953 352 894.0 226.0Q835 100 731.5 36.0Q628 -28 501 -28Q294 -28 172 137Q69 276 69 449Q69 575 131.5 699.5Q194 824 296.0 883.5Q398 943 512 943ZM481 878Q428 878 374.5 846.5Q321 815 288.0 736.0Q255 657 255 533Q255 333 334.5 188.0Q414 43 544 43Q641 43 704.0 123.0Q767 203 767 398Q767 642 662 782Q591 878 481 878Z" transform="translate(557.92,1652.00) scale(0.306199,-0.293848)"/>
+      <path id="glyph-v" d="M17 916H448V879H420Q381 879 360.5 860.0Q340 841 340 809Q340 774 361 726L574 220L788 745Q811 801 811 830Q811 844 803 853Q792 868 775.0 873.5Q758 879 706 879V916H1005V879Q953 875 933 858Q898 828 870 758L545 -28H504L177 745Q155 799 135.0 822.5Q115 846 84 862Q67 871 17 879Z" transform="translate(897.90,1652.00) scale(0.306199,-0.293848)"/>
+      <path id="glyph-u" d="M867 916V361Q867 202 874.5 166.5Q882 131 898.5 117.0Q915 103 937 103Q968 103 1007 120L1021 85L747 -28H702V166Q584 38 522.0 5.0Q460 -28 391 -28Q314 -28 257.5 16.5Q201 61 179.0 131.0Q157 201 157 329V738Q157 803 143.0 828.0Q129 853 101.5 866.5Q74 880 2 879V916H323V303Q323 175 367.5 135.0Q412 95 475 95Q518 95 572.5 122.0Q627 149 702 225V744Q702 822 673.5 849.5Q645 877 555 879V916Z" transform="translate(1237.88,1652.00) scale(0.306199,-0.293848)"/>
+      <path id="glyph-x" d="M27 916H458V879Q417 879 400.5 865.0Q384 851 384 828Q384 804 419 754Q430 738 452 704L517 600L592 704Q664 803 664 829Q664 850 647.0 864.5Q630 879 592 879V916H902V879Q853 876 817 852Q768 818 683 704L558 537L786 209Q870 88 906.0 63.5Q942 39 999 36V0H567V36Q612 36 637 56Q656 70 656 93Q656 116 592 209L458 405L311 209Q243 118 243 101Q243 77 265.5 57.5Q288 38 333 36V0H34V36Q70 41 97 61Q135 90 225 209L417 464L243 716Q169 824 128.5 851.5Q88 879 27 879Z" transform="translate(1579.30,1652.00) scale(0.306199,-0.293848)"/>
+  </g>
+</svg>

@@ -9,7 +9,7 @@ interface Novux3DLogoProps {
 
 export function Novux3DLogo({
   className = '',
-  imageSrc = '/assets/novux-logo.png',
+  imageSrc = '/assets/novux-logo.svg',
 }: Novux3DLogoProps) {
   const [tilt, setTilt] = useState({ x: 0, y: 0, glareX: 50, glareY: 50 });
   const [isHovered, setIsHovered] = useState(false);

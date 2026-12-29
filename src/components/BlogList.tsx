@@ -150,9 +150,17 @@ export function BlogList({
 
       {/* Cabecera del Blog / Radar */}
       <div className="text-center max-w-2xl mx-auto mb-10">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C5A059]/10 border border-[#C5A059]/30 text-[#C5A059] text-xs font-mono mb-3">
-          <BookOpen size={12} />
-          <span>{lang === 'en' ? 'TECHNICAL RADAR & PAPERS' : 'RADAR TÉCNICO & DISPATCHES'}</span>
+        {/* Sello Editorial Oficial NOVUX */}
+        <div className="flex flex-col items-center justify-center mb-4">
+          <img
+            src="/assets/novux-isotipo.svg"
+            alt="NOVUX Editorial"
+            className="h-11 w-auto mb-3 drop-shadow-[0_0_16px_rgba(212,175,55,0.35)] select-none"
+          />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C5A059]/10 border border-[#C5A059]/30 text-[#C5A059] text-xs font-mono">
+            <BookOpen size={12} />
+            <span>{lang === 'en' ? 'NOVUX EDITORIAL // TECHNICAL RADAR & PAPERS' : 'NOVUX EDITORIAL // RADAR TÉCNICO & DISPATCHES'}</span>
+          </div>
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">
           {activeTab === 'glosario'

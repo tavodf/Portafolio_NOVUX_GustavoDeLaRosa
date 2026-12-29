@@ -167,7 +167,7 @@ export function Home({
                 : 'NOVUX — Agencia Digital de Datos: Análisis de Mercado, Estructuración y Obtención de Datos'}
             </span>
             <Novux3DLogo 
-              imageSrc="/assets/novux-logo.png"
+              imageSrc="/assets/novux-logo.svg"
             />
           </h1>
           <p className="mt-4 text-xs sm:text-sm md:text-[15px] font-mono tracking-widest text-[#FFE066] uppercase font-bold">

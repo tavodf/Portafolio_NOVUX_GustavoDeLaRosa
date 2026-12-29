@@ -228,12 +228,24 @@ export function Noticias({ onBackToHome }: NoticiasProps) {
 
           {/* Encabezado editorial */}
           <div className="mb-8 border-b border-[#C5A059]/20 pb-6">
-            <div className="flex items-center gap-2 text-xs font-mono text-[#C5A059] uppercase tracking-widest mb-2 font-bold">
-              <Sparkles size={14} className="text-[#FFE066]" />
-              <span>
-                {lang === 'en'
-                  ? 'Technology Observatory & Deep-Dive Articles'
-                  : 'Observatorio Tecnológico & Artículos de Profundidad'}
+            <div className="flex items-center justify-between gap-4 mb-4">
+              <div className="flex items-center gap-3">
+                <img
+                  src="/assets/novux-isotipo.svg"
+                  alt="NOVUX"
+                  className="h-9 w-auto drop-shadow-[0_0_12px_rgba(212,175,55,0.35)] select-none"
+                />
+                <div className="flex items-center gap-2 text-xs font-mono text-[#C5A059] uppercase tracking-widest font-bold">
+                  <Sparkles size={14} className="text-[#FFE066]" />
+                  <span>
+                    {lang === 'en'
+                      ? 'NOVUX Editorial // Technology Observatory & Deep-Dive Articles'
+                      : 'NOVUX Editorial // Observatorio Tecnológico & Artículos de Profundidad'}
+                  </span>
+                </div>
+              </div>
+              <span className="hidden md:inline-block text-[10px] font-mono tracking-widest uppercase text-[#C5A059]/80 border border-[#C5A059]/25 bg-[#C5A059]/5 px-2.5 py-1 rounded-sm">
+                novuxops.com
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-serif text-white tracking-wide font-bold leading-tight">
