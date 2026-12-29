@@ -272,7 +272,7 @@ export default function App() {
         description: selectedPost.description,
         path: `/blog/${selectedPost.slug}`,
         type: 'article',
-        image: selectedPost.image || '/assets/novux-logo.png',
+        image: selectedPost.image || '/assets/novux-og-card.png',
         jsonLd: {
           '@context': 'https://schema.org',
           '@type': 'TechArticle',
@@ -319,7 +319,7 @@ export default function App() {
         description: activeService.shortDescription || activeService.description,
         path: `/servicios/${activeService.id}`,
         type: 'website',
-        image: activeService.image || '/assets/novux-logo.png',
+        image: activeService.image || '/assets/novux-og-card.png',
         jsonLd: {
           '@context': 'https://schema.org',
           '@type': 'Service',

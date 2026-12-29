@@ -19,7 +19,7 @@ const distDir = path.join(projectRoot, 'dist');
 const templatePath = path.join(distDir, 'index.html');
 
 const SITE_URL = 'https://www.novuxops.com';
-const DEFAULT_IMAGE = `${SITE_URL}/assets/novux-logo.png`;
+const DEFAULT_IMAGE = `${SITE_URL}/assets/novux-og-card.png`;
 
 const ORGANIZATION_PUBLISHER = {
   '@type': 'Organization',
@@ -211,7 +211,7 @@ const ROUTES = [
     description:
       'Reflexión sobre pensamiento estructurado, álgebra lineal en NumPy y la disciplina metodológica detrás de nuestros pipelines ETL, SQL y BI.',
     type: 'article',
-    image: `${SITE_URL}/assets/novux-logo.png`,
+    image: `${SITE_URL}/assets/novux-og-card.png`,
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',

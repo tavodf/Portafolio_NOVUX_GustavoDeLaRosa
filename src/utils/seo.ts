@@ -8,7 +8,7 @@ export interface SeoMetaInput {
 }
 
 const BASE_URL = 'https://www.novuxops.com';
-const DEFAULT_IMAGE = `${BASE_URL}/assets/novux-logo.png`;
+const DEFAULT_IMAGE = `${BASE_URL}/assets/novux-og-card.png`;
 const DYNAMIC_JSONLD_ID = 'novux-dynamic-jsonld';
 
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
