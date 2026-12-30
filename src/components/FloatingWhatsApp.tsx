@@ -16,38 +16,38 @@ export function FloatingWhatsApp({ currentContext }: FloatingWhatsAppProps) {
   const quickOptions = [
     {
       title: lang === 'en' ? '72h Data Radar (ARES)' : 'Radar de Datos 72h (NOVUX ARES)',
-      desc: lang === 'en' ? 'Fast B2B dataset or extract ($290 USD / $750k COP)' : 'Base B2B o extracción puntual ($750k COP / $290 USD)',
+      desc: lang === 'en' ? 'Structured B2B dataset or web extraction' : 'Base B2B estructurada o extracción puntual',
       message: lang === 'en'
-        ? 'Hello NOVUX, I want to quote NVX-CAT-01 (72h Data Radar with NOVUX ARES).'
-        : 'Hola NOVUX, quiero cotizar NVX-CAT-01 (Radar de Datos 72h con NOVUX ARES).'
+        ? 'Hello NOVUX, I want to quote a 72h Data Radar with NOVUX ARES.'
+        : 'Hola NOVUX, quiero cotizar un Radar de Datos 72h con NOVUX ARES.'
     },
     {
       title: lang === 'en' ? 'Data Structuring & ETL (BI)' : 'Ordenamiento & Estructuración de Datos',
-      desc: lang === 'en' ? 'Clean Excel chaos into SQL & BI ($1,200 USD)' : 'Limpia Excel, modela SQL y tableros BI ($2.4M COP)',
+      desc: lang === 'en' ? 'Clean Excel chaos into SQL & BI dashboards' : 'Limpia Excel, modela SQL y tableros BI',
       message: lang === 'en'
-        ? 'Hello NOVUX, I need NVX-CAT-03 (Data Structuring & ETL/BI) for my company.'
-        : 'Hola NOVUX, necesito NVX-CAT-03 (Ordenamiento y Estructuración de Datos ETL/BI).'
+        ? 'Hello NOVUX, I need Data Structuring & ETL/BI for my company.'
+        : 'Hola NOVUX, necesito Ordenamiento y Estructuración de Datos ETL/BI.'
     },
     {
       title: lang === 'en' ? 'Pricing Intelligence (PCD)' : 'Inteligencia de Precios (NOVUX PCD)',
-      desc: lang === 'en' ? 'Track competitor prices automatically ($1,100 USD)' : 'Monitorea competidores por unidad ($2.2M COP)',
+      desc: lang === 'en' ? 'Track competitor prices automatically' : 'Monitorea competidores por unidad en tiempo real',
       message: lang === 'en'
-        ? 'Hello NOVUX, I want to quote NVX-CAT-04 (NOVUX PCD Market & Pricing Intelligence).'
-        : 'Hola NOVUX, quiero cotizar NVX-CAT-04 (Inteligencia de Mercado y Precios NOVUX PCD).'
+        ? 'Hello NOVUX, I want to quote NOVUX PCD Market & Pricing Intelligence.'
+        : 'Hola NOVUX, quiero cotizar Inteligencia de Mercado y Precios NOVUX PCD.'
     },
     {
-      title: lang === 'en' ? 'SECOP II & Territory (CPC)' : 'Contratos SECOP II y Territorio (CPC)',
-      desc: lang === 'en' ? 'Public procurement & territorial data ($2,500 USD)' : 'Dossier $1.5M COP / Plataforma $7.5M COP',
+      title: lang === 'en' ? 'Colombian Political Oversight (CPC)' : 'Control Político Colombiano (CPC)',
+      desc: lang === 'en' ? 'Votes, electoral records & public oversight' : 'Votaciones, actas electorales y control público',
       message: lang === 'en'
-        ? 'Hello NOVUX, I am interested in NVX-CAT-05 (NOVUX CPC territorial & SECOP II intelligence).'
-        : 'Hola NOVUX, me interesa NVX-CAT-05 (NOVUX CPC inteligencia territorial y SECOP II).'
+        ? 'Hello NOVUX, I am interested in NOVUX CPC (Colombian Political Oversight).'
+        : 'Hola NOVUX, me interesa NOVUX CPC (Control Político Colombiano).'
     },
     {
       title: lang === 'en' ? '3D Field Operations (COT)' : 'Control Operativo 3D (NOVUX COT)',
-      desc: lang === 'en' ? 'Real-time crew map & SHA-256 evidence ($1,650 USD)' : 'Mapa 3D en vivo y evidencia SHA-256 ($3.8M COP)',
+      desc: lang === 'en' ? 'Real-time crew map & SHA-256 evidence' : 'Mapa 3D en vivo y evidencia SHA-256',
       message: lang === 'en'
-        ? 'Hello NOVUX, I would like to quote NVX-CAT-06 (NOVUX COT 3D operations control).'
-        : 'Hola NOVUX, quiero cotizar NVX-CAT-06 (Control Operativo Territorial 3D NOVUX COT).'
+        ? 'Hello NOVUX, I would like to quote NOVUX COT 3D operations control.'
+        : 'Hola NOVUX, quiero cotizar Control Operativo Territorial 3D NOVUX COT.'
     }
   ];
 

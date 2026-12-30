@@ -140,7 +140,7 @@ export function Home({
             {isEn ? 'Leadership' : 'Dirección'}
           </a>
           <a href="#recursos" className="hover:text-[#FFE066] transition-colors">
-            {isEn ? 'Pricing & resources' : 'Tarifas y recursos'}
+            {isEn ? 'Solutions & resources' : 'Soluciones y recursos'}
           </a>
         </nav>
 
@@ -308,33 +308,27 @@ export function Home({
       >
         <div className="mb-6">
           <h2 className="font-serif text-2xl sm:text-3xl text-zinc-100">
-            {isEn ? 'Pricing, credentials & resources' : 'Tarifas, credenciales y recursos'}
+            {isEn ? 'Solutions, credentials & resources' : 'Soluciones, credenciales y recursos'}
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 mt-2">
             {isEn
-              ? 'Expand any section below to inspect detailed pricing, case studies, credentials, or articles.'
-              : 'Abre cualquier sección para ver tarifas detalladas, casos, acreditaciones o artículos.'}
+              ? 'Expand any section below to explore solutions, case studies, credentials, or articles.'
+              : 'Abre cualquier sección para explorar soluciones, casos, acreditaciones o artículos.'}
           </p>
         </div>
 
-        {/* Acordeón 1: Catálogo Comercial y Programas Insignia */}
+        {/* Acordeón 1: Catálogo de Soluciones y Programas Insignia */}
         <details id="catalogo-datos" className="nvx-panel nvx-accordion rounded-sm">
           <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-mono text-sm uppercase tracking-wider text-[#FFE066]">
             <span>
               {isEn
-                ? 'Catalog, pricing & live case studies'
-                : 'Catálogo, tarifas transparentes y casos'}
+                ? 'Solutions catalog & live case studies'
+                : 'Catálogo de soluciones y casos en vivo'}
             </span>
             <ChevronDown size={18} className="nvx-chevron shrink-0" />
           </summary>
 
-          <div className="px-6 pb-8 pt-2 border-t border-zinc-800 space-y-8">
-            <p className="text-sm font-sans text-zinc-300">
-              {isEn
-                ? 'Standard terms: 50% upfront / 50% on live validated delivery (COP, USD, EUR).'
-                : 'Condición estándar: 50% anticipo / 50% contra entrega validada en vivo (COP, USD, EUR).'}
-            </p>
-
+          <div className="px-6 pb-8 pt-6 border-t border-zinc-800 space-y-8">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {catalogLines.map((line) => (
                 <div
@@ -354,16 +348,10 @@ export function Home({
                   </div>
 
                   <div className="space-y-3 pt-3 border-t border-zinc-800">
-                    <div>
-                      <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 font-mono">
-                        <span className="text-sm font-bold text-[#FFE066]">{line.priceCop}</span>
-                        <span className="text-xs text-zinc-300">/ {line.priceUsd}</span>
-                      </div>
-                      <p className="text-xs font-mono text-zinc-400 mt-1 inline-flex items-center gap-1.5">
-                        <Clock size={12} className="text-[#C5A059]" />
-                        {line.slaLabel}
-                      </p>
-                    </div>
+                    <p className="text-xs font-mono text-zinc-400 inline-flex items-center gap-1.5">
+                      <Clock size={12} className="text-[#C5A059]" />
+                      {line.slaLabel}
+                    </p>
 
                     <div className="flex flex-wrap gap-2">
                       {line.appUrl ? (
