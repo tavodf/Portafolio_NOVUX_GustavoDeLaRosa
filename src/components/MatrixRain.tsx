@@ -101,6 +101,11 @@ export function MatrixRain() {
 
     const render = (time: number) => {
       animationFrameId = requestAnimationFrame(render);
+      const prefersReduced =
+        document.documentElement.classList.contains('nvx-reduced-motion') ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced) return;
+
       const elapsed = time - lastTime;
       if (elapsed > fpsInterval) {
         lastTime = time - (elapsed % fpsInterval);
@@ -108,6 +113,8 @@ export function MatrixRain() {
       }
     };
 
+    // Dibujar un primer fotograma estático incluso con reduced-motion
+    draw();
     animationFrameId = requestAnimationFrame(render);
 
     // Manejo de resize
@@ -130,7 +137,9 @@ export function MatrixRain() {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 z-0 opacity-70 pointer-events-none"
+      data-matrix-rain="true"
+      aria-hidden="true"
+      className="fixed inset-0 z-0 pointer-events-none"
     />
   );
 }

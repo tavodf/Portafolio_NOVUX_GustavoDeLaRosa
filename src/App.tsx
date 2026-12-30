@@ -7,8 +7,8 @@ import { useState, useEffect, lazy, Suspense } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Home } from './components/Home';
 import { MatrixRain } from './components/MatrixRain';
-import { AudioPlayer } from './components/AudioPlayer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { AccessibilityWidget } from './components/AccessibilityWidget';
 import { services, getLocalizedServices } from './data';
 import { useLanguage } from './context/LanguageContext';
 import { blogPosts, getLocalizedBlogPosts } from './blogData';
@@ -418,7 +418,7 @@ export default function App() {
   return (
     <div className="w-full min-h-screen bg-[#060608] overflow-x-hidden relative">
       <MatrixRain />
-      <AudioPlayer videoId="Dy080SqIEMU" />
+      {/* Música de fondo y efectos de sonido desactivados por decisión de UX/accesibilidad */}
       <div className="relative z-10 w-full min-h-screen overflow-y-auto overflow-x-hidden">
         <Suspense fallback={<ViewFallback />}>
           <AnimatePresence mode="wait">
@@ -563,6 +563,9 @@ export default function App() {
 
       {/* Botón de Conversión Omnipresente WhatsApp B2B */}
       <FloatingWhatsApp />
+
+      {/* Panel Flotante de Accesibilidad */}
+      <AccessibilityWidget />
     </div>
   );
 }
